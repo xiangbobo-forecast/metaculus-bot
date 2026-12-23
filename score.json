@@ -1,0 +1,13 @@
+{
+ "all": {
+  "label": "all",
+  "n": 0
+ },
+ "clean": {
+  "label": "same actual models in both variants",
+  "n": 0
+ },
+ "decision": "not yet: 0 questions scored (need ~45+ or the full set)",
+ "complete": false,
+ "per_question": []
+}

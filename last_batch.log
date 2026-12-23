@@ -1,0 +1,170 @@
+2026-12-23 16:19:53,813 backtest_raw INFO question set 38, done 0, to do 38, failed-out 0
+2026-12-23 16:20:10,344 main INFO Found Research for URL https://www.metaculus.com/questions/46946:
+Research brief compiled 2026-12-12 (UTC) from Google News, GDELT, Wikipedia, Keenable web search, and resolution-source pages:
+
+As of December 12, 2026, the Korea Customs Service has released preliminary export data for the first 10 days of December 2026.
+
+**Relevant Facts:**
+*   **2026-12-11 (Korea Customs Service / Yonhap News Agency):** South Korea's goods exports reached a record **US$37.7 billion** for the period of December 1–10, 2026, representing an 83.4% increase compared to the same period in 2025.
+*   **2026-12-11 (Chosunbiz):** Semiconductor exports accounted for US$18.1 billion of the total exports during the first 10 days of December.
+
+**Status and Outlook:**
+*   **Resolution Criteria:** The question asks if exports will exceed US$75 billion for the period of **December 1–20, 2026**.
+*   **Scheduled Data:** The Korea Customs Service typically releases preliminary cumulative export figures for the first 10 days and the first 20 days of each month. The specific figure for the December 1–20 period is not yet available; it is expected to be released by the Korea Customs Service in a future preliminary report (following the established pattern of reporting 20-day cumulative data).
+
+The provided material confirms the export value for the first 10 days of the month but does not contain data for the full 20-day window required for resolution. There is no information currently available to confirm whether the cumulative total for December 1–20 will exceed US$75 billion.
+
+Prediction markets: not used in backtest.
+2026-12-23 16:21:31,812 main INFO Reasoning for URL https://www.metaculus.com/questions/46946 (sample 0, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known: Approximately 9 days (the Korea Customs Service typically releases the 20-day cumulative data around the 21st of the month).
+
+(b) The status quo outcome if nothing changed: Yes.
+
+(c) A brief description of a scenario that results in a No outcome: A sudden and severe disruption in global trade, a major logistics failure (e.g., a massive port strike or natural disaster), or a sharp, unexpected collapse in semiconductor demand between December 11 and December 20, causing exports for that period to fall below US$37.3 billion.
+
+(d) A brief description of a scenario that results in a Yes outcome: Exports for the period of December 11–20, 2026, remain stable or increase relative to the first 10 days, totaling at least US$37.3 billion, which combined with the already reported US$37.7 billion, pushes the total over US$75 billion.
+
+**Rationale:**
+The target for the first 20 days of December 2026 is US$75 billion. According to the research brief, the exports for the first 10 days (December 1–10) have already reached a record US$37.7 billion. 
+
+To reach the US$75 billion threshold, South Korea needs to export an additional US$37.3 billion between December 11 and December 20. This requires the second 10-day period to be approximately 98.9% as productive as the first 10-day period ($37.3B / $37.7B). 
+
+Given the current momentum—where exports in the first 10 days of December are already nearly half of the total for the first 20 days of November (US$77.4 billion) and significantly higher than the same period in 2025—it is highly probable that the export pace will be maintained. The record-breaking start to the month and the strong performance in October and November suggest a robust upward trend in goods exports, particularly in semiconductors. While the margin for the second 10 days is slim relative to the first 10 days (only a 1.1% decrease is allowed), the overall trajectory makes a "Yes" outcome the most likely result.
+
+Probability: 92%
+2026-12-23 16:21:31,814 main INFO Forecasted URL https://www.metaculus.com/questions/46946 with prediction: 0.92.
+16:21:31 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.5-flash) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-23 16:21:31,900 llm_guard WARNING gemini/gemini-3.5-flash daily quota exhausted; skipping it for the rest of this run
+2026-12-23 16:21:31,901 llm_guard WARNING Ensemble model gemini/gemini-3.5-flash failed (litellm.RateLimitError: litellm.RateLimitError: geminiException - {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check ); using normal chain
+2026-12-23 16:21:50,700 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
+2026-12-23 16:22:00,967 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
+2026-12-23 16:23:44,163 main INFO Reasoning for URL https://www.metaculus.com/questions/46946 (sample 1, model gemini/gemini-3.5-flash): (a) The time left until the outcome to the question is known: Approximately 9 days (the data for December 1–20 is typically released around December 21).
+
+(b) The status quo outcome if nothing changed: Yes. The current run rate for the first 10 days of December 2026 is US$37.7 billion. If this rate continues for the next 10 days, the total for the first 20 days would be US$75.4 billion, which exceeds the US$75 billion threshold.
+
+(c) A brief description of a scenario that results in a No outcome: A slight decrease in export activity between December 11 and December 20, where exports for that period total US$37.2 billion or less, bringing the cumulative 20-day total to US$74.9 billion or lower.
+
+(d) A brief description of a scenario that results in a Yes outcome: Exports for the period of December 11–20 remain steady or increase relative to the first 10 days, totaling at least US$37.3 billion, which would push the cumulative total above US$75 billion.
+
+Rationale:
+The current data shows a very strong start to December 2026, with exports reaching US$37.7 billion in the first 10 days. To reach the target of US$75 billion, South Korea needs to export an additional US$37.3 billion over the next 10 days. This is slightly less than what was achieved in the first 10 days (US$37.7 billion), meaning the current pace is already sufficient to exceed the threshold.
+
+Furthermore, the broader trend for late 2026 is strongly positive. Exports for the first 20 days of November 2026 were US$77.4 billion, demonstrating that the economy is currently capable of exceeding the US$75 billion mark in a 20-day window. The massive year-over-year increase (83.4% compared to December 2025) also indicates significant growth momentum. While the margin for the "Yes" outcome is relatively slim (a projected US$75.4 billion vs. a US$75.0 billion threshold), the combination of the current run rate and the precedent set in November makes a "Yes" outcome highly probable.
+
+Probability: 80%
+2026-12-23 16:23:44,163 main INFO Forecasted URL https://www.metaculus.com/questions/46946 with prediction: 0.8.
+16:23:44 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-23 16:23:46,083 main INFO Reasoning for URL https://www.metaculus.com/questions/46946 (sample 2, model gemini/gemini-3.1-flash-lite): (a) The Korea Customs Service typically releases the 20-day preliminary export data around the 21st or 22nd of each month. Therefore, the outcome will be known in approximately 9 to 10 days.
+
+(b) The status quo outcome is **Yes**. With US$37.7 billion recorded in the first 10 days, South Korea needs US$37.3 billion in the subsequent 10 days (December 11–20) to exceed the US$75 billion threshold. Given the strong momentum (83.4% year-on-year growth) and the high semiconductor contribution, the current trajectory strongly points toward exceeding the target.
+
+(c) A scenario resulting in a **No** outcome: A sudden, significant supply chain disruption or a sharp, unexpected decline in global demand for semiconductors during the second 10-day period of December could cause exports to stagnate or drop significantly below the US$37.3 billion required to cross the threshold, resulting in a total below US$75 billion.
+
+(d) A scenario resulting in a **Yes** outcome: The current momentum continues, supported by sustained high demand for semiconductors and strong year-end shipping volumes. If the second 10-day period (December 11–20) performs similarly to the first 10 days, or even maintains a moderate pace, the total will comfortably exceed US$75 billion.
+
+**Rationale:**
+The data from the first 10 days of December 2026 is exceptionally strong at US$37.7 billion. To reach the US$75 billion threshold, the country needs to export an additional US$37.3 billion between December 11 and December 20. Historically, the second 10-day period often sees higher export volumes than the first 10-day period due to end-of-quarter and end-of-year shipping rushes. Given that November 2026 saw US$77.4 billion in the first 20 days, and the current December data shows an 83.4% year-on-year increase, the economic environment is clearly favoring high export output. While external shocks are always a risk, the statistical likelihood of maintaining the current pace is high.
+
+Probability: 85%
+2026-12-23 16:23:46,083 main INFO Forecasted URL https://www.metaculus.com/questions/46946 with prediction: 0.85.
+2026-12-23 16:24:14,320 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
+2026-12-23 16:24:44,575 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
+2026-12-23 16:27:34,739 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.Timeout: Connection timed out. Timeout passed=150.0, time taken=150.134 seconds); retry in 30s
+2026-12-23 16:28:11,696 llm_guard WARNING gemini/gemma-4-31b-it attempt 4/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 40s
+2026-12-23 16:28:11,696 llm_guard WARNING Primary forecaster gemini/gemma-4-31b-it failed, falling back: litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+16:28:11 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-23 16:28:18,304 llm_guard INFO Forecast produced by fallback model gemini/gemini-3.1-flash-lite
+2026-12-23 16:28:18,304 main INFO Reasoning for URL https://www.metaculus.com/questions/46946 (sample 3, model gemini/gemma-4-31b-it): (a) The outcome will be known when the Korea Customs Service releases the preliminary trade data for the first 20 days of December 2026, which typically occurs around December 21, 2026. There are approximately 9 days remaining.
+
+(b) The status quo is a strong upward trajectory in exports. With $37.7 billion recorded in just the first 10 days of December, the country is on pace to significantly exceed the $75 billion threshold, assuming the momentum of the semiconductor boom continues through the second 10-day period.
+
+(c) A "No" outcome would occur if there is a sudden, sharp contraction in global demand for semiconductors or a significant supply chain disruption in the second 10 days of December (Dec 11–20), causing the export value for that period to drop significantly below the $37.3 billion required to cross the $75 billion mark.
+
+(d) A "Yes" outcome is highly likely if the current trend holds. Given that the first 10 days reached $37.7 billion, South Korea only needs to export approximately $37.3 billion in the next 10 days to reach the $75 billion threshold. Given the reported 243.8% surge in semiconductor exports, it is statistically probable that the momentum will carry the total over the $75 billion mark.
+
+**Rationale:**
+The data from the first 10 days of December 2026 is exceptionally strong, with exports reaching $37.7 billion—a record for that specific 10-day window. This performance is driven by a massive 243.8% increase in semiconductor shipments. Historically, the second 10-day period of the month often sees similar or slightly higher volumes than the first. If the current growth rate persists, the total for the first 20 days is mathematically projected to land well above $75 billion (potentially approaching $75–$80 billion). While external shocks are always a risk, the momentum provided by the AI-driven semiconductor cycle is currently robust enough to make the $75 billion target highly achievable.
+
+Probability: 90%
+2026-12-23 16:28:18,304 main INFO Forecasted URL https://www.metaculus.com/questions/46946 with prediction: 0.9.
+2026-12-23 16:28:18,304 llm_guard WARNING Ensemble model gemini/gemini-3.5-flash failed (gemini/gemini-3.5-flash daily quota exhausted earlier in this run); using normal chain
+2026-12-23 16:29:17,720 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
+2026-12-23 16:29:27,950 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
+2026-12-23 16:30:06,838 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 30s
+2026-12-23 16:30:37,084 llm_guard WARNING gemini/gemma-4-31b-it attempt 4/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 40s
+2026-12-23 16:30:37,084 llm_guard WARNING Primary forecaster gemini/gemma-4-31b-it failed, falling back: litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+16:30:37 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-23 16:30:41,047 llm_guard INFO Forecast produced by fallback model gemini/gemini-3.1-flash-lite
+2026-12-23 16:30:41,048 main INFO Reasoning for URL https://www.metaculus.com/questions/46946 (sample 4, model gemini/gemini-3.5-flash): (a) The outcome will be known when the Korea Customs Service releases the preliminary trade data for the first 20 days of December 2026, which typically occurs around December 21, 2026. There are approximately 9 days remaining.
+
+(b) The status quo is a strong upward trajectory in exports. With $37.7 billion recorded in the first 10 days of December, the country is on pace to significantly exceed the $75 billion threshold, provided the momentum in semiconductor shipments (which accounted for nearly half of the first 10 days' total) continues through the second 10-day period.
+
+(c) A "No" outcome would occur if there is a sudden, sharp contraction in global demand for semiconductors or a significant supply chain disruption in the second 10 days of December, causing exports for the December 11–20 period to fall below $37.3 billion (the difference required to reach the $75 billion total).
+
+(d) A "Yes" outcome would occur if the current export momentum holds. Given that the first 10 days reached $37.7 billion, South Korea only needs to maintain a similar level of export activity in the next 10 days to surpass the $75 billion mark. The current semiconductor boom, which saw a 243.8% surge in the first 10 days, provides a very high probability that the total will exceed the target.
+
+Rationale:
+The data from the first 10 days of December 2026 is exceptionally strong, with $37.7 billion in exports. Historically, the first 20 days of a month often show a similar or slightly higher volume than the first 10 days. Since the country has already achieved more than 50% of the required $75 billion target in just the first 10 days, and given the sustained "AI chip boom" cited in recent reports, it is highly probable that the total for the first 20 days will comfortably exceed $75 billion. The trend of record-breaking export performance throughout late 2026 supports a high-confidence forecast.
+
+Probability: 95%
+2026-12-23 16:30:41,048 main INFO Forecasted URL https://www.metaculus.com/questions/46946 with prediction: 0.95.
+16:30:41 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-23 16:30:43,733 main INFO Reasoning for URL https://www.metaculus.com/questions/46946 (sample 5, model gemini/gemini-3.1-flash-lite): (a) The outcome will be known when the Korea Customs Service releases the preliminary trade data for the first 20 days of December 2026, which typically occurs around December 21, 2026. There are approximately 9 days remaining.
+
+(b) The status quo is a strong upward trend in exports, driven by a massive surge in semiconductor demand. With $37.7 billion exported in the first 10 days of December, the country is currently on pace to exceed the $75 billion threshold, assuming the momentum continues through the second 10-day period.
+
+(c) A "No" outcome would occur if there is a sharp, unexpected deceleration in global demand for semiconductors or a significant supply-chain disruption in the second 10-day period (Dec 11–20), causing the export value for that period to fall significantly below the $37.3 billion required to cross the $75 billion total.
+
+(d) A "Yes" outcome would occur if the current momentum holds, with semiconductor shipments remaining elevated and other key export sectors maintaining their current growth trajectory, leading to a total for the first 20 days that surpasses the $75 billion mark.
+
+**Rationale:**
+The data from the first 10 days of December 2026 is exceptionally strong, with exports reaching $37.7 billion—an 83.4% increase year-on-year. This is largely fueled by a 243.8% surge in semiconductor exports. Historically, the first 20 days of a month often show higher cumulative totals than the first 10 days, and given that November 2026 exports for the first 20 days were $77.4 billion, reaching $75 billion for the first 20 days of December is highly probable. The current "AI boom" appears to be sustaining these record-breaking levels. While volatility is possible, the current trajectory strongly points toward exceeding the $75 billion threshold.
+
+Probability: 90%
+2026-12-23 16:30:43,733 main INFO Forecasted URL https://www.metaculus.com/questions/46946 with prediction: 0.9.
+2026-12-23 16:30:43,734 backtest_raw WARNING daily quota hit: ['gemini/gemini-3.5-flash']
+{
+ "set": 38,
+ "done_before": 0,
+ "done_now": 0,
+ "stopped": "daily quota hit: ['gemini/gemini-3.5-flash']",
+ "rate_limit_warnings": 3,
+ "done_total": 0,
+ "remaining": 38,
+ "ts": "2026-12-23T16:30:43.735002+00:00"
+}
