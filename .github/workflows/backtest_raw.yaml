@@ -1,0 +1,75 @@
+name: Backtest raw vs summary research (resolved questions, no posting)
+
+# Dec 2026 experiment: does the forecaster do better reading raw research material than the summary?
+# Small batches at China night (01:20 and 04:20 CST) so the shared free Gemini quota stays with the
+# live bot: waits while a live run is active, stops on daily-quota 429s. Results accumulate on branch
+# backtest-raw-results (cache/<post_id>.json, score.md). Disables itself once the question set is done.
+# Never posts to Metaculus; resolved questions only.
+on:
+  workflow_dispatch:
+    inputs:
+      batch:
+        description: "Questions this run"
+        required: false
+        default: "6"
+  schedule:
+    - cron: "20 17,20 * * *"
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+
+jobs:
+  batch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    permissions:
+      contents: write   # push results to branch backtest-raw-results
+      actions: write    # read live-run status; disable this workflow when done
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install uv
+        uses: astral-sh/setup-uv@v10.3.0
+        with:
+          version: "0.13.1"
+      - run: uv sync --locked
+      - name: Load earlier results
+        run: |
+          if git ls-remote --exit-code origin backtest-raw-results >/dev/null 2>&1; then
+            git clone -q --depth 1 --branch backtest-raw-results "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" backtest_raw_out
+          else
+            mkdir backtest_raw_out && cd backtest_raw_out && git init -q -b backtest-raw-results && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          fi
+      - name: Run batch
+        run: uv run python tools/backtest_raw.py --out backtest_raw_out --batch ${{ github.event.inputs.batch || '6' }} --max-minutes 150 2>&1 | tee backtest_raw_out/last_batch.log; exit ${PIPESTATUS[0]}
+        env:
+          METACULUS_TOKEN: ${{ secrets.METACULUS_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          KEENABLE_API_KEY: ${{ secrets.KEENABLE_API_KEY }}
+          GROQ_API_KEY: disabled-for-backtest   # Groq free daily cap is kept for the live bot
+          GITHUB_TOKEN: ${{ github.token }}
+          RESEARCH_SOURCE_LOG: backtest_raw_out/research_sources.jsonl
+      - name: Score and save
+        if: always()
+        run: |
+          python3 tools/backtest_raw_score.py backtest_raw_out || true
+          [ -f backtest_raw_out/score.md ] && cat backtest_raw_out/score.md >> $GITHUB_STEP_SUMMARY
+          [ -f backtest_raw_out/last_batch.json ] && { echo '```'; cat backtest_raw_out/last_batch.json; echo '```'; } >> $GITHUB_STEP_SUMMARY
+          cd backtest_raw_out
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "raw-vs-summary batch $(date -u +%Y-%m-%dT%H:%MZ)" || exit 0
+          git push -q origin backtest-raw-results
+      - name: Disable when the set is done
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -f backtest_raw_out/last_batch.json ] && python3 -c "import json,sys; s=json.load(open('backtest_raw_out/last_batch.json')); sys.exit(0 if s.get('remaining')==0 else 1)"; then
+            echo "Question set complete; disabling this workflow." >> $GITHUB_STEP_SUMMARY
+            gh workflow disable backtest_raw.yaml -R ${{ github.repository }} || true
+          fi

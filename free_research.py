@@ -16,6 +16,7 @@ Sources:
 from __future__ import annotations
 
 import asyncio
+import os
 import html
 import json
 import logging
@@ -664,12 +665,19 @@ async def keenable_research(queries: list[str], question_text: str, resolution: 
         if len(rows) >= KEENABLE_KEEP:
             break
     pages = {}
+    to_fetch = [r["url"] for r in rows if not r["card"]][:KEENABLE_FETCHES]
     if as_of is None:
-        to_fetch = [r["url"] for r in rows if not r["card"]][:KEENABLE_FETCHES]
         try:
             pages = await keenable.afetch(to_fetch, 20000)
         except Exception:
             pages = {}
+    elif os.environ.get("KEENABLE_BACKTEST_ARCHIVE", "1") != "0":
+        # Backtest: read the same pages from their latest archive.org snapshot before as_of (never today's
+        # page), so backtest material looks like live material (search results + page excerpts).
+        got = await asyncio.gather(*(fetch_url_text(u, 20000, as_of=as_of) for u in to_fetch), return_exceptions=True)
+        for u, t in zip(to_fetch, got):
+            if isinstance(t, str) and t:
+                pages[keenable.norm_url(u)] = {"title": "", "content": t.partition("): ")[2] or t}
     lines = []
     for r in rows:
         date = _fmt_date(r["published"])

@@ -72,6 +72,16 @@ HELPER_FALLBACK_MODEL = "gemini/gemini-3.5-flash"
 # fallback fit_for_model() trims to 18k chars. Was 24k before Keenable was raised to 4 searches/4 pages.
 RAW_MATERIAL_CHARS = 28000
 
+# Research mode (Dec 2026 experiment): "summary" (default, live behaviour) = the forecaster reads the
+# summarizer's <=300-word brief; "raw" = the forecaster reads the same fetched material itself (dated
+# headlines, Wikipedia, Keenable results/page excerpts, resolution-source pages), trimmed to
+# RAW_FORECAST_CHARS, and no summary is written. tools/backtest_raw.py compares the two on resolved
+# questions with identical material.
+RESEARCH_MODE = os.environ.get("RESEARCH_MODE", "summary").strip().lower()
+# ~20k chars ~ 6k tokens: with the question text the forecaster prompt stays under Gemma's free 14k
+# tokens/min guard. On Groq, fit_for_model() keeps the first 14k + last 4k chars of the prompt.
+RAW_FORECAST_CHARS = 20000
+
 # Per-question source log (one JSON line per researched question), so accuracy can later be compared
 # with/without Keenable. The workflow uploads it as an artifact and appends it to branch research-log.
 SOURCE_LOG = os.environ.get("RESEARCH_SOURCE_LOG", "research_sources.jsonl")
@@ -215,6 +225,13 @@ class FallTemplateBot2026(ForecastBot):
     use_critic: bool = False
     CRITIC_MODEL = "gemini/gemini-3.5-flash"
     _research_by_q: dict = {}
+    _briefs_by_q: dict = {}  # {"summary": ..., "raw": ...} per question (both only when keep_both_briefs)
+    keep_both_briefs: bool = False  # backtest: build both briefs from one research run
+    research_mode: str | None = None  # None = RESEARCH_MODE env var
+
+    def _research_mode(self) -> str:
+        m = (self.research_mode or RESEARCH_MODE or "summary").lower()
+        return "raw" if m == "raw" else "summary"
     _binary_rationales: dict = {}
     _critic_notes: dict = {}
 
@@ -373,6 +390,7 @@ class FallTemplateBot2026(ForecastBot):
             f"NEWS HEADLINES (newest first):\n{headline_text or 'none found'}\n\n"
             f"{wiki}\n\n" + (f"{web}\n\n" if web else "") + "\n\n".join(pages)
         )[:RAW_MATERIAL_CHARS]
+        mode = self._research_mode()
         summary_prompt = clean_indents(
             f"""
             Today is {today}. You are a research assistant for a forecaster. Using ONLY the material below
@@ -392,11 +410,13 @@ class FallTemplateBot2026(ForecastBot):
             {raw}
             """
         )
-        try:
-            summary = await self._helper_invoke(summary_prompt)
-        except Exception as e:
-            logger.warning(f"Summarizer failed, using raw headlines: {e}")
-            summary = "Recent headlines:\n" + (headline_text[:2500] or "none found")
+        summary = None
+        if mode != "raw" or self.keep_both_briefs:
+            try:
+                summary = await self._helper_invoke(summary_prompt)
+            except Exception as e:
+                logger.warning(f"Summarizer failed, using raw headlines: {e}")
+                summary = "Recent headlines:\n" + (headline_text[:2500] or "none found")
         _log_sources(question, {
             "google_news": sum(len(r) for r in results[: n_news - 1] if isinstance(r, list)),
             "gdelt": len(results[n_news - 1]) if isinstance(results[n_news - 1], list) else 0,
@@ -406,14 +426,15 @@ class FallTemplateBot2026(ForecastBot):
             "resolution_urls": urls,
             "markets": bool(results[-1]) and "failed" not in str(results[-1])[:200] and as_of is None,
             "keenable": {**kmeta, "in_brief": bool(web), "chars": len(web)},
+            "research_mode": mode + ("+both" if self.keep_both_briefs else ""),
             "raw_chars": len(raw),
             "raw_truncated": len(raw) >= RAW_MATERIAL_CHARS,
         })
         fred = "\n".join(p for p in pages if p.startswith("FRED "))
-        parts = [f"Research brief compiled {today} (UTC) from Google News, GDELT, Wikipedia, " + ("Keenable web search, " if web else "") + "and resolution-source pages:", summary.strip()]
+        tail = []
         if fred:
-            parts.append(fred)
-        parts.append(markets)
+            tail.append(fred)
+        tail.append(markets)
         # The forecaster also reads the resolution source itself (lines most related to the question),
         # not only the summarizer's paraphrase of it.
         extracts = [
@@ -423,11 +444,25 @@ class FallTemplateBot2026(ForecastBot):
         ]
         extracts = [e for e in extracts if e]
         if extracts:
-            parts.append(
+            tail.append(
                 f"{SOURCE_EXTRACT_MARKER} (raw text from page(s) named in the resolution criteria; "
                 "check the date shown; may be outdated or partial) ===\n" + "\n\n".join(extracts)[:3500]
             )
-        return "\n\n".join(parts)
+        srcs = "Google News, GDELT, Wikipedia, " + ("Keenable web search, " if web else "") + "and resolution-source pages"
+        briefs = {}
+        if summary is not None:
+            briefs["summary"] = "\n\n".join([f"Research brief compiled {today} (UTC) from {srcs}:", summary.strip()] + tail)
+        if mode == "raw" or self.keep_both_briefs:
+            # Same material the summarizer reads, not summarized; same tail (FRED, markets, source extract).
+            briefs["raw"] = "\n\n".join([
+                f"Research material gathered {today} (UTC) from {srcs}. These are raw excerpts, not a summary: "
+                "each item shows its source and date; weigh recent and official sources most, and note that some "
+                "items may be irrelevant or outdated. A page marked 'WARNING: ... JavaScript' may show blank tables "
+                "or zero counts that are not real; never treat those as data.",
+                raw[:RAW_FORECAST_CHARS].strip(),
+            ] + tail)
+        self._briefs_by_q[self._qkey(question)] = briefs
+        return briefs["raw"] if mode == "raw" else briefs["summary"]
 
     @staticmethod
     def _get_research_prompt(
