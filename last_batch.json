@@ -1,10 +1,10 @@
 {
  "set": 38,
- "done_before": 0,
+ "done_before": 6,
  "done_now": 6,
  "stopped": null,
  "rate_limit_warnings": 0,
- "done_total": 6,
- "remaining": 32,
- "ts": "2026-12-23T17:49:27.787545+00:00"
+ "done_total": 12,
+ "remaining": 26,
+ "ts": "2026-12-23T23:08:41.454868+00:00"
 }
