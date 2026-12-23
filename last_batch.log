@@ -1,170 +1,1064 @@
-2026-12-23 16:19:53,813 backtest_raw INFO question set 38, done 0, to do 38, failed-out 0
-2026-12-23 16:20:10,344 main INFO Found Research for URL https://www.metaculus.com/questions/46946:
+2026-12-23 16:36:48,303 backtest_raw INFO question set 38, done 0, to do 38, failed-out 0
+2026-12-23 16:36:51,026 free_research WARNING Wikipedia failed for 'Economy of South Korea': Expecting value: line 1 column 1 (char 0)
+2026-12-23 16:37:01,081 free_research WARNING GDELT failed for 'South Korea December 2026 export data': 
+2026-12-23 16:37:10,889 main INFO Found Research for URL https://www.metaculus.com/questions/46946:
 Research brief compiled 2026-12-12 (UTC) from Google News, GDELT, Wikipedia, Keenable web search, and resolution-source pages:
 
-As of December 12, 2026, the Korea Customs Service has released preliminary export data for the first 10 days of December 2026.
+As of 2026-12-12, the Korea Customs Service has released preliminary trade data for the first 10 days of December 2026 (2026-12-11, Yonhap News Agency; KMIB). 
 
-**Relevant Facts:**
-*   **2026-12-11 (Korea Customs Service / Yonhap News Agency):** South Korea's goods exports reached a record **US$37.7 billion** for the period of December 1–10, 2026, representing an 83.4% increase compared to the same period in 2025.
-*   **2026-12-11 (Chosunbiz):** Semiconductor exports accounted for US$18.1 billion of the total exports during the first 10 days of December.
+**Current Status and Data:**
+*   **Dec. 1–10, 2026:** South Korea recorded US$37.7 billion in goods exports (2026-12-11, KMIB).
+*   **Resolution Criteria:** The question asks whether exports will exceed US$75 billion for the period of **December 1–20, 2026**. 
+*   **Context:** The reported US$37.7 billion for the first 10 days represents a record for that specific 10-day window, driven largely by a 243.8% surge in semiconductor exports (2026-12-11, Biz Chosun).
 
-**Status and Outlook:**
-*   **Resolution Criteria:** The question asks if exports will exceed US$75 billion for the period of **December 1–20, 2026**.
-*   **Scheduled Data:** The Korea Customs Service typically releases preliminary cumulative export figures for the first 10 days and the first 20 days of each month. The specific figure for the December 1–20 period is not yet available; it is expected to be released by the Korea Customs Service in a future preliminary report (following the established pattern of reporting 20-day cumulative data).
+The Korea Customs Service typically releases trade data for the first 20 days of the month on the 21st or 22nd day of that month. Therefore, the official data required to resolve this question is not yet available, as the reporting period (December 1–20) has not concluded. 
 
-The provided material confirms the export value for the first 10 days of the month but does not contain data for the full 20-day window required for resolution. There is no information currently available to confirm whether the cumulative total for December 1–20 will exceed US$75 billion.
+While the provided materials confirm a strong start to the month, they do not contain data regarding the final 10 days of the specified period. The information is relevant and up to date, but the resolution of the question remains pending the release of the mid-month preliminary trade figures by the Korea Customs Service.
 
 Prediction markets: not used in backtest.
-2026-12-23 16:21:31,812 main INFO Reasoning for URL https://www.metaculus.com/questions/46946 (sample 0, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known: Approximately 9 days (the Korea Customs Service typically releases the 20-day cumulative data around the 21st of the month).
-
-(b) The status quo outcome if nothing changed: Yes.
-
-(c) A brief description of a scenario that results in a No outcome: A sudden and severe disruption in global trade, a major logistics failure (e.g., a massive port strike or natural disaster), or a sharp, unexpected collapse in semiconductor demand between December 11 and December 20, causing exports for that period to fall below US$37.3 billion.
-
-(d) A brief description of a scenario that results in a Yes outcome: Exports for the period of December 11–20, 2026, remain stable or increase relative to the first 10 days, totaling at least US$37.3 billion, which combined with the already reported US$37.7 billion, pushes the total over US$75 billion.
-
-**Rationale:**
-The target for the first 20 days of December 2026 is US$75 billion. According to the research brief, the exports for the first 10 days (December 1–10) have already reached a record US$37.7 billion. 
-
-To reach the US$75 billion threshold, South Korea needs to export an additional US$37.3 billion between December 11 and December 20. This requires the second 10-day period to be approximately 98.9% as productive as the first 10-day period ($37.3B / $37.7B). 
-
-Given the current momentum—where exports in the first 10 days of December are already nearly half of the total for the first 20 days of November (US$77.4 billion) and significantly higher than the same period in 2025—it is highly probable that the export pace will be maintained. The record-breaking start to the month and the strong performance in October and November suggest a robust upward trend in goods exports, particularly in semiconductors. While the margin for the second 10 days is slim relative to the first 10 days (only a 1.1% decrease is allowed), the overall trajectory makes a "Yes" outcome the most likely result.
-
-Probability: 92%
-2026-12-23 16:21:31,814 main INFO Forecasted URL https://www.metaculus.com/questions/46946 with prediction: 0.92.
-16:21:31 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.5-flash) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
-2026-12-23 16:21:31,900 llm_guard WARNING gemini/gemini-3.5-flash daily quota exhausted; skipping it for the rest of this run
-2026-12-23 16:21:31,901 llm_guard WARNING Ensemble model gemini/gemini-3.5-flash failed (litellm.RateLimitError: litellm.RateLimitError: geminiException - {
-  "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check ); using normal chain
-2026-12-23 16:21:50,700 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+2026-12-23 16:37:11,048 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
-2026-12-23 16:22:00,967 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+2026-12-23 16:38:09,292 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
-2026-12-23 16:23:44,163 main INFO Reasoning for URL https://www.metaculus.com/questions/46946 (sample 1, model gemini/gemini-3.5-flash): (a) The time left until the outcome to the question is known: Approximately 9 days (the data for December 1–20 is typically released around December 21).
-
-(b) The status quo outcome if nothing changed: Yes. The current run rate for the first 10 days of December 2026 is US$37.7 billion. If this rate continues for the next 10 days, the total for the first 20 days would be US$75.4 billion, which exceeds the US$75 billion threshold.
-
-(c) A brief description of a scenario that results in a No outcome: A slight decrease in export activity between December 11 and December 20, where exports for that period total US$37.2 billion or less, bringing the cumulative 20-day total to US$74.9 billion or lower.
-
-(d) A brief description of a scenario that results in a Yes outcome: Exports for the period of December 11–20 remain steady or increase relative to the first 10 days, totaling at least US$37.3 billion, which would push the cumulative total above US$75 billion.
-
-Rationale:
-The current data shows a very strong start to December 2026, with exports reaching US$37.7 billion in the first 10 days. To reach the target of US$75 billion, South Korea needs to export an additional US$37.3 billion over the next 10 days. This is slightly less than what was achieved in the first 10 days (US$37.7 billion), meaning the current pace is already sufficient to exceed the threshold.
-
-Furthermore, the broader trend for late 2026 is strongly positive. Exports for the first 20 days of November 2026 were US$77.4 billion, demonstrating that the economy is currently capable of exceeding the US$75 billion mark in a 20-day window. The massive year-over-year increase (83.4% compared to December 2025) also indicates significant growth momentum. While the margin for the "Yes" outcome is relatively slim (a projected US$75.4 billion vs. a US$75.0 billion threshold), the combination of the current run rate and the precedent set in November makes a "Yes" outcome highly probable.
-
-Probability: 80%
-2026-12-23 16:23:44,163 main INFO Forecasted URL https://www.metaculus.com/questions/46946 with prediction: 0.8.
-16:23:44 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
-2026-12-23 16:23:46,083 main INFO Reasoning for URL https://www.metaculus.com/questions/46946 (sample 2, model gemini/gemini-3.1-flash-lite): (a) The Korea Customs Service typically releases the 20-day preliminary export data around the 21st or 22nd of each month. Therefore, the outcome will be known in approximately 9 to 10 days.
-
-(b) The status quo outcome is **Yes**. With US$37.7 billion recorded in the first 10 days, South Korea needs US$37.3 billion in the subsequent 10 days (December 11–20) to exceed the US$75 billion threshold. Given the strong momentum (83.4% year-on-year growth) and the high semiconductor contribution, the current trajectory strongly points toward exceeding the target.
-
-(c) A scenario resulting in a **No** outcome: A sudden, significant supply chain disruption or a sharp, unexpected decline in global demand for semiconductors during the second 10-day period of December could cause exports to stagnate or drop significantly below the US$37.3 billion required to cross the threshold, resulting in a total below US$75 billion.
-
-(d) A scenario resulting in a **Yes** outcome: The current momentum continues, supported by sustained high demand for semiconductors and strong year-end shipping volumes. If the second 10-day period (December 11–20) performs similarly to the first 10 days, or even maintains a moderate pace, the total will comfortably exceed US$75 billion.
-
-**Rationale:**
-The data from the first 10 days of December 2026 is exceptionally strong at US$37.7 billion. To reach the US$75 billion threshold, the country needs to export an additional US$37.3 billion between December 11 and December 20. Historically, the second 10-day period often sees higher export volumes than the first 10-day period due to end-of-quarter and end-of-year shipping rushes. Given that November 2026 saw US$77.4 billion in the first 20 days, and the current December data shows an 83.4% year-on-year increase, the economic environment is clearly favoring high export output. While external shocks are always a risk, the statistical likelihood of maintaining the current pace is high.
-
-Probability: 85%
-2026-12-23 16:23:46,083 main INFO Forecasted URL https://www.metaculus.com/questions/46946 with prediction: 0.85.
-2026-12-23 16:24:14,320 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
-2026-12-23 16:24:44,575 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
-2026-12-23 16:27:34,739 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.Timeout: Connection timed out. Timeout passed=150.0, time taken=150.134 seconds); retry in 30s
-2026-12-23 16:28:11,696 llm_guard WARNING gemini/gemma-4-31b-it attempt 4/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 40s
-2026-12-23 16:28:11,696 llm_guard WARNING Primary forecaster gemini/gemma-4-31b-it failed, falling back: litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
-16:28:11 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
-2026-12-23 16:28:18,304 llm_guard INFO Forecast produced by fallback model gemini/gemini-3.1-flash-lite
-2026-12-23 16:28:18,304 main INFO Reasoning for URL https://www.metaculus.com/questions/46946 (sample 3, model gemini/gemma-4-31b-it): (a) The outcome will be known when the Korea Customs Service releases the preliminary trade data for the first 20 days of December 2026, which typically occurs around December 21, 2026. There are approximately 9 days remaining.
-
-(b) The status quo is a strong upward trajectory in exports. With $37.7 billion recorded in just the first 10 days of December, the country is on pace to significantly exceed the $75 billion threshold, assuming the momentum of the semiconductor boom continues through the second 10-day period.
-
-(c) A "No" outcome would occur if there is a sudden, sharp contraction in global demand for semiconductors or a significant supply chain disruption in the second 10 days of December (Dec 11–20), causing the export value for that period to drop significantly below the $37.3 billion required to cross the $75 billion mark.
-
-(d) A "Yes" outcome is highly likely if the current trend holds. Given that the first 10 days reached $37.7 billion, South Korea only needs to export approximately $37.3 billion in the next 10 days to reach the $75 billion threshold. Given the reported 243.8% surge in semiconductor exports, it is statistically probable that the momentum will carry the total over the $75 billion mark.
-
-**Rationale:**
-The data from the first 10 days of December 2026 is exceptionally strong, with exports reaching $37.7 billion—a record for that specific 10-day window. This performance is driven by a massive 243.8% increase in semiconductor shipments. Historically, the second 10-day period of the month often sees similar or slightly higher volumes than the first. If the current growth rate persists, the total for the first 20 days is mathematically projected to land well above $75 billion (potentially approaching $75–$80 billion). While external shocks are always a risk, the momentum provided by the AI-driven semiconductor cycle is currently robust enough to make the $75 billion target highly achievable.
-
-Probability: 90%
-2026-12-23 16:28:18,304 main INFO Forecasted URL https://www.metaculus.com/questions/46946 with prediction: 0.9.
-2026-12-23 16:28:18,304 llm_guard WARNING Ensemble model gemini/gemini-3.5-flash failed (gemini/gemini-3.5-flash daily quota exhausted earlier in this run); using normal chain
-2026-12-23 16:29:17,720 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
-2026-12-23 16:29:27,950 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
-2026-12-23 16:30:06,838 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+2026-12-23 16:40:01,346 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in d); retry in 30s
-2026-12-23 16:30:37,084 llm_guard WARNING gemini/gemma-4-31b-it attempt 4/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+2026-12-23 16:41:50,669 main INFO Reasoning for URL https://www.metaculus.com/questions/46946 (sample 0, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known: Approximately 9 to 10 days (the Korea Customs Service typically releases the 1–20 day data on the 21st or 22nd of the month).
+
+(b) The status quo outcome if nothing changed: Yes. The current export value for December 1–10 is US$37.7 billion. If this daily average (US$3.77 billion/day) continues for the next 10 days, the total for December 1–20 would be US$75.4 billion, which exceeds the US$75 billion threshold.
+
+(c) A brief description of a scenario that results in a No outcome: A slight deceleration in export activity during the second 10-day period (December 11–20). If the daily average drops by just 1.1% (to approximately US$3.73 billion per day or less), the total will fall to US$75 billion or below. This could happen if the "record" first 10 days were due to front-loading of shipments or a one-time surge in semiconductor exports that does not sustain through the 20th.
+
+(d) A brief description of a scenario that results in a Yes outcome: The current momentum in semiconductor exports continues or stabilizes. Since the first 10 days already reached US$37.7 billion, the second 10 days only need to reach US$37.3 billion to satisfy the condition. Given that November 1–20 recorded US$77.4 billion, the economy has already demonstrated the capacity to exceed this threshold in a similar timeframe.
+
+**Rationale:**
+The current data is very promising. South Korea has already secured US$37.7 billion in the first 10 days of December. To reach the US$75 billion target, they need an additional US$37.3 billion over the next 10 days. This requires a daily average of US$3.73 billion, which is slightly *lower* than the current daily average of US$3.77 billion.
+
+Furthermore, the broader trend for 2026 shows significant growth: October (1–20) was US$61.6 billion, and November (1–20) was US$77.4 billion. The fact that the first 10 days of December are already a "record" and driven by a massive surge in semiconductors suggests strong structural momentum. While the margin for error is relatively slim (a difference of only US$400 million over 10 days), the trajectory from October to December is steeply upward, and the current pace is already sufficient to hit the target.
+
+Probability: 75%
+2026-12-23 16:41:50,670 main INFO Forecasted URL https://www.metaculus.com/questions/46946 with prediction: 0.75.
+16:41:50 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-23 16:41:52,736 main INFO Reasoning for URL https://www.metaculus.com/questions/46946 (sample 1, model gemini/gemini-3.1-flash-lite): (a) The outcome will be known when the Korea Customs Service releases the preliminary trade data for December 1–20, 2026, which is expected around December 21–22, 2026. This is approximately 9–10 days from today.
+
+(b) The status quo is a strong start to the month, with $37.7 billion recorded in the first 10 days. If the second 10-day period (Dec 11–20) mirrors the first, the total would be approximately $75.4 billion, which is slightly above the threshold.
+
+(c) A "No" outcome occurs if the momentum from the first 10 days fails to sustain through the second 10-day window. This could happen if the semiconductor surge was front-loaded due to specific shipping schedules or if there is a sudden cooling in global demand or logistical bottlenecks in the final week before the reporting cutoff, resulting in a second 10-day period of $37.3 billion or less.
+
+(d) A "Yes" outcome occurs if the current momentum in the semiconductor sector continues or accelerates. Given that November 2026 saw $77.4 billion in the first 20 days, the current $37.7 billion start suggests that December is tracking closely to, or potentially exceeding, November's performance. If the second 10-day period maintains the current pace, the total will comfortably exceed $75 billion.
+
+**Rationale:**
+The data for the first 10 days of December ($37.7 billion) is exceptionally strong, representing a record for that period. Historically, the first 20 days of a month often show a similar or slightly higher volume than the first 10 days, as shipping and customs processing often ramp up toward the end of the month. Comparing this to the November 2026 data ($77.4 billion for the first 20 days), the current trajectory suggests that December is performing at a level consistent with, or slightly above, the previous month. While there is inherent volatility in monthly trade data, the "status quo" of high semiconductor demand provides a strong anchor for the projection. Given that the first 10 days have already put us halfway to the goal, and the second 10 days historically carry significant weight, the probability of exceeding the $75 billion threshold is high.
+
+Probability: 78%
+2026-12-23 16:41:52,738 main INFO Forecasted URL https://www.metaculus.com/questions/46946 with prediction: 0.78.
+2026-12-23 16:44:03,457 main INFO Reasoning for URL https://www.metaculus.com/questions/46946 (sample 2, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known: Approximately 9 to 11 days (the Korea Customs Service typically releases the 1–20 day data on the 21st or 22nd of the month).
+
+(b) The status quo outcome if nothing changed: Yes. The current run rate for the first 10 days of December 2026 is US$37.7 billion. If the second 10-day period (December 11–20) performs at the same level, the total would be US$75.4 billion, which exceeds the US$75 billion threshold.
+
+(c) A brief description of a scenario that results in a No outcome: A scenario where exports in the second 10-day window (December 11–20) drop by more than 1.1% compared to the first 10 days (falling below US$37.3 billion), potentially due to a sudden logistics disruption, a sharp correction in semiconductor shipments after the initial surge, or significant front-loading of exports in the first 10 days of the month.
+
+(d) A brief description of a scenario that results in a Yes outcome: A scenario where the strong momentum seen in the first 10 days of December continues, with exports for December 11–20 remaining at or above US$37.3 billion, supported by the ongoing surge in semiconductor exports and the general upward trend observed in October and November 2026.
+
+Rationale:
+The current data is very promising. South Korea's exports for December 1–10 reached US$37.7 billion, which is described as a record for that specific window. To exceed the US$75 billion target for the first 20 days, the country needs to export at least US$37.3 billion in the subsequent 10 days. This requires the second 10-day period to perform at approximately 98.7% of the pace of the first 10 days.
+
+Given the strong trajectory from October (US$61.6 billion for 20 days) to November (US$77.4 billion for 20 days), there is significant upward momentum. The massive surge in semiconductors (243.8%) suggests a structural or cyclical boom rather than a one-day fluke. While the first 10 days being a "record" could imply a slight risk of mean reversion or front-loading, the margin required to hit the target is very slim (only a 1.1% decrease from the current pace is allowed before the outcome becomes "No"). In most trade cycles, a drop of only 1% over a 10-day period is unlikely unless a major external shock occurs. Therefore, the probability of a "Yes" outcome is high.
+
+Probability: 88%
+2026-12-23 16:44:03,458 main INFO Forecasted URL https://www.metaculus.com/questions/46946 with prediction: 0.88.
+2026-12-23 16:44:03,613 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
+2026-12-23 16:44:13,843 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
+2026-12-23 16:46:23,573 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 30s
+2026-12-23 16:46:53,895 llm_guard WARNING gemini/gemma-4-31b-it attempt 4/4 failed (litellm.ServiceUnavailableError: GeminiException - {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in d); retry in 40s
-2026-12-23 16:30:37,084 llm_guard WARNING Primary forecaster gemini/gemma-4-31b-it failed, falling back: litellm.ServiceUnavailableError: GeminiException - {
+2026-12-23 16:46:53,895 llm_guard WARNING Primary forecaster gemini/gemma-4-31b-it failed, falling back: litellm.ServiceUnavailableError: GeminiException - {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
-16:30:37 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
-2026-12-23 16:30:41,047 llm_guard INFO Forecast produced by fallback model gemini/gemini-3.1-flash-lite
-2026-12-23 16:30:41,048 main INFO Reasoning for URL https://www.metaculus.com/questions/46946 (sample 4, model gemini/gemini-3.5-flash): (a) The outcome will be known when the Korea Customs Service releases the preliminary trade data for the first 20 days of December 2026, which typically occurs around December 21, 2026. There are approximately 9 days remaining.
+16:46:53 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-23 16:47:00,794 llm_guard WARNING gemini/gemini-3.1-flash-lite attempt 1/3 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
+16:47:10 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-23 16:47:11,031 llm_guard WARNING gemini/gemini-3.1-flash-lite attempt 2/3 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
+16:47:31 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-23 16:47:33,762 llm_guard INFO Forecast produced by fallback model gemini/gemini-3.1-flash-lite
+2026-12-23 16:47:33,762 main INFO Reasoning for URL https://www.metaculus.com/questions/46946 (sample 3, model gemini/gemma-4-31b-it): (a) The time left until the outcome is known is approximately 9 days (the Korea Customs Service typically releases the data for the first 20 days of the month around the 21st of the month).
 
-(b) The status quo is a strong upward trajectory in exports. With $37.7 billion recorded in the first 10 days of December, the country is on pace to significantly exceed the $75 billion threshold, provided the momentum in semiconductor shipments (which accounted for nearly half of the first 10 days' total) continues through the second 10-day period.
+(b) The status quo outcome is **Yes**. South Korea exported $37.7 billion in the first 10 days of December 2026. If this momentum continues linearly for the next 10 days, the total for the first 20 days would be approximately $75.4 billion, which exceeds the $75 billion threshold.
 
-(c) A "No" outcome would occur if there is a sudden, sharp contraction in global demand for semiconductors or a significant supply chain disruption in the second 10 days of December, causing exports for the December 11–20 period to fall below $37.3 billion (the difference required to reach the $75 billion total).
+(c) A scenario resulting in a **No** outcome: Export growth in the second 10-day period (Dec 11–20) slows significantly compared to the first 10 days. This could occur if there are fewer working days in the latter half of the month, a sudden supply chain disruption in the semiconductor sector, or a cooling of the AI-driven demand that has been the primary engine for the recent record-breaking export figures.
 
-(d) A "Yes" outcome would occur if the current export momentum holds. Given that the first 10 days reached $37.7 billion, South Korea only needs to maintain a similar level of export activity in the next 10 days to surpass the $75 billion mark. The current semiconductor boom, which saw a 243.8% surge in the first 10 days, provides a very high probability that the total will exceed the target.
-
-Rationale:
-The data from the first 10 days of December 2026 is exceptionally strong, with $37.7 billion in exports. Historically, the first 20 days of a month often show a similar or slightly higher volume than the first 10 days. Since the country has already achieved more than 50% of the required $75 billion target in just the first 10 days, and given the sustained "AI chip boom" cited in recent reports, it is highly probable that the total for the first 20 days will comfortably exceed $75 billion. The trend of record-breaking export performance throughout late 2026 supports a high-confidence forecast.
-
-Probability: 95%
-2026-12-23 16:30:41,048 main INFO Forecasted URL https://www.metaculus.com/questions/46946 with prediction: 0.95.
-16:30:41 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
-2026-12-23 16:30:43,733 main INFO Reasoning for URL https://www.metaculus.com/questions/46946 (sample 5, model gemini/gemini-3.1-flash-lite): (a) The outcome will be known when the Korea Customs Service releases the preliminary trade data for the first 20 days of December 2026, which typically occurs around December 21, 2026. There are approximately 9 days remaining.
-
-(b) The status quo is a strong upward trend in exports, driven by a massive surge in semiconductor demand. With $37.7 billion exported in the first 10 days of December, the country is currently on pace to exceed the $75 billion threshold, assuming the momentum continues through the second 10-day period.
-
-(c) A "No" outcome would occur if there is a sharp, unexpected deceleration in global demand for semiconductors or a significant supply-chain disruption in the second 10-day period (Dec 11–20), causing the export value for that period to fall significantly below the $37.3 billion required to cross the $75 billion total.
-
-(d) A "Yes" outcome would occur if the current momentum holds, with semiconductor shipments remaining elevated and other key export sectors maintaining their current growth trajectory, leading to a total for the first 20 days that surpasses the $75 billion mark.
+(d) A scenario resulting in a **Yes** outcome: The semiconductor "super-cycle" continues unabated. Given that semiconductor exports surged 243.8% in the first 10 days of December, if this high-value shipment volume remains consistent through the 20th, the total will comfortably exceed $75 billion, likely reaching into the $76–78 billion range.
 
 **Rationale:**
-The data from the first 10 days of December 2026 is exceptionally strong, with exports reaching $37.7 billion—an 83.4% increase year-on-year. This is largely fueled by a 243.8% surge in semiconductor exports. Historically, the first 20 days of a month often show higher cumulative totals than the first 10 days, and given that November 2026 exports for the first 20 days were $77.4 billion, reaching $75 billion for the first 20 days of December is highly probable. The current "AI boom" appears to be sustaining these record-breaking levels. While volatility is possible, the current trajectory strongly points toward exceeding the $75 billion threshold.
+The data from the first 10 days of December 2026 is extremely strong, with exports reaching $37.7 billion. This is a record for that specific 10-day period. Historically, the first 20 days of a month often show a similar or slightly higher volume than the first 10 days, depending on the number of working days. With November's 20-day total reaching $77.4 billion and the current December trajectory showing an 83.4% year-on-year increase, the momentum is heavily skewed toward exceeding the $75 billion mark. While volatility in trade is possible, the massive surge in semiconductor shipments (which are currently driving the economy) suggests that the $75 billion threshold is more likely to be breached than not.
+
+Probability: 85%
+2026-12-23 16:47:33,763 main INFO Forecasted URL https://www.metaculus.com/questions/46946 with prediction: 0.85.
+16:47:33 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-23 16:47:35,602 main INFO Reasoning for URL https://www.metaculus.com/questions/46946 (sample 4, model gemini/gemini-3.1-flash-lite): (a) The time left until the outcome is known is approximately 9 days (the Korea Customs Service typically releases the data for the first 20 days of the month around the 21st or 22nd of the month).
+
+(b) The status quo outcome is **Yes**. South Korea exported $37.7 billion in the first 10 days of December 2026. If the export pace remains consistent or follows typical seasonal patterns for the second 10-day period of the month, the total for the first 20 days is highly likely to exceed $75 billion.
+
+(c) A scenario that results in a **No** outcome: A sudden, sharp contraction in global semiconductor demand or a significant supply chain disruption occurring between December 11 and December 20, causing the export value for the second 10-day period to drop significantly below the $37.3 billion required to cross the $75 billion threshold.
+
+(d) A scenario that results in a **Yes** outcome: The current momentum—driven by a 243.8% surge in semiconductor exports—continues through the remainder of the 20-day period. Given that the first 10 days already reached $37.7 billion, maintaining a similar daily average (or even a slight decline) would easily push the cumulative total past the $75 billion mark.
+
+**Rationale:**
+The data for the first 10 days of December 2026 is exceptionally strong, with $37.7 billion in exports. This represents a record for that specific period and a massive 83.4% year-on-year increase. Historically, the first 20 days of a month often see a similar or slightly higher volume than the first 10 days, depending on the number of working days. With the semiconductor sector—the primary engine of South Korea's current export boom—showing no signs of cooling in the provided reports, it is mathematically probable that the second 10-day period will contribute at least another $37.3 billion, reaching the $75 billion target. The momentum from November (where exports reached $121.6 billion for the full month) supports the continuation of this trend.
 
 Probability: 90%
-2026-12-23 16:30:43,733 main INFO Forecasted URL https://www.metaculus.com/questions/46946 with prediction: 0.9.
-2026-12-23 16:30:43,734 backtest_raw WARNING daily quota hit: ['gemini/gemini-3.5-flash']
+2026-12-23 16:47:35,603 main INFO Forecasted URL https://www.metaculus.com/questions/46946 with prediction: 0.9.
+2026-12-23 16:47:35,904 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
+2026-12-23 16:48:15,970 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
+2026-12-23 16:48:36,251 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 30s
+2026-12-23 16:49:14,954 llm_guard WARNING gemini/gemma-4-31b-it attempt 4/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 40s
+2026-12-23 16:49:14,954 llm_guard WARNING Primary forecaster gemini/gemma-4-31b-it failed, falling back: litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+16:49:14 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-23 16:49:17,992 llm_guard INFO Forecast produced by fallback model gemini/gemini-3.1-flash-lite
+2026-12-23 16:49:17,992 main INFO Reasoning for URL https://www.metaculus.com/questions/46946 (sample 5, model gemini/gemma-4-31b-it): (a) The outcome will be known when the Korea Customs Service releases the preliminary data for the first 20 days of December 2026, which typically occurs around December 21–22, 2026. There are approximately 9–10 days remaining.
+
+(b) The status quo is a strong upward trajectory in exports, evidenced by the record-breaking $37.7 billion recorded in just the first 10 days of December. If this momentum continues at a similar pace for the next 10 days, the total for the 20-day period would likely exceed $75 billion.
+
+(c) A "No" outcome would occur if there is a significant, abrupt deceleration in export activity during the second 10-day period of December. This could be triggered by sudden supply chain disruptions, a sharp cooling in global semiconductor demand, or logistical bottlenecks that prevent the high volume seen in the first 10 days from being sustained through the 20th.
+
+(d) A "Yes" outcome is highly probable if the current momentum holds. Given that the first 10 days reached $37.7 billion, the country only needs to match that performance in the subsequent 10 days to reach $75.4 billion. Given the reported 243.8% surge in semiconductor exports, which are currently driving record-breaking figures, it is statistically likely that the second 10-day period will be at least as productive as the first.
+
+Rationale: The data from December 1–10, 2026, is exceptionally strong, setting an all-time record for that specific 10-day window. With $37.7 billion already secured, the threshold of $75 billion requires an average of $3.73 billion per day for the remaining 10 days. Given that the average daily export value for the first 10 days was $4.43 billion, the current trend is well above the required pace. Unless there is a catastrophic and unforeseen event in the next week, the momentum of the AI-driven semiconductor boom makes crossing the $75 billion mark the most likely outcome.
+
+Probability: 85%
+2026-12-23 16:49:17,993 main INFO Forecasted URL https://www.metaculus.com/questions/46946 with prediction: 0.85.
+2026-12-23 16:49:17,995 backtest_raw INFO 46946 y=1 summary=0.565 raw=0.600 same_models=False
+2026-12-23 16:49:19,376 free_research WARNING Wikipedia failed for 'UK Maritime Trade Operations': Expecting value: line 1 column 1 (char 0)
+2026-12-23 16:49:29,493 free_research WARNING GDELT failed for 'UKMTO recent ship attack incidents': 
+2026-12-23 16:49:30,956 main INFO Found Research for URL https://www.metaculus.com/questions/46942:
+Research brief compiled 2026-12-11 (UTC) from Google News, GDELT, Wikipedia, Keenable web search, and resolution-source pages:
+
+As of 2026-12-11, the UK Maritime Trade Operations (UKMTO) has documented a high frequency of maritime incidents in the Persian Gulf, Strait of Hormuz, and Gulf of Oman.
+
+**Recent Developments:**
+*   **2026-12-10:** UKMTO Advisory Update 121 confirms that between 01 Dec and 10 Dec, three tankers were struck by unknown projectiles in the Strait of Hormuz, including incidents UKMTO 236-26 and UKMTO 237-26 on 07 Dec (ukmto.org).
+*   **2026-12-09:** News reports identify the LNG carrier *Umm Slal* as a target of a recent attack in the vicinity of the Strait of Hormuz (ANI News; Riviera Maritime Media).
+*   **2026-12-08:** Multiple media outlets confirmed attacks on vessels in the Arabian Gulf and near the Strait of Hormuz, resulting in at least one death (Marine Link; Offshore Energy; Riviera Maritime Media).
+
+**Resolution Criteria Status:**
+The question specifies that resolution depends on the occurrence of 4 or more UKMTO-numbered "Attack" incidents in the specified waters with a timestamp **after December 13, 2026 (UTC)** and **before December 21, 2026**. 
+
+The current date is 2026-12-11. As the relevant time window for the second complete week of December 2026 has not yet commenced, no incidents meeting the temporal criteria for resolution have occurred. Available data confirms a consistent pattern of attacks throughout early December, but these precede the required observation period defined in the resolution criteria. The UKMTO Recent Incidents portal was last archived on 2026-12-08, and per the provided warning, static views of the portal may not reflect current, real-time data.
+
+Prediction markets: not used in backtest.
+
+=== RESOLUTION SOURCE PAGE EXTRACT (raw text from page(s) named in the resolution criteria; check the date shown; may be outdated or partial) ===
+Page https://www.ukmto.org/recent-incidents (archived 2026-12-08; WARNING: this page likely loads its data with JavaScript, so this static copy may show empty tables or zero counts that are NOT the real values; do not treat missing/zero figures on it as evidence):
+Phone: +44 (0) 2392 222065
+Emergency Phone: +44 (0) 2392 222060
+2026-12-23 16:50:50,123 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
+2026-12-23 16:51:19,337 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
+2026-12-23 16:51:39,642 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 30s
+2026-12-23 16:54:05,842 main INFO Reasoning for URL https://www.metaculus.com/questions/46942 (sample 0, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known is approximately 10 days (the window ends December 21, 2026, with final resolution by January 8, 2027).
+
+(b) The status quo outcome is **No**. While the region is currently experiencing a high volume of attacks, the requirement for 4 or more specific "Attack" classifications within a narrow 8-day window is a high threshold.
+
+(c) A **No** outcome occurs if the intensity of the conflict decreases, a temporary ceasefire is reached, or if the UKMTO records 3 or fewer incidents classified specifically as "Attacks" between December 13 and December 21, 2026.
+
+(d) A **Yes** outcome occurs if the current trend of aggression continues or escalates, resulting in 4 or more distinct UKMTO-numbered incidents classified as "Attacks" in the Persian Gulf, Strait of Hormuz, or Gulf of Oman during the specified window.
+
+**Rationale:**
+The current environment is one of active conflict ("the Iran War"), and the research brief indicates a high frequency of maritime incidents. Between December 1 and December 10, at least three tankers were struck by projectiles, with additional attacks reported on December 8 and 9. This suggests a current rate of approximately 0.3 to 0.5 attacks per day.
+
+For the window of December 13 to December 21 (8 days), an average rate of 0.5 attacks per day would yield an expected value of 4 attacks. Using a Poisson distribution, if the mean ($\lambda$) is 4, the probability of observing 4 or more events is approximately 56.6%. If the mean is lower (e.g., 0.3 attacks per day, $\lambda = 2.4$), the probability of 4 or more events drops to approximately 22%.
+
+However, I must account for the specific resolution criteria: the incidents must be "UKMTO-numbered" and "classified as an Attack." UKMTO often records many "incidents" (such as suspicious approaches or boarding attempts) that are not classified as "Attacks." The strictness of this classification typically lowers the count compared to general news reports. Given the high volatility of the "Iran War" context, clusters of attacks are likely, but the requirement for 4 distinct "Attack" classifications in just over a week remains a significant hurdle. I lean slightly toward "No" because the status quo of maritime conflict, while intense, often fluctuates, and 4 is a relatively high bar for a single week.
+
+Probability: 45%
+2026-12-23 16:54:05,844 main INFO Forecasted URL https://www.metaculus.com/questions/46942 with prediction: 0.45.
+16:54:05 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-23 16:54:08,040 main INFO Reasoning for URL https://www.metaculus.com/questions/46942 (sample 1, model gemini/gemini-3.1-flash-lite): (a) The time left until the outcome is known: The observation window is December 14, 2026, through December 20, 2026. The resolution deadline is January 8, 2027. We are currently at December 11, 2026, so the window begins in approximately 3 days.
+
+(b) The status quo outcome: Based on the recent data from early December (incidents 236-26 and 237-26 occurring on December 7), there is a baseline of roughly 0.2 to 0.3 incidents per day. Extrapolating this to the 7-day window (Dec 14–20), we would expect approximately 1.5 to 2 incidents. Therefore, the status quo outcome is "No."
+
+(c) Scenario resulting in a "No" outcome: The current intensity of the conflict remains steady or slightly declines due to increased naval patrols or diplomatic de-escalation efforts. The UKMTO records fewer than 4 incidents during the specified week, falling short of the threshold.
+
+(d) Scenario resulting in a "Yes" outcome: A significant escalation in the "Iran War" occurs, characterized by a coordinated campaign or a surge in asymmetric warfare tactics (e.g., drone swarms or rapid-fire missile strikes) targeting commercial shipping in the Strait of Hormuz. This leads to a spike in activity where 4 or more distinct "Attack" incidents are verified and logged by UKMTO within the 7-day window.
+
+**Rationale:**
+Forecasting maritime conflict requires balancing the "base rate" of recent activity against the potential for sudden escalatory shocks. While the region is currently volatile, hitting a threshold of 4+ attacks in a single week is a high bar that requires a specific, sustained operational tempo. 
+
+The current data shows an average of roughly 2 incidents every 10 days. To reach 4 incidents in 7 days, the frequency would need to double compared to the early December baseline. While "Iran War" conditions suggest high volatility, maritime security forces often respond to such spikes with increased protective measures, which can suppress the number of successful or attempted attacks. Given that the status quo is below the threshold, and there is no specific intelligence provided suggesting a planned surge for that exact week, I am assigning a probability that reflects a moderate risk of escalation but favors the historical trend of lower-intensity, sporadic incidents.
+
+Probability: 35%
+2026-12-23 16:54:08,041 main INFO Forecasted URL https://www.metaculus.com/questions/46942 with prediction: 0.35.
+2026-12-23 16:54:45,357 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
+2026-12-23 16:55:24,771 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
+2026-12-23 16:55:45,049 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 30s
+2026-12-23 16:56:23,815 llm_guard WARNING gemini/gemma-4-31b-it attempt 4/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 40s
+2026-12-23 16:56:23,815 llm_guard WARNING Primary forecaster gemini/gemma-4-31b-it failed, falling back: litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+16:56:23 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-23 16:56:25,802 llm_guard INFO Forecast produced by fallback model gemini/gemini-3.1-flash-lite
+2026-12-23 16:56:25,804 main INFO Reasoning for URL https://www.metaculus.com/questions/46942 (sample 2, model gemini/gemma-4-31b-it): (a) The time left until the outcome is known: The observation window is December 14, 2026, through December 20, 2026. The resolution deadline is January 8, 2027. We are currently at December 11, 2026, so the window begins in approximately 3 days.
+
+(b) The status quo outcome: The status quo is a high-intensity conflict environment. Recent data (Dec 1–10) shows 3 confirmed attacks in 10 days. Extrapolating this rate suggests approximately 1.8 to 2.1 attacks per week. Therefore, the status quo outcome is "No," as the current frequency is below the threshold of 4.
+
+(c) Scenario for a "No" outcome: The conflict remains at its current, albeit elevated, baseline. Diplomatic pressure, increased naval patrols by international coalitions, or a tactical pause by the belligerents results in fewer than 4 incidents being classified as "Attacks" by the UKMTO during that specific seven-day window.
+
+(d) Scenario for a "Yes" outcome: A significant escalation occurs, such as a coordinated "swarm" campaign or a widening of the conflict zone, leading to a surge in activity. If the belligerents shift to a high-tempo strategy to disrupt shipping lanes during the mid-December period, the frequency of attacks could spike to 4 or more within the specified week.
+
+**Rationale:**
+Forecasting maritime security incidents requires balancing the "base rate" of activity against the potential for sudden escalation. The current data shows a consistent but moderate rate of attacks (roughly 0.3 per day). To reach 4 attacks in 7 days, the daily rate would need to increase to approximately 0.57 per day—nearly double the current observed frequency. While the region is volatile, historical patterns in maritime conflicts often show "bursty" behavior rather than sustained, linear increases. Without evidence of a specific planned escalation or a major shift in strategic intent, the most statistically sound approach is to favor the status quo. While the situation is dangerous, the threshold of 4 incidents in a single week is a high bar that exceeds the recent average. I am adjusting the probability slightly upward from the baseline due to the inherent volatility of the "Iran War" context, but maintaining a "No" as the more likely outcome.
+
+Probability: 35%
+2026-12-23 16:56:25,804 main INFO Forecasted URL https://www.metaculus.com/questions/46942 with prediction: 0.35.
+2026-12-23 16:57:41,654 main INFO Reasoning for URL https://www.metaculus.com/questions/46942 (sample 3, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known: The target window is December 14 to December 20, 2026. Today is December 11, 2026. The outcome will be determined shortly after December 20, 2026, and no later than January 8, 2027.
+
+(b) The status quo outcome if nothing changed: Yes. The current rate of attacks in the region is very high, with at least 5 attacks recorded by the UKMTO between December 4 and December 8 (UKMTO 230-26, 231-26, 233-26, 236-26, and 237-26). This averages to more than one attack per day during that period.
+
+(c) A brief description of a scenario that results in a No outcome: A sudden diplomatic breakthrough or ceasefire in the "Iran War" leads to a cessation of hostilities, or the UKMTO changes its classification criteria such that incidents are no longer labeled as "Attacks," or there is a technical failure/delay in updating the portal.
+
+(d) A brief description of a scenario that results in a Yes outcome: The current intensity of the conflict persists or escalates, resulting in 4 or more incidents in the Persian Gulf, Strait of Hormuz, or Gulf of Oman that the UKMTO classifies as "Attacks" between December 14 and December 20, 2026.
+
+Rationale:
+The current data indicates a high frequency of maritime attacks in the specified regions. Between December 4 and December 8, 2026, the UKMTO recorded 5 distinct attacks (UKMTO 230, 231, 233, 236, and 237). This suggests a rate of approximately 1.25 attacks per day. If this rate continues into the second complete week of December (December 14–20), we would expect approximately 8-9 attacks, which is well above the threshold of 4. Even if the frequency drops significantly, the "near-daily event" description from Al Jazeera suggests a sustained level of volatility. While there is always a risk of sudden de-escalation or reporting anomalies, the current momentum of the "Iran War" and the recent cluster of incidents make a "Yes" outcome highly probable.
+
+Probability: 75%
+2026-12-23 16:57:41,655 main INFO Forecasted URL https://www.metaculus.com/questions/46942 with prediction: 0.75.
+16:57:41 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-23 16:57:43,520 main INFO Reasoning for URL https://www.metaculus.com/questions/46942 (sample 4, model gemini/gemini-3.1-flash-lite): (a) The time left until the outcome is known is approximately 3 weeks. The observation window for the question is December 14, 2026, through December 20, 2026.
+
+(b) The status quo outcome is **No**. While there has been a high frequency of maritime incidents in the region (averaging several per week in early December 2026), the question requires a specific threshold of 4 or more "Attack" classifications within a single 7-day window.
+
+(c) A scenario resulting in a **No** outcome is one where the current intensity of attacks either plateaus or decreases, or where incidents occur but are classified by UKMTO as "suspicious approaches" or "harassment" rather than the specific "Attack" classification required for the resolution criteria.
+
+(d) A scenario resulting in a **Yes** outcome is one where the current trend of regional escalation continues or intensifies, leading to a surge in kinetic activity (e.g., projectile strikes or boarding attempts) that UKMTO formally logs as 4 or more "Attacks" within the specified seven-day window in mid-December.
+
+**Rationale:**
+The research material indicates that the region is currently experiencing a high level of maritime insecurity. Between December 4 and December 8, 2026, UKMTO recorded multiple incidents (e.g., 230-26, 231-26, 233-26, 236-26, 237-26). This demonstrates that the capacity for frequent attacks exists. However, the question asks for a specific count in the *second complete week of December* (Dec 14–20). 
+
+While the current rate is high, "attacks" are often sporadic and reactive to geopolitical triggers. Forecasting 4+ attacks in a single week requires a sustained high-intensity conflict environment. Given that the current average is roughly 3-5 incidents per week, the threshold of 4 is well within the realm of possibility, but it is not a statistical certainty. I am weighing the status quo (continued regional tension) against the volatility of these events, leading to a moderate probability.
+
+Probability: 45%
+2026-12-23 16:57:43,521 main INFO Forecasted URL https://www.metaculus.com/questions/46942 with prediction: 0.45.
+2026-12-23 16:58:14,983 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
+2026-12-23 16:59:14,950 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
+2026-12-23 16:59:35,679 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 30s
+2026-12-23 17:00:06,257 llm_guard WARNING gemini/gemma-4-31b-it attempt 4/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 40s
+2026-12-23 17:00:06,257 llm_guard WARNING Primary forecaster gemini/gemma-4-31b-it failed, falling back: litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+17:00:06 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-23 17:00:08,378 llm_guard INFO Forecast produced by fallback model gemini/gemini-3.1-flash-lite
+2026-12-23 17:00:08,378 main INFO Reasoning for URL https://www.metaculus.com/questions/46942 (sample 5, model gemini/gemma-4-31b-it): (a) The outcome of this question will be known after December 21, 2026, with the final resolution deadline being January 8, 2027. There are approximately 10 days remaining until the observation window begins.
+
+(b) The status quo is a high-intensity conflict environment in the Persian Gulf and Strait of Hormuz. Recent data (early December 2026) shows a consistent pattern of "near-daily" attacks or incidents involving tankers, with multiple UKMTO-numbered incidents occurring within single-week periods. If this current tempo of hostilities persists through mid-December, the threshold of 4 attacks is highly likely to be met.
+
+(c) A "No" outcome would occur if there is a sudden, significant de-escalation in the region between December 14 and December 20, 2026. This could be triggered by a diplomatic breakthrough, a temporary ceasefire, or a strategic decision by the involved parties to pause maritime hostilities during that specific week, resulting in fewer than 4 recorded "Attack" classifications by the UKMTO.
+
+(d) A "Yes" outcome would occur if the current trend of maritime aggression continues. Given that the UKMTO has been recording multiple attacks per week throughout late November and early December (e.g., UKMTO 236-26 and 237-26 occurring within a very short window), a continuation of this operational tempo would easily result in 4 or more incidents being classified as "Attacks" during the seven-day window of December 14–20.
+
+Rationale: The provided research indicates that the region is currently experiencing a high frequency of maritime security incidents. With the IMO confirming over 150 incidents and the UKMTO issuing near-daily advisories, the baseline probability for 4 attacks in a 7-day period is high. While the "status quo" usually implies stability, in this specific context, the status quo is defined by an ongoing, active conflict. Unless there is a specific reason to expect a total cessation of hostilities during the second week of December, the historical data from the preceding weeks strongly supports the likelihood of meeting the threshold.
+
+Probability: 85%
+2026-12-23 17:00:08,378 main INFO Forecasted URL https://www.metaculus.com/questions/46942 with prediction: 0.85.
+2026-12-23 17:00:08,380 backtest_raw INFO 46942 y=1 summary=0.350 raw=0.550 same_models=True
+2026-12-23 17:00:10,030 free_research WARNING Wikipedia failed for 'EU sanctions against Russia': Expecting value: line 1 column 1 (char 0)
+2026-12-23 17:00:22,869 free_research WARNING GDELT failed for 'EU 22nd package sanctions Russia status': 
+2026-12-23 17:00:24,716 main INFO Found Research for URL https://www.metaculus.com/questions/46938:
+Research brief compiled 2026-12-10 (UTC) from Google News, GDELT, Wikipedia, Keenable web search, and resolution-source pages:
+
+As of 2026-12-10, the European Union has not formally adopted the 22nd package of sanctions against Russia.
+
+**Recent Developments:**
+*   **2026-12-10:** Multiple sources (Euronews, EUalive, The New Voice of Ukraine, UNITED24 Media) report that EU ambassadors remain deadlocked regarding the 22nd package. Specifically, Bulgaria and Denmark are currently withholding approval due to concerns over proposed restrictions on Russian athletes and tourists, as well as the potential impact of these sanctions on Bulgaria’s domestic sporting sector.
+*   **2026-12-10:** Reuters and BigGo Finance report that the proposed package includes a ban on the crypto exchange KuCoin, which has pushed back against its inclusion.
+*   **2026-12-09:** REFORM.news noted the possibility of approval on December 9, 2026, which did not occur.
+*   **2026-11-23:** European Commission President Ursula von der Leyen officially presented the 22nd package, outlining measures such as expanding SWIFT bans to 60 additional banks, targeting crypto platforms, tightening visa rules for Russian ex-combatants, and placing new restrictions on Russian athletes and cultural events.
+
+**Current Status:**
+The package is currently under negotiation. While the European Commission has formally presented the proposal, it requires unanimous agreement by the Council of the European Union to be formally adopted. There are no explicitly scheduled deadlines for this adoption, though the resolution criteria require the formal act to occur before January 1, 2027.
+
+The provided materials are direct and sufficient to determine the current status of the legislative process.
+
+Prediction markets: not used in backtest.
+
+=== RESOLUTION SOURCE PAGE EXTRACT (raw text from page(s) named in the resolution criteria; check the date shown; may be outdated or partial) ===
+Page https://www.eeas.europa.eu/delegations/ukraine/statement-president-von-der-leyen-22nd-package-sanctions-against-russia_en?s=232 (archived 2026-12-02; WARNING: this page likely loads its data with JavaScript, so this static copy may show empty tables or zero counts that are NOT the real values; do not treat missing/zero figures on it as evidence):
+Statement by President von der Leyen on the 22nd package of sanctions against Russia | EEAS
+Statement by President von der Leyen on the 22nd package of sanctions against Russia
+Today, we present our 22nd package of sanctions. The aim is to keep pressure on Russia to end their war of aggression in Ukraine. And we will continue to propose new sanctions until Russia shows genuine intent for a lasting peace in Ukraine. With this package, we are increasing the pressure in three ways. We are striking harder at Russia's ways to finance its war by targeting its banks and crypto 
+Allow me to go into some of the key elements. First, on financial services. We are extending the transaction ban to some 60 Russian banks. All 60 banks will be removed from the SWIFT system. And we are cracking down on the crypto and payment networks. We will focus on Russia but also include third countries that help Russia to evade our sanctions. This is a major focus of our new package. And an i
+Second, on the Russian energy sector. We are expanding the energy services ban so that no European company can help Russia build, operate or repair its energy infrastructures, and notably its refineries. For the first time, this ban also covers electricity services. On the Russian Shadow Fleet, we are listing over 70 more ships. And we are proposing to ban all tanker vessels which are insured in R
+2026-12-23 17:01:36,043 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
+2026-12-23 17:02:57,458 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
+2026-12-23 17:03:29,025 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 30s
+2026-12-23 17:04:57,653 llm_guard WARNING gemini/gemma-4-31b-it attempt 4/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 40s
+2026-12-23 17:04:57,653 llm_guard WARNING Primary forecaster gemini/gemma-4-31b-it failed, falling back: litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+17:04:57 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-23 17:04:59,796 llm_guard INFO Forecast produced by fallback model gemini/gemini-3.1-flash-lite
+2026-12-23 17:04:59,797 main INFO Reasoning for URL https://www.metaculus.com/questions/46938 (sample 0, model gemini/gemma-4-31b-it): (a) There are 21 days remaining until the January 1, 2027 deadline.
+
+(b) The status quo is a deadlock in the Council of the European Union, with Bulgaria and Denmark withholding the necessary unanimous support. If this diplomatic impasse persists, the package will not be adopted before the deadline.
+
+(c) A "No" outcome occurs if the current deadlock continues through the end of December. Given that the European Council typically slows down during the holiday season and requires unanimity, if Bulgaria and Denmark do not secure concessions or political cover regarding their concerns over sporting and tourism sectors, the package will fail to pass before the year ends.
+
+(d) A "Yes" outcome occurs if the European Commission successfully brokers a compromise—likely involving carve-outs or transition periods for the specific sporting and tourism restrictions—allowing for a swift vote among ambassadors or a written procedure before the end of the year.
+
+**Rationale:**
+As of December 10, 2026, the legislative process is stalled. In the EU, unanimity is a high bar, and the specific objections from Bulgaria and Denmark are not trivial; they involve domestic political sensitivities. While there is a strong political will from the Commission to pass the 22nd package, the window for negotiation is extremely narrow. With only three weeks left in the year, and considering the typical bureaucratic slowdowns during the late December holiday period, the probability of reaching a unanimous agreement is low. While last-minute "Brussels compromises" are common, the current public nature of the deadlock suggests that the issues are not yet resolved. I am placing significant weight on the status quo (deadlock) because the time remaining is insufficient for a complex, multi-state negotiation to overcome entrenched national objections.
+
+Probability: 25%
+2026-12-23 17:04:59,797 main INFO Forecasted URL https://www.metaculus.com/questions/46938 with prediction: 0.25.
+17:04:59 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-23 17:05:02,486 main INFO Reasoning for URL https://www.metaculus.com/questions/46938 (sample 1, model gemini/gemini-3.1-flash-lite): (a) The time left until the outcome is known is approximately 21 days (as of December 10, 2026, with a deadline of January 1, 2027).
+
+(b) The status quo outcome is that the package remains deadlocked in the Council of the European Union due to the objections raised by Bulgaria and Denmark, leading to no formal adoption before the deadline.
+
+(c) A scenario resulting in a "No" outcome: The deadlock persists through the end of December. Given the holiday season, EU diplomatic activity typically slows significantly in the final two weeks of the year, making it difficult to achieve the required unanimity among member states before the January 1, 2027, cutoff.
+
+(d) A scenario resulting in a "Yes" outcome: The European Commission and the current EU Presidency successfully mediate a compromise. This could involve offering Bulgaria specific carve-outs or transition periods for its sporting sector, or adjusting the language regarding Russian athletes to satisfy Danish concerns, leading to a swift, unanimous vote in the Council in the final week of December.
+
+**Rationale:**
+As a forecaster, I must weigh the "status quo bias" heavily. EU sanctions packages are notoriously difficult to pass, often requiring weeks of intense negotiation to reconcile the divergent interests of 27 member states. We are currently in a state of deadlock with less than three weeks remaining. While the Commission is clearly pushing for this, the specific objections from Bulgaria and Denmark—which touch on domestic political sensitivities—are not trivial. 
+
+Historically, EU legislative processes often stall during the late December holiday period. For a "Yes" to occur, a breakthrough would need to happen almost immediately to allow for the legal scrubbing and formal adoption procedures. While political pressure to pass the 22nd package is high, the combination of the short timeframe and the specific, stated resistance from member states makes a failure to reach consensus before the new year more likely than not. I am assigning a lower probability to "Yes" because the window for diplomatic maneuvering is closing rapidly.
+
+Probability: 35%
+2026-12-23 17:05:02,487 main INFO Forecasted URL https://www.metaculus.com/questions/46938 with prediction: 0.35.
+2026-12-23 17:05:31,101 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
+2026-12-23 17:05:47,350 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
+2026-12-23 17:06:07,560 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 30s
+2026-12-23 17:06:37,747 llm_guard WARNING gemini/gemma-4-31b-it attempt 4/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 40s
+2026-12-23 17:06:37,747 llm_guard WARNING Primary forecaster gemini/gemma-4-31b-it failed, falling back: litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+17:06:37 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-23 17:06:41,654 llm_guard INFO Forecast produced by fallback model gemini/gemini-3.1-flash-lite
+2026-12-23 17:06:41,655 main INFO Reasoning for URL https://www.metaculus.com/questions/46938 (sample 2, model gemini/gemma-4-31b-it): (a) There are 21 days remaining until the January 1, 2027 deadline.
+
+(b) The status quo is a deadlock in the Council of the European Union, with Bulgaria and Denmark withholding the necessary unanimous support. If this diplomatic impasse persists, the package will not be adopted by the deadline.
+
+(c) A "No" outcome occurs if the current deadlock persists through the end of December. Given the holiday season, EU diplomatic activity typically slows significantly in the final two weeks of the year, making it difficult to resolve contentious issues like the restrictions on athletes and the inclusion of specific crypto exchanges like KuCoin.
+
+(d) A "Yes" outcome occurs if the European Commission successfully brokers a compromise—likely by offering carve-outs or transition periods for Bulgaria’s sporting sector or by adjusting the language regarding the crypto exchange—allowing for a swift, unanimous vote before the end of the year.
+
+**Rationale:**
+As of December 10, 2026, the legislative process is stalled. In the EU, unanimity requirements often lead to protracted negotiations, especially when member states have specific domestic political concerns (e.g., Bulgaria’s sporting sector). While the Commission is pushing for adoption, the window for negotiation is extremely narrow. The final two weeks of December are historically a period of reduced institutional activity in Brussels. While a "Yes" is possible if high-level political pressure is applied, the "status quo bias" in EU sanction negotiations suggests that if a deal is not reached within the next 7–10 days, the likelihood of a breakthrough before the New Year drops precipitously. I am assigning a lower probability to "Yes" because the current public reports of a deadlock suggest the disagreements are substantive rather than procedural.
+
+Probability: 35%
+2026-12-23 17:06:41,655 main INFO Forecasted URL https://www.metaculus.com/questions/46938 with prediction: 0.35.
+2026-12-23 17:06:42,016 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
+2026-12-23 17:07:02,929 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
+2026-12-23 17:07:22,949 llm_guard INFO Gemma token limiter: 11656 tokens used in last minute, waiting 16s
+2026-12-23 17:07:39,102 llm_guard INFO Gemma token limiter: 9976 tokens used in last minute, waiting 4s
+2026-12-23 17:08:40,892 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 30s
+2026-12-23 17:10:29,066 main INFO Reasoning for URL https://www.metaculus.com/questions/46938 (sample 3, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known is 21 days (from December 10, 2026, to January 1, 2027).
+
+(b) The status quo outcome if nothing changed is **No**, as the package has not yet been formally adopted and is currently reported as deadlocked.
+
+(c) A scenario that results in a **No** outcome is one where Bulgaria and Denmark refuse to lift their vetoes over the sports and culture restrictions, and the Council of the European Union is unable to reach a compromise or agree on an amended version of the package before the January 1 deadline.
+
+(d) A scenario that results in a **Yes** outcome is one where the Council of the European Union amends the 22nd package to remove or soften the contentious provisions regarding Russian athletes and tourists, or reaches a diplomatic agreement with Bulgaria and Denmark, allowing for the formal adoption of the package before January 1.
+
+**Rationale:**
+The European Commission presented the 22nd package of sanctions on November 23, 2026. As of December 10, the package is facing a deadlock at the ambassador level, primarily due to objections from Bulgaria and Denmark regarding restrictions on Russian athletes and tourists. 
+
+In the EU's decision-making process for sanctions, unanimity is required. While "deadlock" sounds definitive, it is common for sanctions packages to face initial resistance from one or more member states. These disputes are typically resolved in one of two ways: through diplomatic compromises (side-deals) or by amending the package to remove the specific points of contention. The resolution criteria explicitly allow for an "amended version adopted by the Council," which significantly increases the likelihood of a "Yes" outcome. The core of the package—targeting banks, crypto platforms (like KuCoin), and the energy sector—is likely viewed as too strategically important to abandon over sports and culture restrictions.
+
+Given that there are three weeks remaining, there is sufficient time for the issue to be escalated to the ministerial level, where political deals are typically struck. Historically, the EU has a very high success rate in eventually passing its proposed sanctions packages, even after periods of stalemate. While the current deadlock is a hurdle, the flexibility to amend the package and the strong political will to maintain pressure on Russia make adoption before the end of the year probable.
+
+Probability: 75%
+2026-12-23 17:10:29,067 main INFO Forecasted URL https://www.metaculus.com/questions/46938 with prediction: 0.75.
+17:10:29 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-23 17:10:39,104 main INFO Reasoning for URL https://www.metaculus.com/questions/46938 (sample 4, model gemini/gemini-3.1-flash-lite): (a) The outcome will be known in 21 days (by January 1, 2027).
+
+(b) The status quo is that the 22nd package of sanctions has been proposed by the European Commission (November 23, 2026) but is currently stalled due to disagreements among member states, specifically involving Bulgaria and Denmark.
+
+(c) A "No" outcome would occur if the Council of the European Union fails to reach the required unanimity to formally adopt the package before the end of 2026. This could happen if Bulgaria and Denmark maintain their vetoes over concerns regarding the impact on their domestic sporting and tourism sectors, or if other member states join the opposition, preventing a consensus before the year-end deadline.
+
+(d) A "Yes" outcome would occur if the European Commission and the Presidency of the Council successfully negotiate a compromise with the dissenting member states (Bulgaria and Denmark) in the coming weeks, leading to a formal vote and adoption of the package by the Council before January 1, 2027.
+
+Rationale:
+The 22nd package is currently in the "negotiation phase" among EU ambassadors. While the headlines from December 10, 2026, indicate a deadlock, it is standard practice for EU sanctions packages to face initial resistance from member states with specific national interests. The EU has a strong track record of eventually overcoming these hurdles through diplomatic concessions or minor technical adjustments to the proposed text. Given that the package was presented relatively recently (late November), there is still a window of opportunity for a deal to be struck before the end-of-year recess. However, the explicit mention of "deadlock" and specific national grievances (sporting/tourism impacts) suggests that the path to unanimity is currently obstructed. While the political will to sanction Russia remains high, the time pressure is significant. I assign a high probability to adoption, but account for the risk of a delay into early 2027.
+
+Probability: 75%
+2026-12-23 17:10:39,105 main INFO Forecasted URL https://www.metaculus.com/questions/46938 with prediction: 0.75.
+2026-12-23 17:11:27,537 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
+2026-12-23 17:11:38,068 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
+2026-12-23 17:13:04,919 main INFO Reasoning for URL https://www.metaculus.com/questions/46938 (sample 5, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known is 22 days (from December 10, 2026, to January 1, 2027).
+
+(b) The status quo outcome if nothing changed is **No**, as the package has not yet been formally adopted and is currently reported to be deadlocked.
+
+(c) A scenario that results in a **No** outcome: Bulgaria and Denmark remain steadfast in their opposition to the restrictions on Russian athletes and tourists, and the EU fails to reach a compromise or modify the package sufficiently to gain their approval before the holiday break and the January 1 deadline.
+
+(d) A scenario that results in a **Yes** outcome: The European Commission or the Council modifies the 22nd package—perhaps by introducing exemptions for certain athletes or adjusting the visa restrictions—to satisfy the concerns of Bulgaria and Denmark, leading to a unanimous vote and formal adoption before January 1.
+
+**Rationale:**
+The EU has a consistent track record of adopting sanctions packages against Russia, having already passed 21. While the current reports from December 10 indicate a "deadlock" caused by Bulgaria and Denmark, the points of contention (sports and tourist restrictions) are typically the most flexible areas for negotiation compared to core financial or energy sanctions. 
+
+In EU diplomacy, "deadlocks" at the ambassadorial level are common and often serve as a prelude to a negotiated compromise. Given the strong political momentum to maintain pressure on Russia and the fact that the package has already been presented by the Commission, it is highly probable that a deal will be reached. However, the proximity to the January 1 deadline and the upcoming Christmas/New Year holiday period (which typically slows legislative activity) introduce a non-negligible risk that the package may not be formally adopted in time.
+
+Despite the current friction, the historical pattern of EU sanctions suggests that a compromise is the most likely outcome.
+
+Probability: 75%
+2026-12-23 17:13:04,919 main INFO Forecasted URL https://www.metaculus.com/questions/46938 with prediction: 0.75.
+2026-12-23 17:13:04,921 backtest_raw INFO 46938 y=1 summary=0.350 raw=0.550 same_models=False
+2026-12-23 17:13:06,457 free_research WARNING Wikipedia failed for '2026 G20 Miami summit': Expecting value: line 1 column 1 (char 0)
+2026-12-23 17:13:06,720 free_research WARNING Google News failed for 'history of G20 summits failed consensus': Client error '429 Too Many Requests' for url 'https://news.google.com/rss/search?q=history+of+G20+summits+failed+consensus+after%3A2026-08-12+before%3A2026-12-10&hl=en-US&gl=US&ceid=US:en'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429
+2026-12-23 17:13:16,497 free_research WARNING GDELT failed for '2026 G20 Miami summit consensus status': 
+2026-12-23 17:14:46,638 llm_guard WARNING gemini/gemini-3.1-flash-lite helper attempt 1 failed (litellm.Timeout: Connection timed out. Timeout passed=90.0, time taken=90.112 seconds); retry in 6s
+2026-12-23 17:14:58,902 main INFO Found Research for URL https://www.metaculus.com/questions/46936:
+Research brief compiled 2026-12-10 (UTC) from Google News, GDELT, Wikipedia, Keenable web search, and resolution-source pages:
+
+The 2026 G20 Miami summit is scheduled to take place on December 14–15, 2026, at the Trump National Doral Miami (Wikipedia, 2026-12-08). As of December 10, 2026, the summit has not yet occurred; therefore, no leaders' declaration has been adopted.
+
+Recent developments indicate significant diplomatic tensions surrounding the upcoming summit:
+*   **Exclusion of South Africa:** President Donald Trump announced the exclusion of South Africa from the summit due to a diplomatic rift (Wikipedia, 2026-12-08). Multiple sources (IOL, BBC, Rediff Money, 2026-12-08) report that this exclusion has drawn criticism, with envoys stating it undermines G20 principles.
+*   **Recent G20 Precedent:** In 2026, preparatory meetings have struggled to achieve consensus. Foreign ministers concluded their meeting in Atlanta on October 31, 2026, without a joint communiqué, opting instead for a chairman’s statement (CNBC, 2026-10-31; AP, 2026-10-31). Similarly, China derailed consensus at a finance ministers' summit in September 2026 (Financial Times, 2026-09-01).
+*   **Historical Context:** The G20 traditionally operates by consensus. At the 2025 Johannesburg summit, a declaration was issued despite the absence of the United States and the refusal of Argentina to join (AP, 2025-11-22; Argentine Ministry of Foreign Affairs, 2025-12-04).
+
+The resolution criteria require a Leaders’ Declaration to be adopted by consensus of G20 members represented at the summit before December 20, 2026. If any member represented at the summit does not join the declaration, the question resolves as "No." The current material confirms the summit dates and the ongoing challenges regarding consensus and membership, but no final outcomes exist yet.
+
+Prediction markets: not used in backtest.
+
+=== RESOLUTION SOURCE PAGE EXTRACT (raw text from page(s) named in the resolution criteria; check the date shown; may be outdated or partial) ===
+Page https://en.wikipedia.org/wiki/2026_G20_Miami_summit (archived 2026-12-08):
+2026 G20 Miami summit - Wikipedia
+Upcoming summit of the leaders of all G20 member nations in Miami, United States
+'''Invited states''':<br>{{ARM}}<br>{{AZE}}<br>{{FIN}}<br>{{IRL}}<br>{{KAZ}}<br>{{KEN}}<br>{{NED}}<br>{{NGA}}<br>{{NOR}}<br>{{POL}}<br>{{QAT}}<br>{{SGP}}<br>{{ESP}}<br>{{UAE}}<br>{{UZB}}<br>{{VNM}}"},"chairperson":{"wt":"[[Donald Trump]], [[President of the United States]]"},"other_titles":{"wt":"21st G20 Summit"},"compactnav":{"wt":"yes"},"dates":{"wt":"14–15 December 2026"},"follows":{"wt":"[[20
+The 2026 G20 Miami Summit will be the twenty-first meeting of the Group of Twenty (G20), a meeting of heads of state and government planned from 14 to 15 December 2026. It will be held at the Trump National Doral Miami , a property of the host, U.S. president Donald Trump , in Doral, Florida . [ 1 ] The announcement was made by Miami Mayor Francis Suarez in the Oval Office and later confirmed by D
+↑ "Trump says he's barring South Africa from participating in next year's G20 summit near Miami" . Arab News . Agence France-Presse. 27 November 2025 . Retrieved 26 November 2025 .
+↑ "Ireland invited to G20 leaders summit at Trump's golf resort in Miami" . The Journal . 28 January 2026.
+1 2 "Ireland invited to G20 leaders summit at Trump's golf resort in Miami" . Reuters . 28 January 2026 . Retrieved 24 July 2026 .
+Retrieved from " https://en.wikipedia.org/w/index.php?title=2026_G20_Miami_summit&oldid=1389861507 "
+
+Page https://cancilleria.gob.ar/en/announcements/news/argentine-republic-did-not-join-final-document-circulated-during-g20-leaders (archived 2025-12-04):
+The Argentine Republic did not join the final document circulated during the G20 Leaders’ Summit in Johannesburg. | Ministerio de Relaciones Exteriores, Comercio Internacional y Culto
+The Argentine Republic did not join the final document circulated during the G20 Leaders’ Summit in Johannesburg.
+Saturday, 22 November 2025
+The Argentine Republic did not join the final document circulated during the G20 Leaders’ Summit in Johannesburg.
+Argentina’s decision is based on the breach of the consensus-based rules that govern the functioning of the G20, as well as on substantive differences regarding the geopolitical considerations contained in the text.
+For Argentina, preserving the rule of consensus as the foundation of the legitimacy of decisions adopted within the G20 framework is essential.
+In this regard, and after several days of constructive negotiations, our country regrets that a declaration was deemed adopted without the consensus of all members of the forum, including Argentina, among others.
+This decision disregards a core principle of the G20, an organization whose primary mandate is the global coordination of actions and policies aimed at financial stability and economic growth, always on the basis of consensus.
+2026-12-23 17:16:23,577 main INFO Reasoning for URL https://www.metaculus.com/questions/46936 (sample 0, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known: 10 days (the summit is December 14–15, and the deadline is December 20, 2026).
+
+(b) The status quo outcome if nothing changed: No. The current trajectory of the 2026 G20 process is one of failed consensus, with both the Finance Ministers and Foreign Ministers failing to produce joint communiqués.
+
+(c) A brief description of a scenario that results in a No outcome: The summit takes place, but geopolitical tensions—exacerbated by the controversial exclusion of South Africa and disagreements between the U.S., China, and Russia—lead at least one member state to refuse to sign the final declaration, resulting in a failure of consensus.
+
+(d) A brief description of a scenario that results in a Yes outcome: The U.S. administration negotiates a "lowest common denominator" text that is sufficiently vague to be acceptable to all attending members, or a last-minute diplomatic breakthrough occurs that resolves the primary points of contention.
+
+**Rationale:**
+As a professional forecaster, I look at the available evidence and the current momentum. The requirement for a "Yes" outcome is strict: absolute consensus among all members represented at the summit. 
+
+The evidence for a "No" outcome is overwhelming:
+1. **Recent Precedent:** The 2025 Johannesburg summit already broke the consensus tradition when Argentina refused to join the declaration. This indicates that the norm of consensus is weakening.
+2. **Preparatory Failures:** In the lead-up to the Miami summit, both the Finance Ministers (September 2026) and the Foreign Ministers (October 2026) failed to reach a consensus communiqué. Typically, the ministerial meetings set the stage for the leaders' declaration; if the ministers cannot agree, it is highly improbable that the leaders will, as the political stakes are higher.
+3. **Host Volatility:** The decision by President Trump to exclude South Africa from the summit is a significant breach of G20 protocol. This move is likely to alienate other members, particularly those in the Global South or BRICS nations, providing them with a principled reason to block a consensus declaration.
+
+While it is possible that a very weak, non-committal statement could be adopted to save face, the combination of existing diplomatic rifts and the failure of all preparatory milestones suggests that a consensus declaration is unlikely. Following the principle that the world changes slowly and current trends are the best predictors, the status quo of failure in 2026 is the most likely outcome.
+
+Probability: 20%
+2026-12-23 17:16:23,579 main INFO Forecasted URL https://www.metaculus.com/questions/46936 with prediction: 0.2.
+17:16:23 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-23 17:16:26,501 main INFO Reasoning for URL https://www.metaculus.com/questions/46936 (sample 1, model gemini/gemini-3.1-flash-lite): (a) The summit is scheduled for December 14–15, 2026. Given the resolution deadline of December 20, 2026, we are approximately 4 to 10 days away from knowing the outcome.
+
+(b) The status quo is a high-tension diplomatic environment characterized by a breakdown in consensus-building mechanisms. Preparatory meetings (Finance and Foreign Ministers) have already failed to produce joint communiqués in 2026, suggesting that the "No" outcome is the current trajectory.
+
+(c) **No outcome:** The summit concludes with a "Chair’s Statement" rather than a consensus declaration, or a declaration is issued that excludes one or more members (such as China or Russia), thereby failing the "consensus of all members represented" requirement. Given the exclusion of South Africa and the recent pattern of vetoes by major powers, this is the most likely scenario.
+
+(d) **Yes outcome:** A last-minute diplomatic breakthrough occurs during the summit, where the U.S. host and other major powers (China, Russia, EU) find a compromise language on contentious geopolitical issues, allowing all present members to sign a unified document before the December 20 deadline.
+
+**Rationale:**
+As a professional forecaster, I must weigh the institutional inertia of the G20 against the specific political climate of 2026. The G20 is fundamentally a consensus-based organization; however, the 2026 cycle has been marked by a significant departure from this norm. The failure of the Atlanta Foreign Ministers' meeting and the Finance Ministers' summit indicates that the "consensus muscle" of the group has atrophied. 
+
+Furthermore, the host (the United States) has taken the unprecedented step of excluding a member (South Africa), which inherently challenges the legitimacy of the "consensus" requirement. If the host is willing to break with G20 norms regarding membership, it is highly probable that the final declaration will either be non-consensual (a Chair's statement) or face a veto from a member like China or Russia, who have been actively derailing consensus throughout the year. The historical precedent of 2025 shows that even when a declaration is "deemed" adopted, it can be challenged if it lacks true unanimity. Given the current geopolitical friction and the failure of all preparatory ministerial meetings, the probability of achieving a unanimous consensus in the final days is extremely low.
+
+Probability: 15%
+2026-12-23 17:16:26,502 main INFO Forecasted URL https://www.metaculus.com/questions/46936 with prediction: 0.15.
+2026-12-23 17:17:38,643 main INFO Reasoning for URL https://www.metaculus.com/questions/46936 (sample 2, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known: 10 days (the summit is December 14–15, and the deadline is December 20, 2026).
+
+(b) The status quo outcome if nothing changed: No.
+
+(c) A brief description of a scenario that results in a No outcome: The summit takes place, but due to deep geopolitical divisions or protests regarding the exclusion of South Africa, one or more member states (such as China, Russia, or a BRICS partner) refuse to sign the final declaration, or the leaders cannot agree on the text of the declaration before the summit concludes.
+
+(d) A brief description of a scenario that results in a Yes outcome: Despite the diplomatic tensions and the exclusion of South Africa, the remaining member states agree to a highly generalized, "lowest common denominator" declaration that avoids controversial topics, allowing all represented members to sign it to maintain the appearance of G20 functionality.
+
+**Rationale:**
+
+As a professional forecaster, I must weigh the available evidence and the current trajectory of the event. The evidence strongly suggests a "No" outcome for the following reasons:
+
+1.  **Failed Preparatory Meetings:** The most reliable leading indicator for a G20 leaders' declaration is the success of the preparatory meetings. The research brief explicitly states that the Foreign Ministers' meeting in Atlanta (October 31, 2026) and the Finance Ministers' meeting (September 2026) both failed to reach a consensus joint communiqué. When the ministers cannot agree on a text, it is historically very difficult for the leaders to bridge those gaps in a two-day summit.
+2.  **The "Trump Factor" and Diplomatic Friction:** The host, President Donald Trump, has taken the unprecedented step of barring South Africa from the summit. While the resolution criteria specify consensus among members *represented at the summit* (meaning South Africa's absence doesn't automatically trigger a "No"), the act of excluding a member is a violation of G20 norms. This is likely to alienate other members of the Global South and BRICS nations, providing them with a diplomatic justification to refuse to sign the final declaration.
+3.  **Recent Precedent:** The 2025 Johannesburg summit already saw a failure of consensus (with Argentina refusing to join). This indicates a broader trend of fragmentation within the G20, where member states are increasingly unwilling to compromise on substantive geopolitical differences.
+4.  **Geopolitical Climate:** The current environment is characterized by high tension between the US and China, as well as ongoing conflicts involving Russia. These divisions typically manifest in the G20 declarations, making consensus harder to achieve.
+
+While it is possible that leaders will agree to a completely hollowed-out text just to avoid the embarrassment of a second consecutive failure, the combination of failed prep meetings and the controversial exclusion of a member state makes a consensus declaration highly unlikely.
+
+Probability: 20%
+2026-12-23 17:17:38,644 main INFO Forecasted URL https://www.metaculus.com/questions/46936 with prediction: 0.2.
+2026-12-23 17:18:17,933 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
+2026-12-23 17:18:28,771 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
+2026-12-23 17:18:49,385 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 30s
+2026-12-23 17:19:19,407 llm_guard INFO Gemma token limiter: 11444 tokens used in last minute, waiting 10s
+2026-12-23 17:20:41,442 llm_guard WARNING gemini/gemma-4-31b-it attempt 4/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 40s
+2026-12-23 17:20:41,442 llm_guard WARNING Primary forecaster gemini/gemma-4-31b-it failed, falling back: litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+17:20:41 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-23 17:20:43,598 llm_guard INFO Forecast produced by fallback model gemini/gemini-3.1-flash-lite
+2026-12-23 17:20:43,599 main INFO Reasoning for URL https://www.metaculus.com/questions/46936 (sample 3, model gemini/gemma-4-31b-it): (a) The summit is scheduled for December 14–15, 2026. The resolution deadline is December 20, 2026. There are approximately 4 to 10 days remaining until the outcome is known.
+
+(b) The status quo is a high probability of failure to reach a consensus. Recent G20 ministerial meetings (such as the October 2026 meeting in Atlanta) and the 2025 Johannesburg summit have been characterized by a lack of consensus, with the group increasingly relying on "chairperson's statements" rather than joint declarations.
+
+(c) A "No" outcome occurs if the summit concludes without a unanimous declaration, or if one or more member nations formally dissent, leading to a breakdown in consensus—a trend observed in recent major G20 gatherings. Given the current geopolitical climate and the host's (President Trump) confrontational diplomatic style, it is highly likely that the summit will either produce no document or a document that fails to gain the support of all members.
+
+(d) A "Yes" outcome would require a significant, unexpected diplomatic breakthrough where all G20 members, despite deep-seated divisions over issues like the war in Ukraine and trade policies, agree to a unified text. This would necessitate a major shift in the current trajectory of international relations and the specific diplomatic approach of the U.S. host.
+
+**Rationale:**
+The G20 has been struggling with the consensus model for several years. The 2025 Johannesburg summit set a precedent for "adopting" declarations despite explicit opposition, which effectively broke the traditional consensus requirement. However, the resolution criteria for this question are strict: it requires a "consensus of G20 members represented." If any member does not join, it is a "No." 
+
+Current indicators are negative: the October 2026 foreign ministers' meeting in Atlanta failed to reach consensus, and the U.S. has already taken the unprecedented step of excluding South Africa from the summit. This exclusionary approach, combined with ongoing tensions between the U.S., China, and other major powers, makes a unanimous agreement by December 20, 2026, extremely unlikely. The diplomatic environment is currently too fractured to support the unanimity required for a formal consensus declaration.
+
+Probability: 5%
+2026-12-23 17:20:43,599 main INFO Forecasted URL https://www.metaculus.com/questions/46936 with prediction: 0.05.
+17:20:43 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-23 17:20:45,403 main INFO Reasoning for URL https://www.metaculus.com/questions/46936 (sample 4, model gemini/gemini-3.1-flash-lite): (a) The summit is scheduled for December 14–15, 2026. The resolution deadline is December 20, 2026. There are approximately 4 to 10 days remaining until the outcome is known.
+
+(b) The status quo is a high probability of failure to reach a consensus. Recent G20 ministerial meetings (such as the Atlanta foreign ministers' meeting in October 2026) have failed to produce joint communiqués, and the 2025 Johannesburg summit also failed to achieve true consensus.
+
+(c) A "No" outcome occurs if the summit concludes without a document signed by all G20 members, or if one or more members explicitly refuse to join the declaration, citing the lack of consensus or substantive disagreements, as seen in the 2025 Johannesburg summit.
+
+(d) A "Yes" outcome occurs if all G20 members present at the summit agree to a unified Leaders' Declaration, signaling a return to the traditional consensus-based decision-making process of the G20.
+
+**Rationale:**
+The G20 has been experiencing a significant erosion of its core operating principle: consensus. The 2025 Johannesburg summit set a precedent where a declaration was "deemed adopted" despite the explicit opposition of members like Argentina, effectively breaking the consensus requirement. Furthermore, the 2026 preparatory meetings, specifically the foreign ministers' meeting in Atlanta, failed to reach a joint communiqué, relying instead on a chairman's statement. 
+
+The geopolitical climate leading into the Miami summit is highly polarized. The exclusion of South Africa from the summit by the host, President Trump, has already created significant diplomatic friction. Given the ongoing tensions regarding the war in Ukraine and the "non-market policies" dispute between the U.S. and China, the likelihood of all 19 member nations (plus the EU and AU) agreeing on a single text is extremely low. The trend in 2026 has been toward fragmentation rather than alignment. Therefore, it is highly probable that the summit will either fail to produce a declaration or produce one that is not supported by all members, leading to a "No" resolution.
+
+Probability: 5%
+2026-12-23 17:20:45,404 main INFO Forecasted URL https://www.metaculus.com/questions/46936 with prediction: 0.05.
+2026-12-23 17:22:30,055 main INFO Reasoning for URL https://www.metaculus.com/questions/46936 (sample 5, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known: The summit is scheduled for December 14–15, 2026. The resolution deadline is December 20, 2026. There are 10 days remaining.
+
+(b) The status quo outcome if nothing changed: No. The most recent preparatory meetings (Finance Ministers in September and Foreign Ministers in October) both ended without consensus.
+
+(c) A brief description of a scenario that results in a No outcome: The G20 leaders meet in Miami, but deep divisions over Russia's war in Ukraine or US-China trade policies (specifically "non-market policies") prevent the adoption of a joint communique. One or more members represented at the summit (e.g., Russia, China, or a Global South nation) refuse to sign the final declaration, leading to a failure of consensus.
+
+(d) A brief description of a scenario that results in a Yes outcome: Despite the failures at the ministerial level, President Trump and President Xi Jinping, along with other leaders, agree to a highly diluted, "lowest common denominator" declaration that avoids contentious issues, allowing all represented members to sign it for the sake of diplomatic appearances.
+
+**Rationale:**
+The evidence strongly suggests a "No" outcome. Historically, the G20 has operated on consensus, but this norm has eroded. The 2025 Johannesburg summit already failed to reach a consensus declaration because Argentina refused to join. 
+
+More critically, the preparatory process for the 2026 Miami summit has been fraught with failure. In September 2026, China derailed the finance ministers' consensus over trade language. In October 2026, the foreign ministers' meeting in Atlanta ended without consensus on key security issues, specifically regarding Ukraine, resulting in a "chairman's statement" rather than a joint communique. 
+
+While heads of state sometimes override ministerial failures by agreeing to vague language, the current geopolitical climate—characterized by Trump's disruptive approach (including the exclusion of South Africa, a G20 member) and the entrenched conflict between the West, Russia, and China—makes a unanimous declaration unlikely. The status quo of the preparatory meetings is a lack of consensus, and in professional forecasting, the status quo is a powerful predictor.
+
+Probability: 25%
+2026-12-23 17:22:30,056 main INFO Forecasted URL https://www.metaculus.com/questions/46936 with prediction: 0.25.
+2026-12-23 17:22:30,058 backtest_raw INFO 46936 y=0 summary=0.275 raw=0.200 same_models=False
+2026-12-23 17:22:33,414 free_research WARNING Wikipedia failed for 'CBP border encounter statistics': Expecting value: line 1 column 1 (char 0)
+2026-12-23 17:22:47,016 main INFO Found Research for URL https://www.metaculus.com/questions/46934:
+Research brief compiled 2026-12-09 (UTC) from Google News, GDELT, Wikipedia, Keenable web search, and resolution-source pages:
+
+As of December 9, 2026, U.S. Customs and Border Protection (CBP) has not yet published the official southwest land border encounter data for November 2026. The resolution of this question requires the official November 2026 monthly total to exceed 11,000, published by CBP before January 1, 2027.
+
+Relevant recent data points include:
+*   **[2026-11-27] Patriot Watch:** Reported that Southwest border encounters for October 2026 totaled 11,443.
+*   **[2026-11-16] Department of Homeland Security (DHS)/CBP:** Officially announced that U.S. Border Patrol apprehensions along the southwest border in October 2026 were 8,288.
+*   **[2026-11-26] TripleTrad:** Noted that since February 2025, every monthly total for southwest border encounters has remained below 14,000.
+
+The material does not contain the November 2026 encounter figure. Current reporting has focused on the October 2026 statistics, which were released on November 16, 2026. CBP typically publishes monthly encounter data mid-month following the conclusion of the previous month; there is no specific date provided in the source material for the release of November statistics, though it is expected before the January 1, 2027, deadline. The material is not thin regarding historical context but contains no direct data for the month of November 2026.
+
+Prediction markets: not used in backtest.
+
+=== RESOLUTION SOURCE PAGE EXTRACT (raw text from page(s) named in the resolution criteria; check the date shown; may be outdated or partial) ===
+Page https://www.cbp.gov/newsroom/stats/southwest-land-border-encounters (archived 2026-12-08):
+Southwest Land Border Encounters | U.S. Customs and Border Protection
+Southwest Land Border Encounters
+Southwest Land Border Encounters
+Southwest Land Border Encounters (By Component)
+Southwest Land Border Encounters
+Southwest Land Border Encounters (By Component)
+Southwest Land Border Encounters
+Encounter data includes U.S. Border Patrol (USBP) Title 8 Apprehensions, Office of Field Operations (OFO) Title 8 Inadmissibles, and Title 42 Expulsions.
+Title 8 Enforcement Actions refers to apprehensions or inadmissibles processed under CBP’s immigration authority. Inadmissibles refers to individuals encountered at ports of entry (POEs) by OFO who are seeking lawful admission into the United States (U.S.) but are determined to be inadmissible, individuals presenting themselves to seek humanitarian protection under our laws, and individuals who wi
+Demographics for U.S. Border Patrol (USBP) and Office of Field Operations (OFO) include:
+For a breakdown of encounters by USBP Sector and OFO Field Office, visit Southwest Land Border Encounters (By Component) .
+Data is extracted from live CBP systems and data sources. Statistical information is subject to change due to corrections, systems changes, change in data definition, additional information, or encounters pending final review. Final statistics are available at the conclusion of each fiscal year.
+Southwest Land Border Encounters
+U.S. Border Patrol and Office of Field Operations Encounters 1
+
+Page https://www.pewresearch.org/short-reads/2026/02/02/migrant-encounters-at-the-us-mexico-border-are-at-their-lowest-level-in-more-than-50-years/ (archived 2026-12-08):
+U.S. Border Patrol encounters with migrants crossing into the United States from Mexico have fallen to their lowest level in more than 50 years, according to a Pew Research Center analysis of statistics from the federal government.
+The Border Patrol recorded 237,538 encounters with migrants at the U.S.-Mexico border in the 2025 fiscal year, which began in October 2024 and ended in September 2025. That was down from more than 1.5 million encounters in fiscal 2024, more than 2 million in fiscal 2023 and a record of more than 2.2 million in fiscal 2022. The 2025 total was the lowest in any fiscal year since 1970, according to h
+This Pew Research Center analysis looks at how U.S. Border Patrol encounters with migrants at the U.S.-Mexico border have changed in recent years.
+This analysis relies on statistics published on a regular basis by U.S. Customs and Border Protection, the federal agency that encompasses the Border Patrol.
+Migrant encounters by U.S. Border Patrol at the U.S.-Mexico border, by fiscal year
+Source: U.S. Customs and Border Protection.
+Since February 2025, the first full month of Trump’s current term, the Border Patrol has recorded fewer than 10,000 encounters a month at the southwestern border. Those are the lowest totals in more than 25 years of available monthly data. Recent totals have been even lower than the 16,182 encounters in April 2020, when international migration plummeted in the early months of the coronavirus pande
+2026-12-23 17:24:42,840 main INFO Reasoning for URL https://www.metaculus.com/questions/46934 (sample 0, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known is approximately 23 days (from December 9, 2026, to January 1, 2027).
+
+(b) The status quo outcome is **Yes**. Based on the most recent available data for October 2026, the total southwest border encounters were reported as 11,443, which is above the 11,000 threshold.
+
+(c) A **No** outcome would occur if the total number of encounters for November 2026 drops by more than 4% compared to October 2026 (falling to 11,000 or fewer), or if U.S. Customs and Border Protection (CBP) fails to publish the November data by January 1, 2027.
+
+(d) A **Yes** outcome would occur if the total number of encounters for November 2026 remains stable or increases relative to October 2026, staying above 11,000, and is published by CBP before the deadline.
+
+**Rationale:**
+The current environment is characterized by historically low encounter numbers, as noted by the Pew Research Center. To determine the probability, we must distinguish between "U.S. Border Patrol (USBP) apprehensions" and "CBP southwest land border encounters" (which include both USBP apprehensions and Office of Field Operations (OFO) inadmissibles).
+
+For October 2026, the official USBP apprehension number was 8,288. However, the total CBP encounter figure (which is the metric for this question) was reported by Patriot Watch as 11,443. This total is already above the 11,000 threshold. 
+
+Given that the world generally changes slowly and the current "low-encounter regime" appears stable, the most likely figure for November 2026 is one close to the October figure of 11,443. While the margin is slim (only 443 encounters above the threshold), there is no current evidence of a further sharp decline that would push the number below 11,000. CBP typically publishes these statistics mid-month, meaning the data should be available well before the January 1 deadline. Therefore, the status quo suggests a "Yes" outcome.
+
+Probability: 65%
+2026-12-23 17:24:42,841 main INFO Forecasted URL https://www.metaculus.com/questions/46934 with prediction: 0.65.
+17:24:42 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-23 17:24:44,846 main INFO Reasoning for URL https://www.metaculus.com/questions/46934 (sample 1, model gemini/gemini-3.1-flash-lite): (a) The outcome will be known when the U.S. Customs and Border Protection (CBP) releases the November 2026 data, which is expected to occur in mid-December 2026, and certainly before January 1, 2027. We have approximately 22 days remaining.
+
+(b) The status quo is a continuation of the historically low encounter levels observed throughout 2025 and 2026. With October 2026 encounters reported at 8,288 (DHS/CBP official figure), the trend remains well below the 11,000 threshold.
+
+(c) A "No" outcome occurs if the November 2026 data follows the established trend of the past several months, where monthly encounters remain in the 7,000–9,000 range, keeping the total below the 11,000 threshold.
+
+(d) A "Yes" outcome occurs if there is a significant, unexpected surge in migration during November 2026—perhaps due to seasonal shifts, geopolitical instability, or policy changes—that pushes the monthly encounter total above 11,000.
+
+**Rationale:**
+As a forecaster, I prioritize the "persistence" of current trends. The data provided indicates that since February 2025, monthly encounters have remained consistently low, with recent months (such as October 2026) showing figures significantly below the 11,000 mark (8,288). While there is always a possibility of volatility in border statistics, the current policy and enforcement environment has maintained a stable, low-volume baseline for nearly two years. The report of 11,443 from "Patriot Watch" is noted, but it contradicts the official DHS/CBP figure of 8,288 for October; in forecasting, official government data is weighted significantly higher than secondary news sources. Given that the trend is firmly entrenched below 10,000, a jump to over 11,000 would represent a sharp deviation from the current trajectory. Therefore, I assign a high probability to the status quo continuing.
+
+Probability: 15%
+2026-12-23 17:24:44,847 main INFO Forecasted URL https://www.metaculus.com/questions/46934 with prediction: 0.15.
+2026-12-23 17:24:45,250 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
+2026-12-23 17:25:15,042 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
+2026-12-23 17:28:05,095 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.Timeout: Connection timed out. Timeout passed=150.0, time taken=150.04 seconds); retry in 30s
+2026-12-23 17:29:02,642 llm_guard WARNING gemini/gemma-4-31b-it attempt 4/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 40s
+2026-12-23 17:29:02,642 llm_guard WARNING Primary forecaster gemini/gemma-4-31b-it failed, falling back: litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+17:29:02 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-23 17:29:05,176 llm_guard INFO Forecast produced by fallback model gemini/gemini-3.1-flash-lite
+2026-12-23 17:29:05,177 main INFO Reasoning for URL https://www.metaculus.com/questions/46934 (sample 2, model gemini/gemma-4-31b-it): (a) The outcome will be known when the U.S. Customs and Border Protection (CBP) releases the November 2026 data, which is expected mid-December 2026, and certainly before January 1, 2027. We have approximately 21 days remaining.
+
+(b) The status quo is a continuation of the historically low encounter levels observed throughout 2025 and 2026. With October 2026 encounters reported at 8,288 (DHS/CBP official figure), the trend suggests November will likely remain well below the 11,000 threshold.
+
+(c) A "No" outcome occurs if the November 2026 data reflects the current downward trend or seasonal stability, resulting in fewer than 11,000 total encounters. Given that monthly totals have remained consistently low (often under 10,000) since early 2025, this is the most probable scenario.
+
+(d) A "Yes" outcome would require a significant, unexpected surge in migration during November 2026—an increase of over 30% compared to the October figures—pushing the total above the 11,000 mark. While possible due to geopolitical instability or seasonal shifts, it would represent a sharp departure from the established trend of the past 20 months.
+
+**Rationale:**
+As a forecaster, I prioritize the "base rate" and the current trend. The data provided indicates that Southwest border encounters have been at historic lows for over a year, with monthly figures consistently staying below 14,000 and often dipping below 10,000. The October 2026 figure of 8,288 provides a strong anchor for the November estimate. Unless there is evidence of a sudden, drastic policy shift or a major external event that would trigger a massive influx of migrants in the final weeks of the year, the most rational forecast is that the numbers will remain consistent with the recent low-volume environment. The "Patriot Watch" figure of 11,443 for October appears to be an outlier or potentially inclusive of different metrics compared to the official DHS/CBP figure of 8,288; I am weighting the official DHS/CBP data more heavily. Given the strong downward momentum, a breach of 11,000 in November is unlikely.
+
+Probability: 15%
+2026-12-23 17:29:05,177 main INFO Forecasted URL https://www.metaculus.com/questions/46934 with prediction: 0.15.
+2026-12-23 17:29:54,588 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
+2026-12-23 17:32:25,899 main INFO Reasoning for URL https://www.metaculus.com/questions/46934 (sample 3, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known is approximately 3 weeks, as CBP typically publishes the previous month's data around the middle of the following month, and the deadline for resolution is January 1, 2027.
+
+(b) The status quo outcome is that the most recent reported figure (October 2026) is 11,443 southwest border encounters, which is above the 11,000 threshold. However, there is a clear and consistent downward trend over the preceding several months.
+
+(c) A No outcome occurs if the number of southwest border encounters for November 2026 is 11,000 or fewer, or if CBP fails to publish the data before January 1, 2027. Given the current trend, a further decline of approximately 3.9% would result in a No outcome.
+
+(d) A Yes outcome occurs if the number of southwest border encounters for November 2026 is 11,001 or greater and is published by CBP before January 1, 2027. This would happen if the downward trend plateaus or reverses.
+
+Rationale:
+The data for the southwest border encounters in 2026 shows a steady decline:
+- June 2026: 12,904
+- July 2026: 12,732 (Decrease of 172)
+- August 2026: 12,246 (Decrease of 486)
+- September 2026: 11,964 (Decrease of 282)
+- October 2026: 11,443 (Decrease of 521)
+
+The total for October (11,443) is only 443 encounters above the threshold of 11,000. The average monthly decrease over the last four months is approximately 365, and the most recent decrease (September to October) was 521. If the current trend continues, it is highly probable that the November figure will fall below 11,000. Specifically, a repeat of the October decline (521) would put the November total at approximately 10,922.
+
+While the status quo for the last five months has been "above 11,000," the momentum is strongly downward due to the Trump administration's "zero-release" policy and increased enforcement. Although some news reports suggest cartels may attempt to ramp up operations following the midterms, the overall trend and the small margin remaining above 11,000 make a "No" outcome more likely than a "Yes" outcome.
+
+Probability: 40%
+2026-12-23 17:32:25,900 main INFO Forecasted URL https://www.metaculus.com/questions/46934 with prediction: 0.4.
+17:32:25 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-23 17:32:27,576 main INFO Reasoning for URL https://www.metaculus.com/questions/46934 (sample 4, model gemini/gemini-3.1-flash-lite): (a) The outcome is already known, as the November 2026 data would have been published by the time of this interview (December 9, 2026).
+(b) The status quo outcome is "No," as recent monthly southwest border encounter totals have consistently remained well below 11,000 throughout 2026.
+(c) A "No" outcome occurs if the November 2026 total is 11,000 or fewer, which is consistent with the downward trend observed since early 2025.
+(d) A "Yes" outcome would require a sudden, significant, and unprecedented surge in border crossings in November 2026 that deviates sharply from the established trend of the last 18+ months.
+
+**Rationale:**
+The available data indicates a sustained, historic decline in southwest border encounters. According to official reports from the Department of Homeland Security and CBP, October 2026 saw approximately 11,443 total southwest border encounters (with only 8,288 being Border Patrol apprehensions). Since February 2025, monthly encounters have consistently trended downward, with recent months showing figures significantly lower than the 11,000 threshold. 
+
+Given that the trend has been characterized by "zero releases" and strict enforcement measures under the current administration, there is no evidence of a sudden spike that would push the November 2026 figures above 11,000. In fact, the trajectory suggests continued low numbers. As of December 9, 2026, the data for November is expected to be consistent with the established pattern of historic lows. Therefore, it is highly probable that the reported figure remains below the 11,000 threshold.
+
+Probability: 5%
+2026-12-23 17:32:27,577 main INFO Forecasted URL https://www.metaculus.com/questions/46934 with prediction: 0.05.
+2026-12-23 17:33:52,351 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
+2026-12-23 17:35:40,062 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
+2026-12-23 17:36:00,719 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 30s
+2026-12-23 17:36:47,710 llm_guard WARNING gemini/gemma-4-31b-it attempt 4/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 40s
+2026-12-23 17:36:47,710 llm_guard WARNING Primary forecaster gemini/gemma-4-31b-it failed, falling back: litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+17:36:47 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-23 17:36:49,847 llm_guard INFO Forecast produced by fallback model gemini/gemini-3.1-flash-lite
+2026-12-23 17:36:49,848 main INFO Reasoning for URL https://www.metaculus.com/questions/46934 (sample 5, model gemini/gemma-4-31b-it): (a) The time left until the outcome is known is approximately three weeks (as the data is typically released mid-month, and the deadline for the resolution is January 1, 2027).
+
+(b) The status quo outcome is **No**. Current data indicates that southwest border encounters have been consistently trending downward, with October 2026 figures reported at approximately 11,443 total encounters (with only 8,288 being Border Patrol apprehensions). Given the administration's current enforcement policies and the 18-month streak of "zero releases," the numbers are expected to remain at or below the 11,000 threshold.
+
+(c) A scenario resulting in a **No** outcome: The trend of strict border enforcement continues, and November 2026 encounters remain below the 11,000 threshold, consistent with the downward trajectory observed throughout 2026.
+
+(d) A scenario resulting in a **Yes** outcome: A sudden, significant surge in migration occurs in late November due to unforeseen geopolitical instability or a seasonal shift, pushing the total monthly encounters above the 11,000 mark.
+
+**Rationale:**
+The data provided shows a clear and sustained downward trend in southwest border encounters throughout 2026. October 2026 saw total encounters at 11,443, which is very close to the 11,000 threshold. However, the Border Patrol apprehensions component was significantly lower (8,288). Given that the administration has maintained a policy of "zero releases" and that monthly encounters have been consistently falling or stabilizing at low levels since early 2025, it is statistically more probable that the November figures will either remain near the October levels or continue their slight decline. While 11,443 is technically above 11,000, the high-confidence enforcement environment suggests a high likelihood of the numbers dipping slightly or remaining stagnant. Given the volatility of border statistics, there is a non-zero chance of a slight uptick, but the weight of evidence points toward the status quo of low encounter numbers.
+
+Probability: 35%
+2026-12-23 17:36:49,848 main INFO Forecasted URL https://www.metaculus.com/questions/46934 with prediction: 0.35.
+2026-12-23 17:36:49,849 backtest_raw INFO 46934 y=1 summary=0.250 raw=0.350 same_models=True
+2026-12-23 17:36:51,157 free_research WARNING Wikipedia failed for 'Anthropic (company)': Expecting value: line 1 column 1 (char 0)
+2026-12-23 17:37:01,214 free_research WARNING GDELT failed for 'Anthropic latest share price valuation': 
+2026-12-23 17:37:03,126 main INFO Found Research for URL https://www.metaculus.com/questions/46831:
+Research brief compiled 2026-12-09 (UTC) from Google News, GDELT, Wikipedia, Keenable web search, and resolution-source pages:
+
+The question of whether Anthropic’s (ANT) share price will fall below $65 before December 22, 2026, remains open. 
+
+**Current Status and Data**
+*   **Most Recent Price:** As of the market close on 2026-12-04, Anthropic (ANT) shares traded at $126.00 (Yahoo Finance, 2026-12-06).
+*   **Historical Context:** Since its IPO on 2026-11-19 at an offering price of $83, the stock reached a high of $115.10 on its debut day. It subsequently experienced volatility, trading as low as $73.85 on 2026-11-25. 
+*   **Recent Trends:** Following a period of decline where the stock approached its IPO price, shares have trended upward, reaching record highs in early December. Headlines on 2026-12-03 reported shares jumping over 9% to record levels (The Economic Times, 2026-12-03).
+*   **Analyst Outlook:** While some market commentary from 2026-12-04 suggests potential undervaluation or risks related to quantum security news, the current market price of $126.00 is significantly above the $65 threshold defined by the resolution criteria.
+
+**Resolution Criteria**
+The question will resolve as "Yes" if the share price drops below $65 at any point before December 22, 2026. Given the current price of $126.00, the stock would need to decline by approximately 48.4% to trigger a "Yes" resolution within the remaining window. There are no scheduled corporate events or specific deadlines mentioned in the provided material that would force a price shift prior to the resolution date.
+
+Prediction markets: not used in backtest.
+
+=== RESOLUTION SOURCE PAGE EXTRACT (raw text from page(s) named in the resolution criteria; check the date shown; may be outdated or partial) ===
+Page https://finance.yahoo.com/quote/ANT/history/ (archived 2026-12-06; WARNING: this page likely loads its data with JavaScript, so this static copy may show empty tables or zero counts that are NOT the real values; do not treat missing/zero figures on it as evidence):
+Anthropic, PBC (ANT) Stock Historical Prices & Data - Yahoo Finance
+S&P 500 7,297.07 -108.91 -1.47%
+Dow 30 50,760.79 -396.08 -0.77%
+Nasdaq 24,186.78 -586.22 -2.37%
+Russell 2000 2,772.90 -5.80 -0.21%
+10-Yr Bond 5.02 -0.05 -1.06%
+Gold 3,783.30 +12.40 +0.33%
+Bitcoin USD 45,103.01 +3,845.69 +9.32%
+Crude Oil Jan 27 83.15 -1.21 -1.43%
+US Private Equity 10,646.00 -37.80 -0.35%
+Anthropic, PBC Class A Common Stock
+NasdaqGS - Nasdaq Real Time Price • USD Anthropic, PBC Class A Common Stock (ANT)
+At close: December 4 at 4:00:01 PM EST
+After hours: December 4 at 7:59:58 PM EST
+Dec 06, 2025 - Dec 06, 2026
+Close price adjusted for splits.
+Adjusted close price adjusted for splits and dividend and/or capital gain distributions.
+Dec 4, 2026 120.52 128.27 111.52 126.00 126.00 188,535,500
+Dec 3, 2026 116.84 123.20 115.50 121.04 121.04 178,704,600
+Dec 2, 2026 106.90 114.77 106.31 111.78 111.78 131,169,000
+Dec 1, 2026 104.89 113.16 101.40 110.76 110.76 180,832,900
+Nov 30, 2026 96.62 109.00 95.66 106.45 106.45 378,657,600
+Nov 27, 2026 84.99 93.39 84.51 91.88 91.88 143,747,700
+Nov 25, 2026 77.93 85.92 73.85 82.79 82.79 293,740,400
+Nov 24, 2026 83.40 83.49 75.61 81.91 81.91 313,046,200
+Nov 23, 2026 93.65 94.24 84.61 87.64 87.64 254,101,700
+Nov 20, 2026 89.86 92.56 83.05 88.91 88.91 400,460,300
+Nov 19, 2026 111.50 115.10 92.72 97.17 97.17 857,312,300
+873,200.00 +7,085.06 (+0.82%)
+^KS11 KOSPI Composite Index
+40,963.46 -1,079.64 (-2.57%)
+ANT Anthropic, PBC Class A Common Stock
+Dec 4, 2026, 8:30 AM EST 
+2026-12-23 17:38:26,542 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
+2026-12-23 17:39:33,326 main INFO Reasoning for URL https://www.metaculus.com/questions/46831 (sample 0, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known is 13 days (from December 9, 2026, to December 22, 2026).
+
+(b) The status quo outcome if nothing changed is No.
+
+(c) A scenario that results in a No outcome is one where Anthropic's share price remains stable, continues its recent upward trend, or experiences moderate volatility but does not drop below the $65 threshold.
+
+(d) A scenario that results in a Yes outcome is a "black swan" event—such as a catastrophic failure of their primary AI models, a massive regulatory crackdown, a major corporate scandal, or a systemic global market crash—that triggers a rapid decline of approximately 48.4% in the share price within the next 13 days.
+
+**Rationale:**
+The current share price of Anthropic (ANT) is $126.00 as of December 4, 2026. To resolve as "Yes," the price must fall below $65, which requires a decline of roughly 48.4%. 
+
+Looking at the historical data provided, the stock has shown volatility since its IPO on November 19, 2026. Its lowest point thus far was $73.85 on November 25, which was still $8.85 above the target threshold. Since that low, the stock has recovered strongly, trending upward to reach record highs in early December.
+
+The timeframe remaining is extremely short (13 days). While AI stocks can be volatile, a nearly 50% crash in two weeks is an extreme event. Even during its initial post-IPO dip, the stock did not breach the $70 mark. Given the current momentum and the significant distance between the current price ($126) and the threshold ($65), the probability of such a precipitous drop is very low. Following the principle that the world generally changes slowly and the status quo is the most likely outcome, I assign a very low probability to a "Yes" resolution.
+
+Probability: 3%
+2026-12-23 17:39:33,327 main INFO Forecasted URL https://www.metaculus.com/questions/46831 with prediction: 0.03.
+17:39:33 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-23 17:40:21,659 main INFO Reasoning for URL https://www.metaculus.com/questions/46831 (sample 1, model gemini/gemini-3.1-flash-lite): (a) The time left until the outcome is known is approximately 13 days (the resolution date is December 22, 2026).
+
+(b) The status quo outcome is "No." As of the most recent market close on December 4, 2026, the stock is trading at $126.00, which is nearly double the $65 threshold.
+
+(c) A "No" outcome occurs if the stock maintains its current momentum or experiences only moderate volatility, staying above the $65 floor through December 22. Given that the stock has shown a strong upward trend since late November, a "No" outcome is the most likely scenario barring a catastrophic company-specific event or a massive, sudden market-wide crash.
+
+(d) A "Yes" outcome would require a sudden, extreme decline of approximately 48.4% from the current price of $126.00. This would likely be triggered by a major negative catalyst, such as a severe regulatory crackdown on AI, a catastrophic security breach, or a fundamental failure in Anthropic's core technology that forces a massive re-rating of the company's valuation.
+
+**Rationale:**
+As a forecaster, I prioritize the status quo because market prices generally reflect the collective assessment of all available information. Anthropic is currently in a strong uptrend, having recovered from its post-IPO volatility. To drop below $65 in just 13 days, the stock would need to experience a move of historic proportions—essentially a "black swan" event. While the AI sector is volatile, such a rapid collapse without a specific, identified catalyst is statistically improbable. The current price of $126 provides a significant "cushion" above the $65 threshold. While market sentiment can shift, the probability of a nearly 50% drop in less than two weeks is low.
+
+Probability: 5%
+2026-12-23 17:40:21,660 main INFO Forecasted URL https://www.metaculus.com/questions/46831 with prediction: 0.05.
+2026-12-23 17:41:17,967 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
+2026-12-23 17:42:27,702 main INFO Reasoning for URL https://www.metaculus.com/questions/46831 (sample 2, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known is 13 days (from December 9 to December 22, 2026).
+
+(b) The status quo outcome if nothing changed is No.
+
+(c) A scenario that results in a No outcome is one where Anthropic's share price remains stable, continues its recent upward trend, or experiences a moderate correction that does not drop the price below $65.
+
+(d) A scenario that results in a Yes outcome is one where a "black swan" event occurs—such as a catastrophic security breach, a sudden and severe regulatory ban on their primary products, or a systemic collapse of the AI sector—causing the stock to crash by approximately 48.4% from its current price of $126.00 to below $65.00 within the next 13 days.
+
+**Rationale:**
+The current share price of Anthropic (ANT) is $126.00 as of December 4, 2026. For the outcome to be "Yes," the price must fall below $65.00 before December 22, 2026. This would require a price decline of roughly 48.4% in approximately 10 trading days.
+
+While the stock has shown significant volatility since its IPO on November 19 (ranging from a low of $73.85 on November 25 to $126.00 on December 4), the current momentum is strongly positive, with the stock hitting record highs in early December. The previous low of $73.85 is still nearly 14% above the $65 threshold. 
+
+In financial forecasting, the status quo is a powerful predictor, especially over very short time horizons. A nearly 50% drop in two weeks is an extreme event. While the "AI trade" has shown signs of buckling according to some headlines, the specific trajectory of ANT over the last two weeks has been one of recovery and growth. Without a catalyst of immense proportions, it is highly improbable that the stock will lose half its value in less than two weeks.
+
+Probability: 2%
+2026-12-23 17:42:27,703 main INFO Forecasted URL https://www.metaculus.com/questions/46831 with prediction: 0.02.
+2026-12-23 17:42:28,244 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
+2026-12-23 17:42:38,914 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
+2026-12-23 17:42:58,935 llm_guard INFO Gemma token limiter: 10232 tokens used in last minute, waiting 30s
+2026-12-23 17:44:36,575 main INFO Reasoning for URL https://www.metaculus.com/questions/46831 (sample 3, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known is 13 days (from December 9, 2026, to December 22, 2026).
+
+(b) The status quo outcome if nothing changed is No. The stock is currently trading at $126.00 (as of December 4), which is significantly above the $65 threshold.
+
+(c) A scenario that results in a No outcome is the stock continuing its current upward trend, remaining stable, or experiencing a moderate correction that does not drop the price by approximately 48% within the next two weeks.
+
+(d) A scenario that results in a Yes outcome is a catastrophic "black swan" event—such as a massive security failure, a sudden regulatory ban on its primary products, or a total collapse of the AI market—that triggers a panic sell-off, driving the price from $126.00 to below $65.00 in less than 13 days.
+
+Rationale:
+Anthropic (ANT) recently went public on November 19, 2026, with an IPO price of $83. After some initial volatility where it dipped to a low of $73.85 on November 25, the stock has entered a strong rally. As of the most recent data from December 4, the stock closed at $126.00.
+
+To resolve as "Yes," the share price must fall below $65. This would require a price drop of roughly 48.4% from its last known close. While AI stocks are known for high volatility, a nearly 50% crash in a period of just 13 days is an extreme event for a company of this scale, especially one that has recently hit record highs and is being described by some analysts as undervalued. The historical low since the IPO was $73.85, which is still nearly 14% above the target threshold. Given the current momentum and the very short time window remaining, the probability of such a drastic decline is very low.
+
+Probability: 3%
+2026-12-23 17:44:36,576 main INFO Forecasted URL https://www.metaculus.com/questions/46831 with prediction: 0.03.
+17:44:36 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-23 17:44:38,655 main INFO Reasoning for URL https://www.metaculus.com/questions/46831 (sample 4, model gemini/gemini-3.1-flash-lite): (a) The time left until the outcome is known is approximately 13 days (the question resolves before December 22, 2026).
+
+(b) The status quo outcome is "No." As of the most recent data on December 4, 2026, the share price is $126.00, which is significantly above the $65 threshold. The stock has shown a strong recovery trend since late November.
+
+(c) A scenario resulting in a "No" outcome: Anthropic continues its current upward momentum or maintains a stable trading range well above $65. Given the recent positive sentiment regarding revenue outlooks and the stock's recovery from its post-IPO lows, the company maintains investor confidence, and no major market-wide crash or company-specific negative catalyst occurs before December 22.
+
+(d) A scenario resulting in a "Yes" outcome: A significant negative catalyst—such as a major regulatory setback, a severe earnings miss, or a broader market correction triggered by AI sector skepticism—causes a rapid sell-off. If the stock drops by approximately 48% from its current $126 level, it would hit the $65 threshold. Given the stock's high volatility during its first few weeks of trading (dropping from $115 to ~$73 in just four days in late November), such a move is technically possible if market sentiment shifts abruptly.
+
+Rationale:
+Anthropic’s stock has demonstrated high volatility, which is typical for a high-profile IPO in the AI sector. While it dipped to a low of $73.85 on November 25, it has since rebounded strongly to $126.00. To reach $65, the stock would need to fall nearly 50% from its current price. While the "AI bubble" narrative remains a risk factor, the current trend is firmly bullish. With only 13 days remaining, the probability of a catastrophic decline of that magnitude—absent a major, unforeseen "black swan" event—is relatively low. The momentum is currently working against the "Yes" outcome.
+
+Probability: 15%
+2026-12-23 17:44:38,656 main INFO Forecasted URL https://www.metaculus.com/questions/46831 with prediction: 0.15.
+2026-12-23 17:44:39,127 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
+2026-12-23 17:45:18,850 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
+2026-12-23 17:45:38,862 llm_guard INFO Gemma token limiter: 10232 tokens used in last minute, waiting 1s
+2026-12-23 17:47:35,558 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 30s
+2026-12-23 17:49:15,299 llm_guard WARNING gemini/gemma-4-31b-it attempt 4/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 40s
+2026-12-23 17:49:15,299 llm_guard WARNING Primary forecaster gemini/gemma-4-31b-it failed, falling back: litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
+17:49:15 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-23 17:49:15,613 llm_guard WARNING gemini/gemini-3.1-flash-lite attempt 1/3 failed (litellm.ServiceUnavailableError: GeminiException - {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
+17:49:25 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-23 17:49:27,783 llm_guard INFO Forecast produced by fallback model gemini/gemini-3.1-flash-lite
+2026-12-23 17:49:27,784 main INFO Reasoning for URL https://www.metaculus.com/questions/46831 (sample 5, model gemini/gemma-4-31b-it): (a) The outcome will be known on December 22, 2026, which is 13 days from today (December 9, 2026).
+
+(b) The status quo outcome is **No**. As of the most recent trading data (December 4, 2026), Anthropic (ANT) closed at $126.00, significantly above the $65 threshold. The stock has shown strong upward momentum since its late-November dip.
+
+(c) A **No** outcome occurs if the stock maintains its current trajectory or experiences only moderate volatility, staying above $65 through the close of trading on December 22, 2026. Given the current price of $126.00, the stock would need to drop by nearly 50% in less than two weeks to trigger a "Yes" resolution.
+
+(d) A **Yes** outcome occurs if there is a catastrophic market event, a major negative regulatory ruling regarding AI, or a significant company-specific failure (e.g., a major security breach or revenue miss) that causes the share price to plummet below $65 before the deadline.
+
+**Rationale:**
+Anthropic’s stock has demonstrated high volatility since its IPO, initially dipping toward its $83 offering price in late November before rebounding strongly to its current level of $126.00. While the "AI bubble" narrative remains a persistent risk factor, the stock is currently trading nearly double the threshold price. For the stock to fall below $65, it would require a decline of approximately 48% from its current price in a very short window. While tech stocks are prone to sudden corrections, such a move without a specific, massive catalyst is statistically unlikely within a 13-day period. The market sentiment appears to have shifted from the initial post-IPO selloff to a more bullish outlook, supported by recent reports of revenue growth potential. Therefore, the probability of the stock hitting the $65 floor is low.
+
+Probability: 5%
+2026-12-23 17:49:27,784 main INFO Forecasted URL https://www.metaculus.com/questions/46831 with prediction: 0.05.
+2026-12-23 17:49:27,786 backtest_raw INFO 46831 y=0 summary=0.190 raw=0.200 same_models=False
 {
  "set": 38,
  "done_before": 0,
- "done_now": 0,
- "stopped": "daily quota hit: ['gemini/gemini-3.5-flash']",
- "rate_limit_warnings": 3,
- "done_total": 0,
- "remaining": 38,
- "ts": "2026-12-23T16:30:43.735002+00:00"
+ "done_now": 6,
+ "stopped": null,
+ "rate_limit_warnings": 0,
+ "done_total": 6,
+ "remaining": 32,
+ "ts": "2026-12-23T17:49:27.787545+00:00"
 }
