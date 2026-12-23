@@ -10,7 +10,8 @@ Per question (fixed list, built once and cached in <out>/cache/posts.json):
     Keenable result pages; Keenable results published+indexed before as_of; no prediction markets).
   * From that single run both briefs are built (bot.keep_both_briefs): "summary" = live behaviour,
     "raw" = RESEARCH_MODE=raw (same material, trimmed to main.RAW_FORECAST_CHARS, no summary).
-  * The same 3-model ensemble (same models, same settings) forecasts on each brief.
+  * The same 3-sample ensemble (Gemma, flash-lite, Gemma; same settings) forecasts on each brief.
+    gemini-3.5-flash is never called: its free daily cap is tiny and the live bot needs it.
   * Final per variant = current live math: median of samples, shrink 50% toward 35%, clamp 2-98%.
     tools/backtest_raw_score.py scores the paired results.
 
@@ -50,6 +51,7 @@ from forecasting_tools import BinaryQuestion  # noqa: E402
 logger = logging.getLogger("backtest_raw")
 DEFAULT_TOURNAMENTS = "33204,33121,33108,33022"  # MiniBench, Fall FutureEval, Cup, Summer FutureEval
 LIVE_WORKFLOW = "run_bot_on_tournament.yaml"
+BACKTEST_RAW_ENSEMBLE = ("gemini/gemma-4-31b-it", "gemini/gemini-3.1-flash-lite", "gemini/gemma-4-31b-it")
 
 
 class RateLimitCounter(logging.Handler):
@@ -179,6 +181,11 @@ async def amain(args) -> int:
     logging.getLogger("main").addHandler(rl)
     bot = make_bot()
     bot.keep_both_briefs = True
+    # gemini-3.5-flash has a tiny free daily cap that the live bot needs (12-24 00:21 CST it was already
+    # spent): the backtest never calls it. Ensemble = Gemma, flash-lite, Gemma; fallbacks flash-lite only.
+    bot.ENSEMBLE_MODELS = BACKTEST_RAW_ENSEMBLE
+    bot._forecaster = llm_guard.GuardedForecaster(fallbacks=("gemini/gemini-3.1-flash-lite",))
+    bot_main.HELPER_FALLBACK_MODEL = "gemini/gemma-4-31b-it"
     deadline = time.time() + args.max_minutes * 60
     for p in todo[: args.batch]:
         if time.time() > deadline:
@@ -223,7 +230,8 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default="backtest_raw_out")
     ap.add_argument("--batch", type=int, default=6, help="questions this run")
-    ap.add_argument("--target", type=int, default=55, help="size of the fixed question set")
+    ap.add_argument("--target", type=int, default=55, help="max size of the fixed question set (Metaculus only shows\n"
+                    "this bot account resolutions of questions it forecast: 38 binary as of 12-24)")
     ap.add_argument("--tournaments", default=DEFAULT_TOURNAMENTS)
     ap.add_argument("--max-minutes", type=float, default=150)
     ap.add_argument("--per-question-minutes", type=float, default=25)
