@@ -1,13 +1,13 @@
-# Raw vs summary backtest (18 questions scored)
+# Raw vs summary backtest (24 questions scored)
 
-## all (n=18, YES=9)
-- Brier: summary 0.2698 vs raw 0.2307 (const 35%: 0.2725); raw-summary -0.0391 95% [-0.0836, 0.003]; raw wins 9/18
-- Log: summary -0.7353 vs raw -0.6508; raw-summary 0.0844 95% [-0.005, 0.1777]
-- Before shrink, Brier: summary 0.2893 vs raw 0.2203
+## all (n=24, YES=9)
+- Brier: summary 0.2575 vs raw 0.2309 (const 35%: 0.235); raw-summary -0.0267 95% [-0.0625, 0.0064]; raw wins 11/24
+- Log: summary -0.709 vs raw -0.6506; raw-summary 0.0584 95% [-0.0117, 0.1341]
+- Before shrink, Brier: summary 0.3092 vs raw 0.2653
 
-## same actual models in both variants (n=9, YES=6)
-- Brier: summary 0.3325 vs raw 0.3085 (const 35%: 0.3225); raw-summary -0.024 95% [-0.094, 0.043]; raw wins 4/9
-- Log: summary -0.872 vs raw -0.8171; raw-summary 0.055 95% [-0.0885, 0.2033]
-- Before shrink, Brier: summary 0.3581 vs raw 0.3075
+## same actual models in both variants (n=11, YES=6)
+- Brier: summary 0.3037 vs raw 0.2847 (const 35%: 0.2861); raw-summary -0.019 95% [-0.0768, 0.0358]; raw wins 5/11
+- Log: summary -0.8112 vs raw -0.7673; raw-summary 0.044 95% [-0.0734, 0.1677]
+- Before shrink, Brier: summary 0.3368 vs raw 0.2982
 
-**Decision rule:** not yet: 18 questions scored (need ~45+ or the full set)
+**Decision rule:** not yet: 24 questions scored (need ~45+ or the full set)
