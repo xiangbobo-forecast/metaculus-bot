@@ -1,57 +1,57 @@
 {
  "all": {
   "label": "all",
-  "n": 24,
-  "yes": 9,
-  "brier_summary": 0.2575,
-  "brier_raw": 0.2309,
-  "log_summary": -0.709,
-  "log_raw": -0.6506,
-  "brier_diff_raw_minus_summary": -0.0267,
+  "n": 30,
+  "yes": 10,
+  "brier_summary": 0.251,
+  "brier_raw": 0.2251,
+  "log_summary": -0.6963,
+  "log_raw": -0.6396,
+  "brier_diff_raw_minus_summary": -0.0259,
   "brier_diff_95": [
-   -0.0625,
-   0.0064
+   -0.0555,
+   0.0009
   ],
-  "log_diff_raw_minus_summary": 0.0584,
+  "log_diff_raw_minus_summary": 0.0567,
   "log_diff_95": [
-   -0.0117,
-   0.1341
+   -0.0003,
+   0.119
   ],
-  "raw_wins_brier": 11,
-  "ties": 4,
-  "brier_unshrunk_summary": 0.3092,
-  "brier_unshrunk_raw": 0.2653,
-  "brier_const35": 0.235,
-  "mean_p_summary": 0.369,
-  "mean_p_raw": 0.397
+  "raw_wins_brier": 14,
+  "ties": 7,
+  "brier_unshrunk_summary": 0.3049,
+  "brier_unshrunk_raw": 0.2597,
+  "brier_const35": 0.2225,
+  "mean_p_summary": 0.374,
+  "mean_p_raw": 0.395
  },
  "clean": {
   "label": "same actual models in both variants",
-  "n": 11,
+  "n": 13,
   "yes": 6,
-  "brier_summary": 0.3037,
-  "brier_raw": 0.2847,
-  "log_summary": -0.8112,
-  "log_raw": -0.7673,
-  "brier_diff_raw_minus_summary": -0.019,
+  "brier_summary": 0.2807,
+  "brier_raw": 0.2646,
+  "log_summary": -0.7631,
+  "log_raw": -0.7259,
+  "brier_diff_raw_minus_summary": -0.0161,
   "brier_diff_95": [
-   -0.0768,
-   0.0358
+   -0.0658,
+   0.032
   ],
-  "log_diff_raw_minus_summary": 0.044,
+  "log_diff_raw_minus_summary": 0.0372,
   "log_diff_95": [
-   -0.0734,
-   0.1677
+   -0.0659,
+   0.1436
   ],
   "raw_wins_brier": 5,
-  "ties": 1,
-  "brier_unshrunk_summary": 0.3368,
-  "brier_unshrunk_raw": 0.2982,
-  "brier_const35": 0.2861,
-  "mean_p_summary": 0.325,
-  "mean_p_raw": 0.357
+  "ties": 3,
+  "brier_unshrunk_summary": 0.3141,
+  "brier_unshrunk_raw": 0.2815,
+  "brier_const35": 0.261,
+  "mean_p_summary": 0.335,
+  "mean_p_raw": 0.362
  },
- "decision": "not yet: 24 questions scored (need ~45+ or the full set)",
+ "decision": "not yet: 30 questions scored (need ~45+ or the full set)",
  "complete": false,
  "per_question": [
   {
@@ -85,6 +85,72 @@
    "chars": {
     "summary": 3561,
     "raw": 15143
+   }
+  },
+  {
+   "post_id": 46850,
+   "y": 0,
+   "summary": 0.45,
+   "raw": 0.45,
+   "same_models": false,
+   "chars": {
+    "summary": 2347,
+    "raw": 10902
+   }
+  },
+  {
+   "post_id": 46852,
+   "y": 0,
+   "summary": 0.385,
+   "raw": 0.385,
+   "same_models": true,
+   "chars": {
+    "summary": 2057,
+    "raw": 8044
+   }
+  },
+  {
+   "post_id": 46854,
+   "y": 0,
+   "summary": 0.475,
+   "raw": 0.415,
+   "same_models": false,
+   "chars": {
+    "summary": 3306,
+    "raw": 11509
+   }
+  },
+  {
+   "post_id": 46861,
+   "y": 0,
+   "summary": 0.35,
+   "raw": 0.325,
+   "same_models": false,
+   "chars": {
+    "summary": 2673,
+    "raw": 9628
+   }
+  },
+  {
+   "post_id": 46869,
+   "y": 0,
+   "summary": 0.4,
+   "raw": 0.4,
+   "same_models": true,
+   "chars": {
+    "summary": 3278,
+    "raw": 10755
+   }
+  },
+  {
+   "post_id": 46875,
+   "y": 1,
+   "summary": 0.3,
+   "raw": 0.35,
+   "same_models": false,
+   "chars": {
+    "summary": 2431,
+    "raw": 11658
    }
   },
   {
