@@ -1,727 +1,17 @@
-2026-12-27 21:29:27,496 backtest_raw INFO question set 38, done 30, to do 8, failed-out 0
-2026-12-27 21:29:29,112 free_research WARNING Wikipedia failed for 'Elections in Kyrgyzstan': Expecting value: line 1 column 1 (char 0)
-2026-12-27 21:29:40,090 main INFO Found Research for URL https://www.metaculus.com/questions/46843:
-Research brief compiled 2026-11-30 (UTC) from Google News, GDELT, Wikipedia, Keenable web search, and resolution-source pages:
-
-As of 2026-11-30, Kyrgyzstan’s Central Commission for Elections and Referenda (CEC) has not yet registered any presidential candidates for the 27 January 2027 election.
-
-**Current Status:**
-*   **Election Date:** 27 January 2027.
-*   **Nomination Status:** The nomination period for candidates concluded on 13 November 2026, with 11 individuals identified as aspirants (Economist.kg, 2026-11-13; The Astana Times, 2026-11-19).
-*   **Registration Process:** Aspiring candidates are currently in the process of collecting the required 30,000 voter signatures, a stage scheduled to run until 8 December 2026 (BAQ.KZ, 2026-11-13). The deadline for submitting formal registration documents is 13 December 2026, and the official registration process is set to continue until 23 December 2026 (BAQ.KZ, 2026-11-13; CurrentTime.tv, 2026-11-13).
-*   **Recent Activity:** While the CEC has previously registered authorized representatives for candidates—such as Aimen Kasenov (24.kg, 2026-10-16) and his financial representative (open.kg, 2026-11-24)—these actions do not constitute the formal registration of a presidential candidate as defined by the resolution criteria.
-
-The CEC’s official decision log remains the authoritative record for verifying candidate registration. The criteria require a decision specifically titled "О регистрации кандидата на должность Президента Кыргызской Республики [name]" to be adopted before 11 December 2026 for the question to resolve "Yes." As of today, no such registration decision has been recorded.
-
-Prediction markets: not used in backtest.
-
-=== RESOLUTION SOURCE PAGE EXTRACT (raw text from page(s) named in the resolution criteria; check the date shown; may be outdated or partial) ===
-Page https://shailoo.gov.kg/ru/npacik/Resheniya_CIK_KRKR_BShKnyn_chechimderi (archived 2026-09-06):
-19.08.2026 №80 О признании утратившим силу решения Центральной комиссии по выборам и проведению референдумов Кыргызской Республики от 22 марта 2023 года № 5
-23.06.26 №79 О распределении направлений деятельности членов Центральной комиссии по выборам и проведению референдумов Кыргызской Республики
-03.06.26 №78 Об отмене регистрации кандидатов в депутаты Жогорку Кенеша Кыргызской Республики по многомандатным избирательным округам
-03.06.26 №77 О Счетной комиссии по избранию председателя и заместителей председателя Центральной комиссии по выборам и проведению референдумов Кыргызской Республики
-16.04.2026 №76 Об отмене регистрации кандидата в депутаты Жогорку Кенеша Кыргызской Республики по многомандатному избирательному округу № 21 Айдарбекова Чингиза Азаматовича
-10.04.2026 №75 Об отмене регистрации кандидата в депутаты Жогорку Кенеша Кыргызской Республики по многомандатному избирательному округу № 19 Джунусалиева Рамиса Майрамбековича
-31.03.2026 №74 О принятии мер по делам о правонарушениях, зарегистрированным в автоматизированной информационной системе «Единый реестр правонарушений»
-23.02.2026 №73 Об отмене регистрации кандидата в депутаты Жогорку Кенеша Кыргызской Республики по многомандатному избирательному округу № 15 Эрбаева Алишера Ташбаевича
-11.02.2026 №72 О нарушении условий предвыборной агитации кандидатами в депутаты Жогорку Кенеша Кыргызской Республики по многомандатному избирательному округу № 13 Абдыразаковой Гүльнарой Пазылжановной и Эгембердиевым Арсланбеком Абдык
-
-Page https://shailoo.gov.kg/ru/news/8729 (archived 2026-10-05):
-В соответствии с частью 1 статьи 48 конституционного Закона Кыргызской Республики «О выборах Президента Кыргызской Республики и депутатов Жогорку Кенеша Кыргызской Республики» (далее – конституционный Закон):
-Очередные выборы Президента проводятся в четвертую среду января года, в котором истекает срок полномочий Президента, на который он был избран, и назначаются Жогорку Кенешем не позднее чем за 4 месяца до дня выборов.
-Постановлением Жогорку Кенеша Кыргызской Республики от 24 сентября 2026 года № 715- VIII  очередные выборы Президента Кыргызской Республики назначены   на  27 января 202 7 года (среда).
-В соответствии с принципами всеобщего избирательного права граждане Кыргызской Республики, достигшие 18 лет, вправе избирать и участвовать в голосовании на выборах Президента Кыргызской Республики.
-На государственном портале  www . tizme . gov . kg  за  80 календарных дней до дня голосования, т.е.   до  8 ноября 2026 года   будет размещен предварительный список избирателей, в котором Вы сможете уточнить данные о себе.
-Также предварительный список избирателей будет вывешен на соответствующих избирательных участках до  18  ноября 2026 года.
-В случае обнаружения любой ошибки или неточности Вы вправе с 18 ноября 2026 г. по 12 января 2027 г.  подать заявление в электронном формате через сервис «Кабинет избирателя» на государственном портале www.tizme.gov.kg с прохождением авторизации в установленном законодательством порядке.
-В соответствии с Конституцией Кыргызской Республики,  Пр
-2026-12-27 21:32:10,218 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.Timeout: Connection timed out. Timeout passed=150.0, time taken=150.108 seconds); retry in 10s
-2026-12-27 21:32:20,596 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
-2026-12-27 21:32:40,787 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 30s
-2026-12-27 21:33:11,019 llm_guard WARNING gemini/gemma-4-31b-it attempt 4/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 40s
-2026-12-27 21:33:11,019 llm_guard WARNING Primary forecaster gemini/gemma-4-31b-it failed, falling back: litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
-21:33:11 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
-2026-12-27 21:33:13,220 llm_guard INFO Forecast produced by fallback model gemini/gemini-3.1-flash-lite
-2026-12-27 21:33:13,221 main INFO Reasoning for URL https://www.metaculus.com/questions/46843 (sample 0, model gemini/gemma-4-31b-it): (a) The outcome will be known on 11 December 2026, which is 11 days from today.
-
-(b) The status quo outcome is "No," as the CEC has not yet registered any presidential candidates as of 30 November 2026.
-
-(c) A "No" outcome occurs if the CEC follows the standard administrative timeline, where candidates submit their final registration packages (including biographical questionnaires and other documentation) closer to the 13 December deadline, resulting in the formal registration decisions being issued between 13 December and 23 December.
-
-(d) A "Yes" outcome occurs if the CEC accelerates its administrative procedures for the frontrunners (such as Sadyr Japarov or Syimyk Japykeyev, who have already completed signature verification) and processes their final registration paperwork immediately upon submission, allowing for a formal registration decision to be published in the official log before the 11 December cutoff.
-
-**Rationale:**
-The administrative process in Kyrgyzstan is currently moving at a steady pace. While the CEC has already verified signatures for some candidates (e.g., Syimyk Japykeyev on 27 November), signature verification is only one component of the registration process. Candidates must still submit a full package of documents, including biographical questionnaires and proof of citizenship, with the deadline for these submissions being 13 December. 
-
-While the law allows for registration to occur within 10 days of document submission, the CEC has historically preferred to process candidates in batches or closer to the final deadlines to ensure administrative consistency. Given that today is 30 November and the deadline for signature sheets is 8 December, it is highly probable that the CEC will wait until the signature-sheet deadline passes to finalize the registration of the entire pool of qualified candidates. While an early registration of a high-profile incumbent or frontrunner is possible, the bureaucratic nature of the Kyrgyz CEC suggests that they are more likely to issue registration decisions in the second week of December, likely after the 10th. Therefore, the probability of registration occurring *before* 11 December is relatively low compared to the period immediately following that date.
-
-Probability: 25%
-2026-12-27 21:33:13,221 main INFO Forecasted URL https://www.metaculus.com/questions/46843 with prediction: 0.25.
-21:33:13 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
-2026-12-27 21:33:14,987 main INFO Reasoning for URL https://www.metaculus.com/questions/46843 (sample 1, model gemini/gemini-3.1-flash-lite): (a) The outcome will be known by 11 December 2026, which is 11 days from today.
-(b) The status quo outcome is "No," as no candidates have been registered as of 30 November 2026.
-(c) A "No" outcome occurs if the CEC follows its standard administrative timeline, waiting until the signature verification period (ending 8 December) and the subsequent document submission deadline (12–13 December) are fully processed before issuing formal registration decrees for any candidates.
-(d) A "Yes" outcome occurs if the CEC, having already verified Syimyk Japykeyev’s signatures on 27 November, fast-tracks the remaining administrative requirements (biographical questionnaire, citizenship proof, etc.) for him or other early-closers like Sadyr Japarov, and issues a formal registration decree before the 11 December cutoff.
-
-**Rationale:**
-The Kyrgyz CEC has demonstrated a proactive approach by verifying signatures for Syimyk Japykeyev well ahead of the 8 December deadline. This suggests a desire to streamline the process. However, the administrative burden of verifying 30,000+ signatures per candidate, combined with the requirement for biographical and citizenship checks, creates a bottleneck. 
-
-While the law allows for registration as soon as documents are complete, the CEC typically prefers to batch these decisions or wait for the full verification cycle to ensure legal robustness. The fact that no candidate has been registered as of 30 November, despite Japykeyev’s signatures being verified on 27 November, indicates that the CEC is not rushing the final registration step. Given that the deadline for submitting the *rest* of the registration package is 12–13 December, it is administratively more likely that the CEC will wait until the signature submission window closes on 8 December to begin the final, formal registration phase for the entire group. While a "Yes" is possible if the CEC decides to register a frontrunner like Japarov early as a signal of process stability, the bureaucratic inertia and the proximity of the 12 December document deadline make a "No" more probable.
-
-Probability: 35%
-2026-12-27 21:33:14,988 main INFO Forecasted URL https://www.metaculus.com/questions/46843 with prediction: 0.35.
-2026-12-27 21:33:15,192 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
-2026-12-27 21:33:25,542 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
-2026-12-27 21:35:25,612 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 30s
-2026-12-27 21:36:30,694 llm_guard WARNING gemini/gemma-4-31b-it attempt 4/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 40s
-2026-12-27 21:36:30,694 llm_guard WARNING Primary forecaster gemini/gemma-4-31b-it failed, falling back: litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
-21:36:30 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
-2026-12-27 21:36:32,729 llm_guard INFO Forecast produced by fallback model gemini/gemini-3.1-flash-lite
-2026-12-27 21:36:32,729 main INFO Reasoning for URL https://www.metaculus.com/questions/46843 (sample 2, model gemini/gemma-4-31b-it): (a) The time left until the outcome is known is approximately 10 days (the cutoff is 11 December 2026).
-
-(b) The status quo outcome is "No." As of 30 November 2026, the CEC has not registered any presidential candidates, and the administrative process for signature verification and document submission is still ongoing for most aspirants.
-
-(c) A scenario that results in a "No" outcome: The CEC continues its current pace, prioritizing the verification of the remaining signature batches and waiting for the 13 December deadline for the submission of full registration packages. If the CEC decides to process all candidates simultaneously after the 8 December signature delivery deadline, no formal registration decision will be adopted before the 11 December cutoff.
-
-(d) A scenario that results in a "Yes" outcome: The CEC, having already verified Syimyk Japykeyev’s signatures as of 27 November, decides to expedite the registration process for him or other frontrunners (like Sadyr Japarov, who has already closed his collection) by accepting their final biographical questionnaires early. If the CEC holds a session between 1 December and 10 December to formalize these registrations, the condition will be met.
-
-**Rationale:**
-The administrative process in Kyrgyzstan is highly structured. While the CEC has shown efficiency by verifying Japykeyev’s signatures early, the formal registration of a presidential candidate is a distinct legal step that typically follows the submission of the full document package. While the law allows for registration within 10 days of document submission, the CEC’s historical pattern and the current timeline (with signature sheets due 8 December and final documents due 12–13 December) suggest a bureaucratic preference for "batch" processing. 
-
-However, the fact that the CEC has already cleared the signature hurdle for at least one candidate (Japykeyev) creates a window for early registration. If the CEC wants to demonstrate administrative momentum or if specific candidates push for early certification to begin campaigning, a registration decision before 11 December is plausible. Nevertheless, given that the official deadline for the final document package is 12–13 December, the most likely administrative path is that the CEC will wait until the full documentation is in hand for the primary candidates before issuing the formal registration decrees. Therefore, the status quo remains the most probable outcome, though with a non-negligible chance of an early, proactive registration.
-
-Probability: 25%
-2026-12-27 21:36:32,729 main INFO Forecasted URL https://www.metaculus.com/questions/46843 with prediction: 0.25.
-2026-12-27 21:37:03,932 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
-2026-12-27 21:37:13,943 llm_guard INFO Gemma token limiter: 7878 tokens used in last minute, waiting 20s
-2026-12-27 21:38:39,263 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
-2026-12-27 21:39:40,332 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 30s
-2026-12-27 21:40:10,563 llm_guard WARNING gemini/gemma-4-31b-it attempt 4/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 40s
-2026-12-27 21:40:10,563 llm_guard WARNING Primary forecaster gemini/gemma-4-31b-it failed, falling back: litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
-21:40:10 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
-2026-12-27 21:40:12,651 llm_guard INFO Forecast produced by fallback model gemini/gemini-3.1-flash-lite
-2026-12-27 21:40:12,652 main INFO Reasoning for URL https://www.metaculus.com/questions/46843 (sample 3, model gemini/gemma-4-31b-it): (a) The deadline for the registration of candidates is 22–23 December 2026, and the cutoff for this question is 11 December 2026. There are approximately 10 days remaining until the cutoff.
-
-(b) The status quo is that as of 30 November 2026, no presidential candidates have been officially registered by the CEC, although signature verification is underway (e.g., Syimyk Japykeyev has already passed the signature verification stage).
-
-(c) A "No" outcome would occur if the CEC delays the formal registration process until after 10 December 2026, even for candidates who have already completed their signature requirements. This could happen due to administrative bottlenecks, a desire to register all candidates simultaneously, or if the remaining required documents (biographical questionnaires, etc.) are only processed by the CEC in the final days leading up to the 22–23 December deadline.
-
-(d) A "Yes" outcome would occur if the CEC continues its current practice of processing candidates individually as their paperwork is finalized. Since Syimyk Japykeyev has already had his signatures verified as of 27 November, he (or others like Sadyr Japarov who have also completed signature collection) could submit their remaining registration documents and receive a formal registration decision from the CEC before 11 December.
-
-Rationale: The CEC has already demonstrated an active, rolling approach to the election process, as evidenced by the verification of Japykeyev's signatures well ahead of the 8 December deadline. Given that several candidates have already completed the signature collection phase, the administrative path is clear for registration to occur early. While the official deadline for document submission is 13 December, the law allows for registration within 10 days of submission. If a candidate submits their full package in early December, the CEC has the legal capacity to register them before the 11 December cutoff. Given the political stability and the incumbent's clear path, there is no obvious incentive for the CEC to delay registration if the paperwork is in order.
-
-Probability: 85%
-2026-12-27 21:40:12,652 main INFO Forecasted URL https://www.metaculus.com/questions/46843 with prediction: 0.85.
-21:40:12 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
-2026-12-27 21:40:14,629 main INFO Reasoning for URL https://www.metaculus.com/questions/46843 (sample 4, model gemini/gemini-3.1-flash-lite): (a) The deadline for the outcome is 11 December 2026. There are 11 days remaining from today, 30 November 2026.
-
-(b) The status quo is that while the CEC has begun verifying signatures (e.g., Syimyk Japykeyev’s signatures were verified on 27 November), no candidate has yet been formally registered. The process is ongoing, with the signature submission deadline set for 8 December and the final document deadline for 13 December.
-
-(c) A "No" outcome would occur if the CEC experiences administrative delays, if the verification of the remaining documents (biographical questionnaires, citizenship proof, etc.) takes longer than expected, or if the CEC intentionally holds off on issuing the final registration decrees until the very end of the legal window (22–23 December), despite having verified signatures earlier.
-
-(d) A "Yes" outcome would occur if the CEC continues its current pace of processing. Since the CEC has already verified Japykeyev's signatures and others have also met the threshold, the commission has the legal authority to register candidates as soon as their full document packages are submitted and verified. Given the political importance of the election and the fact that several candidates have already completed the signature-gathering phase, it is highly probable that at least one candidate (most likely the incumbent, Sadyr Japarov, or one of the early-closers) will submit their final paperwork and receive a formal registration decree before the 11 December cutoff.
-
-Rationale: The CEC is currently operating within a clear, established timeline. The fact that they have already verified signatures for Japykeyev indicates that the administrative machinery is functioning efficiently. While the final deadline for documents is 13 December, the law allows for registration as soon as the package is complete. Candidates who have already closed their signature collection (Japarov, Masaliev, Sooronkulova, Japykeyev) have a strong incentive to finalize their registration early to begin campaigning. Given the high-profile nature of the incumbent's participation, the CEC is likely to prioritize the registration process to ensure the election proceeds on schedule.
-
-Probability: 85%
-2026-12-27 21:40:14,629 main INFO Forecasted URL https://www.metaculus.com/questions/46843 with prediction: 0.85.
-2026-12-27 21:40:14,629 llm_guard INFO Gemma token limiter: 7878 tokens used in last minute, waiting 57s
-2026-12-27 21:42:09,271 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
-2026-12-27 21:44:06,130 main INFO Reasoning for URL https://www.metaculus.com/questions/46843 (sample 5, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known is 11 days (from 30 November 2026 to 11 December 2026).
-
-(b) The status quo outcome if nothing changed is No, as no candidate has been officially registered as of 30 November 2026.
-
-(c) A scenario that results in a No outcome: The CEC decides to wait until the formal deadline for all registration documents (12–13 December) has passed before issuing any official registration decisions, or the candidates who have already met the signature threshold (like Japykeyev or Japarov) fail to submit their biographical questionnaires or other final documents until after 10 December.
-
-(d) A scenario that results in a Yes outcome: One or more of the candidates who have already closed their signature collection (Sadyr Japarov, Iskhak Masaliev, Klara Sooronkulova, or Syimyk Japykeyev) submits their complete registration package, including the biographical questionnaire, and the CEC—which has already demonstrated a willingness to process signatures individually and early (as seen with Japykeyev on 27 November)—issues a registration decision before 11 December.
-
-Rationale:
-The key to this forecast is whether the CEC will register candidates individually as they complete their paperwork or wait for the general deadline of 12–13 December. The provided information explicitly states that "registration can occur well before the 13 December document deadline if a candidate's package is complete early" and that the CEC "has been processing candidates individually as paperwork arrives." 
-
-Crucially, Syimyk Japykeyev's signatures were already verified by the CEC on 27 November, well before the 7 December deadline for signature collection. This means Japykeyev has already cleared the most time-consuming hurdle (the 10-day signature verification). If he or the incumbent, Sadyr Japarov (who has already collected the maximum 60,000 signatures), submits the final biographical questionnaire, the CEC only needs to adopt a formal decision to register them. Given that there are 11 days remaining and a precedent for early processing, it is highly probable that at least one candidate will be registered before 11 December.
-
-Probability: 85%
-2026-12-27 21:44:06,131 main INFO Forecasted URL https://www.metaculus.com/questions/46843 with prediction: 0.85.
-2026-12-27 21:44:06,133 backtest_raw INFO 46843 y=0 summary=0.300 raw=0.600 same_models=False
-2026-12-27 21:44:07,204 free_research WARNING Wikipedia failed for 'Houthi movement military actions': Expecting value: line 1 column 1 (char 0)
-2026-12-27 21:44:38,400 main INFO Found Research for URL https://www.metaculus.com/questions/46842:
-Research brief compiled 2026-11-30 (UTC) from Google News, GDELT, Wikipedia, Keenable web search, and resolution-source pages:
-
-As of 2026-11-30, the security situation between the Houthis and Saudi Arabia is characterized by escalating hostilities. The resolution period for this question is 2026-12-10 00:00 UTC to 2026-12-11 23:59 UTC.
-
-**Recent Activity:**
-*   **2026-11-30:** Various reports, including *The Defense Post* and *Khaama*, indicate that the Houthis have recently claimed attacks on Jeddah Port and other Saudi infrastructure.
-*   **2026-11-29:** *BBC* reported that Houthi military spokesman Yahya Saree confirmed attacks on the port of Jeddah and Saudi gas facilities in retaliation for coalition strikes.
-*   **2026-11-26:** *Yemen Herald* reported that the Houthis claimed strikes on Jazan and Jeddah ports, with the Saudi-led coalition confirming that a projectile landed in Jazan Port causing minor damage.
-*   **2026-11-25:** *Bloomberg* reported that Saudi forces intercepted a drone near Jeddah Islamic Port and confirmed that a projectile hit Jazan Port.
-
-**Current Status:**
-The question asks if a Houthi attack on a Saudi Red Sea port will be claimed or reported between 2026-12-10 and 2026-12-11. The provided material confirms a recent history of Houthi threats and kinetic activity directed at Saudi Red Sea ports (Jeddah and Jazan) throughout November 2026. 
-
-No specific events are scheduled in the material for the 10th or 11th of December 2026. The resolution depends on future actions during that specific 48-hour window. The available material is directly relevant as it establishes an ongoing pattern of conflict and explicit Houthi intent to target the specified ports.
-
-Prediction markets: not used in backtest.
-
-=== RESOLUTION SOURCE PAGE EXTRACT (raw text from page(s) named in the resolution criteria; check the date shown; may be outdated or partial) ===
-Page https://t.me/army21ye (archived 2026-11-16; WARNING: this page likely loads its data with JavaScript, so this static copy may show empty tables or zero counts that are NOT the real values; do not treat missing/zero figures on it as evidence):
-If you have Telegram , you can view and join
-2026-12-27 21:44:38,828 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
-2026-12-27 21:44:49,385 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
-2026-12-27 21:46:48,993 main INFO Reasoning for URL https://www.metaculus.com/questions/46842 (sample 0, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known: Approximately 10 days until the window opens (December 10), and 12 days until the window closes (December 11).
-
-(b) The status quo outcome if nothing changed: The status quo is one of active escalation. Given the current tempo of Houthi claims (at least two specific Red Sea port attacks in the last five days), the status quo suggests a high likelihood of continued strikes on these high-value targets.
-
-(c) A brief description of a scenario that results in a No outcome: A ceasefire agreement is reached between Riyadh and the Houthis following the proposal sent on November 29–30, leading to a cessation of hostilities. Alternatively, the Houthis may shift their tactical focus toward commercial shipping in the Bab el-Mandeb or targets in the Eastern Province, or simply experience a lull in operations during that specific 48-hour window.
-
-(d) A brief description of a scenario that results in a Yes outcome: Saudi Arabia rejects or ignores the Houthi ceasefire proposal, prompting the Houthis to launch a "demonstration of force" to increase pressure on the Saudi economy. Given that Saudi crude and container flows have shifted to Red Sea ports, the Houthis continue their current pattern of targeting Jeddah, Jazan, or Yanbu to maximize economic disruption.
-
-**Rationale:**
-
-The current security environment is characterized by a sharp escalation. The Houthis have explicitly identified Saudi Red Sea ports as primary targets following the Saudi strike on Hodeidah on November 25. The strategic importance of these ports has increased significantly due to the disruption of the Strait of Hormuz, making them "center of gravity" targets for the Houthis.
-
-Looking at the recent frequency of attacks:
-- November 25: Jazan port strike.
-- November 29: Jeddah port strike.
-
-This indicates a rate of approximately one Red Sea port claim every 2–3 days. In a 48-hour window, the statistical probability of at least one claim is high. While the window is narrow, Houthi military operations often occur in "bursts" (as seen on November 28, where five attacks were claimed in 48 hours).
-
-The ceasefire proposal sent on November 29–30 is a critical variable. In Houthi diplomacy, a lack of a positive response from the adversary often serves as a justification for a subsequent wave of kinetic attacks to "improve" their bargaining position. If the proposal is rejected or ignored, the probability of an attack in the second week of December increases.
-
-While a ceasefire could resolve this to NO, the "status quo" in this conflict is escalation and the use of asymmetric strikes to exert political pressure. Given the high strategic value of the ports and the current operational tempo, it is more likely than not that the Houthis will attempt at least one strike or claim one during this period. However, because the window is only 48 hours, I must account for the possibility of a tactical lull.
-
-Probability: 45%
-2026-12-27 21:46:48,994 main INFO Forecasted URL https://www.metaculus.com/questions/46842 with prediction: 0.45.
-21:46:48 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
-2026-12-27 21:46:50,896 main INFO Reasoning for URL https://www.metaculus.com/questions/46842 (sample 1, model gemini/gemini-3.1-flash-lite): (a) The time left until the outcome is known is approximately 10 days (as of 30 November 2026).
-
-(b) The status quo outcome is that the Houthis continue to issue periodic threats and launch sporadic, low-intensity strikes against Saudi infrastructure, maintaining a high probability of at least one claim or reported incident within any 48-hour window during this period of active escalation.
-
-(c) A scenario that results in a "No" outcome: The Omani-mediated ceasefire proposal gains traction, leading to a de facto pause in hostilities. If Riyadh signals a willingness to negotiate or if the Houthis decide to prioritize the potential diplomatic opening over kinetic operations to avoid further coalition retaliation, they may refrain from issuing claims or launching attacks during the 10–11 December window.
-
-(d) A scenario that results in a "Yes" outcome: The current momentum of the conflict continues. Given that the Houthis have explicitly declared Saudi Red Sea ports as legitimate targets and have demonstrated the capability to strike them (as seen in late November), a "Yes" outcome occurs if the Houthis launch a retaliatory strike—or simply issue a propaganda claim of one—to maintain pressure on the Saudi economy and shipping insurance rates, regardless of whether the strike is intercepted or successful.
-
-**Rationale:**
-The conflict has entered a phase of "tit-for-tat" escalation. The Houthis have established a clear pattern of linking their military claims to specific Saudi actions. With the Saudi-led coalition continuing to strike targets in Yemen (such as the Ras Isa terminal) and refusing to immediately accept the Houthi ceasefire proposal, the incentive for the Houthis to demonstrate their reach remains high. While the frequency of attacks might fluctuate, the 48-hour window is sufficiently wide that the probability of at least one claim or report is elevated. The Houthis use these claims as a strategic communication tool to drive up war-risk premiums and force international attention on the blockade of their own ports. Given the current trajectory, the status quo suggests that hostilities will persist through early December.
-
-Probability: 65%
-2026-12-27 21:46:50,896 main INFO Forecasted URL https://www.metaculus.com/questions/46842 with prediction: 0.65.
-2026-12-27 21:46:51,317 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
-2026-12-27 21:48:05,995 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
-2026-12-27 21:49:15,290 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 30s
-2026-12-27 21:52:15,449 llm_guard WARNING gemini/gemma-4-31b-it attempt 4/4 failed (litellm.Timeout: Connection timed out. Timeout passed=150.0, time taken=150.121 seconds); retry in 40s
-2026-12-27 21:52:15,449 llm_guard WARNING Primary forecaster gemini/gemma-4-31b-it failed, falling back: litellm.Timeout: Connection timed out. Timeout passed=150.0, time taken=150.121 seconds
-21:52:15 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
-2026-12-27 21:52:17,345 llm_guard INFO Forecast produced by fallback model gemini/gemini-3.1-flash-lite
-2026-12-27 21:52:17,345 main INFO Reasoning for URL https://www.metaculus.com/questions/46842 (sample 2, model gemini/gemma-4-31b-it): (a) The outcome will be known in approximately 10 days (as of 30 November 2026).
-
-(b) The status quo is a state of high-intensity conflict where the Houthis have demonstrated both the intent and the capability to strike Saudi Red Sea ports. Given the recent frequency of attacks (multiple claims between 25–29 November), the status quo suggests a high probability of continued kinetic activity.
-
-(c) A "No" outcome would occur if the Houthi ceasefire proposal sent to Riyadh on 29–30 November gains traction, leading to a de facto or formal pause in hostilities, or if the Houthis shift their focus exclusively to other targets (such as the Eastern Province oil facilities) or pause operations to regroup after recent coalition strikes on Hodeidah and Ras Isa.
-
-(d) A "Yes" outcome would occur if the current cycle of escalation continues, with the Houthis maintaining their strategy of targeting Saudi economic infrastructure to pressure the coalition into accepting their ceasefire terms. Given that the Saudi response to the 29 November proposal has been non-existent as of 30 November, the Houthis are likely to continue "signaling" their leverage through further strikes on Jeddah, Yanbu, or Jazan during the 10–11 December window.
-
-**Rationale:**
-Forecasting in an active conflict zone requires balancing the "inertia" of the current escalation against the potential for diplomatic intervention. The Houthis have explicitly stated that Saudi ports are primary targets, and their recent pattern of behavior (issuing claims every few days) suggests a campaign rather than a one-off event. While the ceasefire proposal introduces a variable, the lack of a positive Saudi response suggests the conflict will persist. However, I must account for the fact that even in high-intensity conflicts, there are lulls. The 10–11 December window is far enough out that a tactical pause or a shift in targeting is plausible. Nevertheless, because the Houthis have linked their port strikes to the ongoing blockade and coalition air raids, and because those conditions remain unchanged, the likelihood of at least one claim or reported strike within a 48-hour window remains high. I am weighting the status quo of active, recurring strikes heavily.
-
-Probability: 65%
-2026-12-27 21:52:17,345 main INFO Forecasted URL https://www.metaculus.com/questions/46842 with prediction: 0.65.
-2026-12-27 21:52:17,807 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
-2026-12-27 21:52:28,276 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
-2026-12-27 21:52:48,296 llm_guard INFO Gemma token limiter: 9760 tokens used in last minute, waiting 31s
-2026-12-27 21:53:19,384 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 30s
-2026-12-27 21:55:20,501 main INFO Reasoning for URL https://www.metaculus.com/questions/46842 (sample 3, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known is 12 days (from November 30 to December 11, 2026).
-
-(b) The status quo outcome is that the Houthi-Saudi conflict is in a state of sharp escalation, with the Houthis frequently claiming attacks on Saudi infrastructure, specifically targeting Red Sea ports as a strategic response to the disruption of the Strait of Hormuz and Saudi strikes on Hodeidah and Ras Isa.
-
-(c) A scenario resulting in a No outcome would be the successful negotiation of a ceasefire between December 1 and December 9, or a tactical shift by the Houthis to target only non-port infrastructure (e.g., focusing exclusively on the Eastern Province or shipping in the open sea) during the specific 48-hour window of December 10–11.
-
-(d) A scenario resulting in a Yes outcome would be the Houthis continuing their current pattern of "tit-for-tat" strikes, launching a drone or missile attack against Jeddah, Jazan, Yanbu, or Rabigh ports (or their adjoining industrial complexes) and claiming responsibility via Yahya Saree's Telegram channel or other official sources on December 10 or 11.
-
-**Rationale:**
-The Houthis have demonstrated a clear strategic intent to target Saudi Red Sea ports, which have become critical for Saudi oil and container flows due to the disruption in the Strait of Hormuz. In the last week of November, the Houthis claimed attacks on these ports on November 25 and November 29. This suggests a frequency of attacks on port targets approximately every 4 to 5 days.
-
-The current environment is one of high volatility. The Houthi ceasefire proposal sent on November 29–30 has not received a positive response from Riyadh as of November 30. Historically, when such proposals are ignored or rejected, the Houthis often increase military pressure to improve their bargaining position. 
-
-Given the current cadence of attacks (roughly one port-related claim every 4–5 days), the probability of an attack falling within a specific 48-hour window is mathematically significant. If we assume a port attack occurs once every 5 days, the probability of it falling on December 10 or 11 is approximately 40%. While a ceasefire could lower this probability, the lack of a positive Saudi response to the Mashat proposal suggests that the conflict is more likely to continue or escalate in the short term.
-
-Probability: 40%
-2026-12-27 21:55:20,501 main INFO Forecasted URL https://www.metaculus.com/questions/46842 with prediction: 0.4.
-21:55:20 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
-2026-12-27 21:55:22,460 main INFO Reasoning for URL https://www.metaculus.com/questions/46842 (sample 4, model gemini/gemini-3.1-flash-lite): (a) The time left until the outcome is known is approximately 10 days (the window is 10–11 December 2026).
-
-(b) The status quo outcome is that the Houthis continue their campaign of frequent, high-profile claims of attacks against Saudi infrastructure, including Red Sea ports, as part of the ongoing escalation that began in late November 2026. Given the current intensity of the conflict and the failure of the initial ceasefire proposal, the status quo suggests a high likelihood of continued kinetic activity.
-
-(c) A scenario that results in a "No" outcome is a sudden, successful de-escalation or a tactical pause in hostilities. If the Saudi-led coalition and the Houthis reach a breakthrough in their negotiations (via Omani mediation) or if the Houthis shift their focus entirely to other fronts (such as internal Yemeni power struggles or different regional targets) to preserve their remaining missile and drone stockpiles, they might refrain from attacking Saudi ports during the 10–11 December window.
-
-(d) A scenario that results in a "Yes" outcome is the continuation of the current "tit-for-tat" cycle. Since the Saudi-led coalition has not accepted the ceasefire proposal as of 30 November, the Houthis are incentivized to maintain pressure on Saudi economic lifelines (Jeddah, Yanbu, Jazan) to force a change in the coalition's stance. Given that Houthi military spokesman Yahya Saree has established a pattern of issuing claims every few days, it is highly probable that a claim will be issued during the specified 48-hour window.
-
-Rationale: The conflict has entered a phase of high-intensity regional escalation. The Houthis have explicitly identified Saudi Red Sea ports as primary targets to compensate for the disruption of the Strait of Hormuz. The failure of the 29–30 November ceasefire proposal indicates that both sides remain committed to their current military strategies. Because the Houthis utilize these claims as a psychological and strategic tool, and because they have demonstrated the capability to strike these ports repeatedly since late November, the probability of at least one claim or reported strike occurring within a 48-hour window is high.
-
-Probability: 85%
-2026-12-27 21:55:22,460 main INFO Forecasted URL https://www.metaculus.com/questions/46842 with prediction: 0.85.
-2026-12-27 21:55:23,061 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
-2026-12-27 21:57:07,741 main INFO Reasoning for URL https://www.metaculus.com/questions/46842 (sample 5, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known: 11 days (from November 30 to December 11, 2026).
-(b) The status quo outcome if nothing changed: YES. The Houthis are currently in a high-intensity phase of attacks, specifically targeting Saudi Red Sea ports (Jeddah, Jazan) as part of an "economic war" to pressure Saudi Arabia.
-(c) A brief description of a scenario that results in a No outcome: A ceasefire agreement is reached via Oman between December 1 and December 9, or the Houthis shift their tactical focus away from port infrastructure toward other targets (e.g., purely maritime shipping or targets in the Eastern Province) during the specific 48-hour window of December 10–11.
-(d) A brief description of a scenario that results in a Yes outcome: The Saudi-led coalition continues strikes on Houthi-held ports (like Ras Isa), leading the Houthis to maintain their retaliatory cycle. Yahya Saree issues a claim on December 10 or 11 regarding a strike on Jeddah, Jazan, Yanbu, or Rabigh to signal continued pressure on the Saudi economy.
-
-**Rationale:**
-The current conflict dynamics show a sharp escalation. In the last week of November, the Houthis have explicitly targeted the Saudi Red Sea ports multiple times (November 25 and November 29). These ports have become strategically critical for Saudi Arabia due to the disruption of the Strait of Hormuz, making them high-value targets for the Houthis.
-
-The frequency of Houthi claims is currently very high. Between November 25 and November 29, there were at least three distinct claim events involving these ports or their adjoining industrial complexes. If this tempo continues, the probability of a claim falling within any given 48-hour window is statistically high. 
-
-The Houthi ceasefire proposal sent on November 29–30 suggests they are using these attacks as leverage. If Saudi Arabia continues to ignore or reject the proposal—which is the current trend—the Houthis are likely to continue or escalate their strikes to increase the cost of the status quo for Riyadh. While a diplomatic breakthrough could resolve the conflict (resulting in a NO), the current military momentum and the strategic importance of the Red Sea ports suggest a high likelihood of continued targeting.
-
-Probability: 65%
-2026-12-27 21:57:07,742 main INFO Forecasted URL https://www.metaculus.com/questions/46842 with prediction: 0.65.
-2026-12-27 21:57:07,743 backtest_raw INFO 46842 y=0 summary=0.500 raw=0.500 same_models=False
-2026-12-27 21:57:08,907 free_research WARNING Wikipedia failed for 'Credit default swap': Expecting value: line 1 column 1 (char 0)
-2026-12-27 21:57:20,771 main INFO Found Research for URL https://www.metaculus.com/questions/46840:
-Research brief compiled 2026-11-30 (UTC) from Google News, GDELT, Wikipedia, Keenable web search, and resolution-source pages:
-
-As of 2026-11-30, the question of whether Oracle’s 5-year CDS spread will be at or above 400 basis points (bp) on 2026-12-10 remains unresolved. The resolution relies on the "Price" value from the Investing.com "Oracle Corporation CDS 5 Year USD" historical data page.
-
-**Current Status and Data:**
-The most recent reported value on Investing.com was 364.250 bp on 2026-11-26. Throughout November, the spread has exhibited upward volatility, rising from 293.000 bp on 2026-10-30 to a peak of 367.500 bp on 2026-11-25. 
-
-Recent market commentary indicates significant upward pressure on these costs:
-* **2026-11-28:** 24/7 Wall St. reported that the cost of insuring Oracle debt reached "record highs," with credit markets treating the debt as "junk" despite investment-grade ratings.
-* **2026-11-26:** TradingView noted that default swaps hit record levels as the stock dropped to a 52-week low.
-* **2026-11-25:** Investing.com reported that S&P Global Market Intelligence observed 5-year spreads at 356 bp, noting they had more than quadrupled from below 80 bp over the preceding year.
-* **2026-11-30:** Multiple sources, including Yahoo Finance and The Motley Fool, characterized the current climate as an "AI debt disaster" or "warning" regarding the sustainability of debt associated with AI infrastructure expansion.
-
-**Resolution Criteria:**
-The target date is 2026-12-10. If the Investing.com page does not list a price by 2026-12-17, the value for 2026-12-11 will be used. If the page is unavailable, S&P Global Market Intelligence data will be used. The threshold for a "YES" resolution is 400.000 bp. While recent trends show rapid increases, the latest available data (364.250 bp) remains below the 400 bp threshold.
-
-Prediction markets: not used in backtest.
-2026-12-27 21:58:00,235 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
-2026-12-27 21:59:48,482 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
-2026-12-27 22:00:08,985 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 30s
-2026-12-27 22:00:39,457 llm_guard WARNING gemini/gemma-4-31b-it attempt 4/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 40s
-2026-12-27 22:00:39,457 llm_guard WARNING Primary forecaster gemini/gemma-4-31b-it failed, falling back: litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
-22:00:39 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
-2026-12-27 22:00:42,325 llm_guard INFO Forecast produced by fallback model gemini/gemini-3.1-flash-lite
-2026-12-27 22:00:42,326 main INFO Reasoning for URL https://www.metaculus.com/questions/46840 (sample 0, model gemini/gemma-4-31b-it): (a) The outcome will be known on 10 December 2026 (or shortly thereafter if data is delayed), which is 10 days from today (30 November 2026).
-
-(b) The status quo outcome is "NO." As of 26 November, the spread is 364.250 bp. While the trend is upward, it remains 35.75 bp below the 400 bp threshold. If the current trajectory stabilizes or slows, the spread would likely remain in the 360–380 bp range.
-
-(c) A "NO" outcome occurs if market sentiment regarding hyperscaler debt stabilizes. If no new negative headlines emerge regarding AI capital expenditure or credit downgrades, the spread may consolidate or experience a "mean reversion" as investors realize the current pricing is overly pessimistic relative to Oracle’s actual investment-grade credit ratings.
-
-(d) A "YES" outcome occurs if the "AI debt bubble" narrative intensifies. If a major financial institution issues a report questioning the solvency of hyperscalers, or if there is a broader sell-off in the tech-heavy corporate bond market, the spread could easily jump the remaining ~36 bp. Given the recent velocity (rising ~70 bp in two weeks), a 36 bp move in 10 days is well within the realm of recent volatility.
-
-**Rationale:**
-Forecasting credit spreads requires balancing the "momentum" of the current sell-off against the "anchor" of the company's fundamental credit rating. Oracle is currently being priced as a high-yield issuer, which is a significant dislocation from its BBB/Baa2 ratings. While the market is clearly signaling distress, 400 bp is a psychological and technical barrier. 
-
-In the short term, the lack of an earnings catalyst until 14 December creates a vacuum where sentiment-driven trading dominates. The rapid rise from 296 bp to 364 bp in just two weeks suggests a market that is "price-discovering" a new risk premium. However, the closer the spread gets to 400 bp, the more likely it is to attract "value" buyers—investors who believe the default risk is being overstated relative to the company's cash-generating capacity. Because the spread is already at 364 bp, it is "within striking distance" of the threshold, but the momentum has shown signs of slight deceleration since the 25 November peak of 367.5 bp. I assign a probability slightly below a coin flip, as the market may pause to await the 14 December earnings report rather than pushing through the 400 bp barrier immediately.
-
-Probability: 42%
-2026-12-27 22:00:42,326 main INFO Forecasted URL https://www.metaculus.com/questions/46840 with prediction: 0.42.
-22:00:42 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
-2026-12-27 22:00:44,791 main INFO Reasoning for URL https://www.metaculus.com/questions/46840 (sample 1, model gemini/gemini-3.1-flash-lite): (a) **Time until outcome:** 10 days (Resolution date: 10 December 2026).
-(b) **Status quo:** The spread is currently ~364 bp. If market conditions remain stable and the recent momentum plateaus, the spread will likely hover in the 350–380 bp range, resulting in a "No" outcome.
-(c) **Scenario for "No":** Broader market sentiment stabilizes as investors digest the recent AI-debt narrative. Without a specific negative catalyst from Oracle or a systemic shock to the tech sector, the spread experiences mean reversion or consolidation, failing to breach the 400 bp psychological barrier.
-(d) **Scenario for "Yes":** A negative macro event (e.g., a spike in Treasury yields or a broader sell-off in AI-exposed equities) triggers a "flight to quality" or a "flight to liquidity." This causes a widening of credit spreads across the hyperscaler sector, pushing Oracle—the most leveraged of the group—past the 400 bp mark as the market begins to price in a higher probability of a rating downgrade.
-
-### Rationale
-As a forecaster, I must weigh the momentum of the current trend against the "gravity" of the status quo. Oracle’s CDS spread has moved from ~296 bp to ~364 bp in just over two weeks—a rapid, aggressive move. This indicates that the market is actively repricing Oracle’s risk profile due to its heavy AI-related leverage.
-
-However, 400 bp represents a significant psychological and technical threshold. Crossing it would signal that the market is pricing Oracle closer to "junk" status than its current BBB/Baa2 ratings suggest. While the trend is clearly upward, the lack of a specific company-level catalyst (like an earnings surprise or a credit rating downgrade) between now and 10 December suggests that the spread may face resistance. Credit markets often exhibit "stair-step" behavior; after a rapid run-up, they frequently consolidate. Unless there is a new, specific piece of negative news regarding Oracle’s debt sustainability or a broader market panic, the momentum may slow as it approaches the 400 bp level. 
-
-Given that the spread is currently ~36 bp away from the target, a move of that magnitude in 10 days is possible but requires sustained negative pressure. I am assigning a higher probability to "No" because the current price already reflects significant pessimism, and market participants may wait for the 14 December earnings release before pushing the spread into the 400+ bp territory.
-
-Probability: 35%
-2026-12-27 22:00:44,792 main INFO Forecasted URL https://www.metaculus.com/questions/46840 with prediction: 0.35.
-2026-12-27 22:00:45,231 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
-2026-12-27 22:01:33,158 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
-2026-12-27 22:02:56,781 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 30s
-2026-12-27 22:05:23,469 main INFO Reasoning for URL https://www.metaculus.com/questions/46840 (sample 2, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known: 10 days (until 10 December 2026).
-(b) The status quo outcome if nothing changed: No (the most recent price of 364.250 bp is below the 400 bp threshold).
-(c) A brief description of a scenario that results in a No outcome: The CDS spread stabilizes or slightly declines as the market enters a period of consolidation ahead of Oracle's fiscal Q2 earnings release on 14 December. Without a new negative catalyst, the spread remains in the 350–390 bp range.
-(d) A brief description of a scenario that results in a Yes outcome: Continued momentum in the "AI debt disaster" narrative, a sudden downgrade or outlook revision by a rating agency (e.g., S&P or Moody's), or a broader systemic shock to the high-yield/AI-credit market pushes the spread up by the remaining ~36 bp.
-
-**Rationale:**
-
-The current trajectory of Oracle's 5-year CDS is steeply upward. In the span of roughly two weeks (13 November to 25 November), the spread jumped from ~296 bp to a peak of 367.5 bp. This represents a significant re-pricing of Oracle's credit risk, driven by concerns over its massive leverage and the capital-intensive nature of its AI infrastructure build-out.
-
-The gap between the current price (364.250 bp) and the threshold (400 bp) is approximately 35.75 basis points. Given the recent volatility—where the spread moved over 70 bp in 12 days—a move of 36 bp in 10 days is mathematically plausible and within the current volatility regime.
-
-However, several factors weigh against a "Yes" outcome:
-1. **Status Quo Bias:** In forecasting, the current state is the strongest predictor. The spread is currently below 400.
-2. **Lack of Immediate Catalysts:** The primary Oracle-specific catalyst (earnings on 14 December) occurs *after* the resolution date. While broader market sentiment can move spreads, specific jumps usually require news.
-3. **Rating Agency Buffer:** While the market is pricing Oracle closer to "junk" levels, the rating agencies still maintain investment-grade ratings. This often creates a psychological floor or a point of resistance for spreads.
-4. **Mean Reversion:** After a very sharp climb (from 154 bp at end-2025 to 367 bp in November), markets often experience a period of stabilization or a slight pullback.
-
-Despite these headwinds, the momentum is undeniably strong. The market is currently treating Oracle as a high-yield credit, and the "AI debt" narrative is gaining traction. If the trend continues at even half its recent pace, it could breach 400 bp. 
-
-I weigh the status quo (No) more heavily, but the proximity to the threshold and the extreme momentum make a "Yes" outcome a significant possibility.
-
-Probability: 38%
-2026-12-27 22:05:23,470 main INFO Forecasted URL https://www.metaculus.com/questions/46840 with prediction: 0.38.
-2026-12-27 22:07:09,246 main INFO Reasoning for URL https://www.metaculus.com/questions/46840 (sample 3, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known is 10 days (from 30 November to 10 December 2026).
-
-(b) The status quo outcome if nothing changed is NO, as the most recent price (26 November) is 364.250 bp, which is below the 400 bp threshold.
-
-(c) A scenario that results in a NO outcome is one where the CDS spread stabilizes or slightly declines as the market enters a "wait-and-see" mode ahead of Oracle's fiscal Q2 2027 earnings release on 14 December. In this scenario, the current peak around 364–372 bp represents a temporary ceiling of panic before actual financial data is released.
-
-(d) A scenario that results in a YES outcome is one where the negative sentiment regarding "AI debt" continues to accelerate. If further reports emerge about the difficulty of refinancing hyperscaler debt or if credit rating agencies issue a formal downgrade or a shift to a "negative outlook" for Oracle, the spread could easily climb the remaining 36 basis points to reach or exceed 400 bp, especially given the recent volatility (where it jumped ~33 bp in a single day on 24 November).
-
-**Rationale:**
-Oracle's 5-year CDS spread is currently in a state of extreme volatility and a strong upward trend. It has moved from ~300 bp to ~364 bp in roughly two weeks, reflecting a market that is increasingly pricing Oracle's debt as "junk" (high-yield) despite its investment-grade ratings. The gap to 400 bp is approximately 36 basis points, which is a small move relative to the recent daily swings (e.g., the jump from 329 to 362.5 on 24 November).
-
-However, the trend has shown a slight plateau over the last few days (367.5 on 25 Nov to 364.25 on 26 Nov). With no scheduled catalysts (like earnings) until 14 December, the market may lack a fresh trigger to push the spread another 10% higher in the next 10 days. While the bearish narrative is powerful, the status quo is currently below the threshold, and credit markets often stabilize briefly after a vertical spike before the next piece of fundamental data arrives. Given the proximity to 400 bp and the strong momentum, the probability is significant, but the lack of immediate catalysts and the slight recent cooling suggest it is slightly more likely to remain below 400 bp than to cross it.
-
-Probability: 40%
-2026-12-27 22:07:09,248 main INFO Forecasted URL https://www.metaculus.com/questions/46840 with prediction: 0.4.
-22:07:09 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
-2026-12-27 22:07:11,283 main INFO Reasoning for URL https://www.metaculus.com/questions/46840 (sample 4, model gemini/gemini-3.1-flash-lite): (a) The outcome will be known on 10 December 2026, which is 10 days from today.
-(b) The status quo outcome is that the CDS spread remains near the current level of ~364 bp, which is below the 400 bp threshold.
-(c) A "No" outcome occurs if the current volatility in the AI-debt sector stabilizes, or if Oracle provides reassuring commentary regarding its liquidity position or capital expenditure efficiency, causing the market to price in less default risk as the 14 December earnings date approaches.
-(d) A "Yes" outcome occurs if the current trend of "junk-like" pricing for hyperscalers accelerates due to a broader market sell-off, a negative credit rating outlook revision, or leaked reports suggesting that Oracle’s AI-related cash burn is exceeding current market expectations, pushing the spread past the 400 bp psychological barrier.
-
-**Rationale:**
-Oracle’s CDS spreads have experienced a rapid, parabolic ascent, moving from ~35 bp in mid-2025 to ~364 bp by late November 2026. This reflects a fundamental shift in how the credit market perceives the risk of hyperscalers, particularly those with high leverage and massive AI-related capex. 
-
-While the current level of 364 bp is high, it remains below the 400 bp threshold. The primary driver for the next 10 days is market sentiment regarding AI infrastructure sustainability. The "status quo" bias suggests that absent a specific negative catalyst—such as a surprise rating downgrade or a major institutional sell-off of Oracle debt—the spread is likely to consolidate or fluctuate within the 350–380 bp range. 
-
-However, the momentum is clearly against Oracle. The market is currently pricing the company as a high-yield credit, and the "AI debt bubble" narrative is gaining traction in financial media. Given that the spread has widened by nearly 70 bp in the last two weeks alone, a move of an additional 36 bp to hit the 400 bp threshold is well within the realm of recent volatility. I am assigning a significant probability to "Yes" because the current trend is aggressive and the market is clearly testing the limits of Oracle's investment-grade status.
-
-Probability: 45%
-2026-12-27 22:07:11,283 main INFO Forecasted URL https://www.metaculus.com/questions/46840 with prediction: 0.45.
-2026-12-27 22:07:11,810 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
-2026-12-27 22:09:01,478 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
-2026-12-27 22:09:37,096 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 30s
-2026-12-27 22:11:49,465 main INFO Reasoning for URL https://www.metaculus.com/questions/46840 (sample 5, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known is 10 days (from 30 November 2026 to 10 December 2026).
-
-(b) The status quo outcome if nothing changed is NO, as the most recent price (364.250 bp on 26 November) is below the 400 bp threshold.
-
-(c) A scenario resulting in a NO outcome involves the CDS spread stabilizing or slightly declining as the market digests the recent spike, or investors deciding that the current "junk" pricing already sufficiently accounts for Oracle's leverage, keeping the spread between 350 and 399 bp.
-
-(d) A scenario resulting in a YES outcome involves a continuation of the current steep upward trend. Given that the spread rose from ~296 bp to ~364 bp in less than two weeks, a further increase of 36 bp (approx. 10%) over the next 10 days is plausible if negative sentiment regarding AI-related debt persists, if rating agencies issue further warnings, or if broader credit market volatility increases.
-
-Rationale:
-The current trend for Oracle's 5-year CDS is aggressively bullish (widening). In a very short window (mid-November to late November), the spread jumped from under 300 bp to nearly 370 bp. The distance to the 400 bp threshold is relatively small (approx. 36 bp), and the recent volatility shows that daily moves of 30+ bp are possible. 
-
-The fundamental drivers—massive debt accumulation for AI infrastructure and a market that is pricing Oracle as high-yield despite its investment-grade ratings—suggest that the market is in a rapid repricing phase. In such phases, momentum often carries the price further than the status quo would suggest. While the "status quo" is technically NO, the velocity of the move and the prevailing negative headlines ("debt disaster," "living on a prayer") make a move to 400 bp highly probable. However, since there are no scheduled catalysts (like earnings) before December 10, there is a chance the spread plateaus.
-
-Probability: 60%
-2026-12-27 22:11:49,466 main INFO Forecasted URL https://www.metaculus.com/questions/46840 with prediction: 0.6.
-2026-12-27 22:11:49,468 backtest_raw INFO 46840 y=0 summary=0.365 raw=0.400 same_models=False
-2026-12-27 22:11:50,831 free_research WARNING Wikipedia failed for 'Consumer Price Index Sweden': Expecting value: line 1 column 1 (char 0)
-2026-12-27 22:12:04,861 main INFO Found Research for URL https://www.metaculus.com/questions/46836:
-Research brief compiled 2026-11-30 (UTC) from Google News, GDELT, Wikipedia, Keenable web search, and resolution-source pages:
-
-Statistics Sweden (SCB) publishes a preliminary "CPI flash estimate" for inflation, which serves as an indicator for the regular Consumer Price Index (CPI) report.
-
-**Current Status and Scheduled Dates:**
-*   **2026-12-04:** Date scheduled for the publication of the November 2026 CPI flash estimate (Source: scb.se, 2026-11-28).
-*   **2026-12-11:** Date scheduled for the regular November 2026 CPI release (Source: Resolution criteria).
-
-**Relevant Background:**
-*   SCB’s policy for the CPI indicates that while "minor errors in microdata are often detected and corrected" between the flash estimate and the final publication, these corrections usually have a marginal effect on aggregated levels. 
-*   Statistics Sweden notes that the flash estimate deviates on average by one-hundredth of a percentage point from the final published inflation rate, though individual months may experience larger or smaller deviations (Source: scb.se, 2026-02-11).
-*   SCB’s revision policy for CPI generally does not include routine revisions (Type A/B), but it allows for corrections (Type C) if discrepancies are identified during the finalization process (Source: scb.se, 2023-05-17).
-
-As of 2026-11-30, no November 2026 inflation figures have been released. The question of whether the figures will differ depends on the outcome of the data processing between the 4 December flash estimate and the 11 December regular release. The provided material confirms the methodology and the existence of a scheduled gap between the two releases, but does not contain the specific November 2026 data values.
-
-Prediction markets: not used in backtest.
-
-=== RESOLUTION SOURCE PAGE EXTRACT (raw text from page(s) named in the resolution criteria; check the date shown; may be outdated or partial) ===
-Page https://www.scb.se/en/finding-statistics/statistics-by-subject-area/prices-and-economic-trends/price-statistics/consumer-price-index-cpi (archived 2026-11-28):
-Reference period: October 2026 compared with the same period previous year
-Reference period: October 2026 compared with the same period previous year
-The inflation rate according to the CPI in October 2026 was 0.9 percent, down from 1.1 percent in September. The monthly change for the CPI from September to October was 0.0 percent. The inflation rate according to the CPIF (Consumer Price Index with fixed interest rate) was 1.1 percent in October, down from 1.5 percent in September.
-Consumer Price Index (CPI), total 2020=100. Month 1980M01 - 2026M10
-Consumer Price Index (CPI) by division (COICOP), 2020=100. Month 1980M01 - 2026M10
-Consumer Price Index (CPI) according to COICOP (all levels), 2020=100. Month 1980M01 - 2026M10
-Consumer Price Index (CPI), food and non-alcoholic beverages, 2020=100. Month 2026M01 - 2026M10
-Consumer Price Index (CPI)/Living Cost Index, excluding taxes and social benefits, July 1914=100. Month 1914M01 - 2026M10
-Consumer Price Index (CPI), electricity and fuel, 1980=100. Month 2026M01 - 2026M10
-CPI flash estimate: preliminary changes in CPI, CPIF and CPIF-XE (two decimals). Month 2024M08 - 2026M10
-CPI flash estimate: preliminary changes in CPI, CPIF and CPIF-XE (one decimal). Month 2024M09 - 2026M10
-CPI flash estimate: preliminary CPI figures by divisions (COICOP). Month 2026M01 - 2026M10
-CPI flash estimate: Preliminary CPIF figures by analysis groups. Month 2026M01 - 2026M10
-Detailed table: CPI/CPIF, COICOP 04.2 part of housing (EPG), 2020=100. Month 
-
-Page https://www.scb.se/en/finding-statistics/statistics-by-subject-area/prices-and-economic-trends/price-statistics/consumer-price-index-cpi/produktrelaterat/more-information/cpi-flash-estimate (archived 2026-02-11):
-As from the october 8:th, Statistics Sweden will begin to publish a flash indicator for the inflation, known as the CPI flash estimate.
-The CPI flash estimate is a preliminary indicator for the aggregated inflation that is published five working days before the regular publication of the Consumer Price Index (CPI).
-What will be published in the CPI flash estimate?
-Preliminary annual and monthly changes for CPI, CPIF (CPI with fixed interest rate), and CPIF-XE (CPIF excluding energy) are published in a separate table in the statistical database:
-CPI flash estimate: preliminary changes in CPI, CPIF and CPIF-XE
-Detailed indices (such as price developments for food, energy, etc.) are not included in the CPI flash estimate but are published only with the regular CPI.
-The CPI flash estimate is based on preliminary data used by Statistics Sweden for reviewing purposes. In the review process, minor errors in microdata are often detected and corrected before the final CPI is published. At aggregated level, these corrections have a marginal effect on the statistics. On average (measured as absolute mean error), the CPI flash estimate deviate by one-hundredth of a p
-How long before the regular CPI will the CPI flash estimate be published?
-The CPI flash estimate is published five working days before the regular publication.
-
-Page https://www.scb.se/en/finding-statistics/publishing-calendar?prodKod=PR0101 (archived 2022-10-07):
-At Statistics Sweden we use cookies so that our website will function well for you. By continuing your surfing on our website you agree to the use of cookies.
-The publishing ca
-2026-12-27 22:13:44,560 main INFO Reasoning for URL https://www.metaculus.com/questions/46836 (sample 0, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known is 11 days (until the regular release on 11 December 2026).
-
-(b) The status quo outcome is NO, as SCB's headline flash figures are "usually confirmed" in the final release.
-
-(c) A scenario resulting in a NO outcome is one where the microdata corrections made by SCB between 4 December and 11 December are sufficiently small that they do not push any of the four specific figures (CPIF 12m, CPIF 1m, CPIF-XE 12m, CPIF-XE 1m) across a rounding boundary, leaving the one-decimal printed values identical.
-
-(d) A scenario resulting in a YES outcome is one where at least one of the four figures is revised. This is most likely to occur in the monthly change figures (CPIF 1m or CPIF-XE 1m), which the prompt notes are "especially exposed" to revisions, or if a 12-month figure sits very close to a rounding boundary (e.g., 1.15%) and a minor correction pushes it to 1.14% or 1.16%.
-
-Rationale:
-The "status quo" for SCB's flash estimates is a high degree of accuracy, with the printed headline figures often matching the final release exactly (as seen in October 2026). However, the resolution criteria for this question are broad: a "YES" is triggered if *any* of four different figures differ. While the 12-month rates are very stable, the 1-month changes are explicitly identified as being more susceptible to revision. Given that the mean absolute error is 0.01 percentage points, there is a non-trivial probability that at least one of the four figures will cross a rounding threshold. If we assume a modest probability (e.g., 10-15%) for any single figure to change, the cumulative probability that at least one of the four changes is significant.
-
-Probability: 35%
-2026-12-27 22:13:44,560 main INFO Forecasted URL https://www.metaculus.com/questions/46836 with prediction: 0.35.
-22:13:44 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
-2026-12-27 22:13:47,159 main INFO Reasoning for URL https://www.metaculus.com/questions/46836 (sample 1, model gemini/gemini-3.1-flash-lite): (a) The outcome will be known on 11 December 2026, which is 11 days from today (30 November 2026).
-
-(b) The status quo outcome is "No" (the figures will be identical). Historically, SCB’s flash estimates for CPIF and CPIF-XE have shown a high degree of accuracy, often matching the final release figures exactly at the one-decimal level.
-
-(c) A "No" outcome occurs if the preliminary data processed by SCB for the 4 December flash estimate is sufficiently complete and accurate that no corrections to the microdata are required, or if any corrections made are too small to shift the rounded one-decimal headline figures.
-
-(d) A "Yes" outcome occurs if the final review process between 4 December and 11 December identifies discrepancies in the preliminary microdata—such as late-arriving price reports or corrections to seasonal adjustments—that are large enough to cause at least one of the four headline figures (12-month or 1-month change for CPIF or CPIF-XE) to round to a different value than the flash estimate.
-
-**Rationale:**
-As a professional forecaster, I must weigh the high historical reliability of the SCB flash estimate against the inherent volatility of the underlying components (energy and seasonal items). While SCB notes that the average absolute error is one-hundredth of a percentage point, the binary nature of this question (rounding to one decimal) means that even a tiny correction can trigger a "Yes" if the preliminary figure is near a rounding boundary (e.g., 1.54% vs 1.55%). 
-
-However, the flash estimate is designed specifically to be a reliable indicator, and in recent months (such as October 2026), the headline figures have remained stable. Given that the flash estimate is published only five working days before the final release, the window for significant data revisions is narrow. While a "Yes" is statistically possible due to rounding sensitivities, the "No" outcome remains the most probable baseline expectation for any single month. I will assign a higher probability to "No" while acknowledging the non-trivial risk of a rounding-induced revision.
-
-Probability: 75%
-2026-12-27 22:13:47,159 main INFO Forecasted URL https://www.metaculus.com/questions/46836 with prediction: 0.75.
-2026-12-27 22:13:47,352 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
-2026-12-27 22:14:26,147 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
-2026-12-27 22:15:49,264 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 30s
-2026-12-27 22:17:46,005 llm_guard WARNING gemini/gemma-4-31b-it attempt 4/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 40s
-2026-12-27 22:17:46,005 llm_guard WARNING Primary forecaster gemini/gemma-4-31b-it failed, falling back: litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
-22:17:46 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
-2026-12-27 22:17:47,941 llm_guard INFO Forecast produced by fallback model gemini/gemini-3.1-flash-lite
-2026-12-27 22:17:47,941 main INFO Reasoning for URL https://www.metaculus.com/questions/46836 (sample 2, model gemini/gemma-4-31b-it): (a) The outcome will be known on 11 December 2026, which is 11 days from today (30 November 2026).
-
-(b) The status quo is that the flash estimate and the final release are identical at the one-decimal level. Historically, SCB’s flash estimates have proven highly accurate, with the headline figures often remaining unchanged in the final report.
-
-(c) A "No" outcome occurs if the preliminary data processed by SCB for the 4 December flash estimate is sufficiently complete and accurate that no adjustments are required during the final review process, resulting in all four headline figures (12-month and 1-month changes for CPIF and CPIF-XE) matching exactly between the two releases.
-
-(d) A "Yes" outcome occurs if, during the finalization of the November 2026 data, SCB identifies and corrects microdata errors or incorporates late-arriving data that shifts one of the four headline figures by at least 0.1 percentage points. Given that these figures are rounded to one decimal place, even a minor revision (e.g., a change from 0.04% to 0.06%) could trigger a change in the reported headline figure.
-
-**Rationale:**
-As a professional forecaster, I must weigh the high historical reliability of SCB’s flash estimates against the inherent volatility of the underlying components (energy, food, and seasonal items). While SCB notes that the mean absolute error is roughly 0.01 percentage points, the "boundary effect" is a significant risk factor. If a figure is, for example, 1.04% (rounded to 1.0% in the flash) and the final data is 1.06% (rounded to 1.1% in the final release), a discrepancy is recorded. However, because SCB specifically designs the flash estimate to be a robust indicator and the headline figures are reported with relatively low precision (one decimal), the most likely outcome remains that the published figures will be identical. I assign a higher probability to "No" due to the strong track record of the flash estimate, but I maintain a significant "Yes" probability to account for the sensitivity of rounding boundaries.
-
-Probability: 75%
-2026-12-27 22:17:47,942 main INFO Forecasted URL https://www.metaculus.com/questions/46836 with prediction: 0.75.
-2026-12-27 22:17:48,124 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
-2026-12-27 22:17:58,135 llm_guard INFO Gemma token limiter: 7215 tokens used in last minute, waiting 51s
-2026-12-27 22:19:15,369 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
-2026-12-27 22:19:35,385 llm_guard INFO Gemma token limiter: 7215 tokens used in last minute, waiting 16s
-2026-12-27 22:19:51,315 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 30s
-2026-12-27 22:20:21,337 llm_guard INFO Gemma token limiter: 7215 tokens used in last minute, waiting 31s
-2026-12-27 22:22:26,770 llm_guard WARNING gemini/gemma-4-31b-it attempt 4/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 40s
-2026-12-27 22:22:26,770 llm_guard WARNING Primary forecaster gemini/gemma-4-31b-it failed, falling back: litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
-22:22:26 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
-2026-12-27 22:22:28,479 llm_guard INFO Forecast produced by fallback model gemini/gemini-3.1-flash-lite
-2026-12-27 22:22:28,479 main INFO Reasoning for URL https://www.metaculus.com/questions/46836 (sample 3, model gemini/gemma-4-31b-it): (a) The outcome will be known on 11 December 2026, which is 11 days from today (30 November 2026).
-
-(b) The status quo outcome is "No." Historically, SCB’s flash estimates for CPIF and CPIF-XE have shown a high degree of accuracy, with the headline one-decimal figures often matching the final release. In the most recent data (October 2026), all three annual rates (CPI, CPIF, CPIF-XE) matched the flash estimates exactly.
-
-(c) A "No" outcome occurs if the preliminary data processed by SCB for the 4 December flash estimate is sufficiently robust that no corrections to the microdata are required, or if any corrections are small enough that they do not shift the rounded one-decimal headline figures for the 12-month or 1-month changes in CPIF and CPIF-XE.
-
-(d) A "Yes" outcome occurs if the review process between 4 December and 11 December identifies errors or incorporates late-arriving microdata that cause at least one of the four tracked figures (12-month CPIF, 1-month CPIF, 12-month CPIF-XE, or 1-month CPIF-XE) to cross a rounding threshold, thereby changing the published one-decimal value. Given that SCB notes that individual months can deviate more than the average, and that monthly changes are particularly sensitive to microdata revisions, a small shift in a volatile component (like energy or seasonal goods) could trigger this.
-
-Rationale: As a forecaster, I must weigh the high historical reliability of the SCB flash estimate against the inherent volatility of the underlying components. While SCB reports an average absolute mean error of 0.01 percentage points, the question asks for a binary outcome on whether *any* of the four headline figures differ. Because the flash estimate is based on preliminary data, and the final release incorporates reviewed microdata, there is a non-trivial statistical probability of a rounding-induced change. However, since the headline figures are rounded to one decimal place, they are "sticky." Given the recent trend of exact matches, the most likely scenario is that the preliminary data is sufficiently accurate to maintain the same rounded figures.
-
-Probability: 35%
-2026-12-27 22:22:28,479 main INFO Forecasted URL https://www.metaculus.com/questions/46836 with prediction: 0.35.
-22:22:28 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
-2026-12-27 22:22:30,315 main INFO Reasoning for URL https://www.metaculus.com/questions/46836 (sample 4, model gemini/gemini-3.1-flash-lite): (a) The outcome will be known on 11 December 2026, which is 11 days from today.
-
-(b) The status quo outcome is "NO". Historically, SCB's flash estimates for CPIF and CPIF-XE have shown a high degree of accuracy, with the headline one-decimal figures frequently matching the final release. In October 2026, all three annual rates (CPI, CPIF, CPIF-XE) matched the flash estimate exactly.
-
-(c) A "NO" outcome occurs if the preliminary data processed by SCB for the 4 December flash estimate is sufficiently accurate that no rounding adjustments are required when the final, reviewed microdata is compiled for the 11 December release. Given that SCB reports a mean absolute error of only 0.01 percentage points, it is statistically probable that the one-decimal headline figures remain unchanged.
-
-(d) A "YES" outcome occurs if the final review of microdata between 4 December and 11 December results in a revision large enough to shift a headline figure by at least 0.1 percentage points. This is more likely if the flash estimate figure sits very close to a rounding boundary (e.g., 1.14% rounding down to 1.1% in the flash, but a revision to 1.16% pushing it to 1.2% in the final release). Such revisions are more common in months with high volatility in components like clothing, footwear, or seasonal items.
-
-Rationale: As a professional forecaster, I must weigh the high historical reliability of the SCB flash estimates against the inherent volatility of monthly inflation data. While the SCB explicitly notes that revisions occur, the "headline" figures are often robust. The October 2026 data showed perfect alignment, reinforcing the tendency for the flash to be the final word for the public-facing one-decimal figures. However, because the question asks if *any* of the four specified figures (12-month and 1-month for both CPIF and CPIF-XE) will differ, the probability of a "YES" is non-trivial, as even one minor rounding shift in a monthly change figure would trigger a "YES". Given the sensitivity of monthly changes to microdata reviews, I assign a moderate probability to a revision occurring in at least one of the four metrics.
-
-Probability: 35%
-2026-12-27 22:22:30,316 main INFO Forecasted URL https://www.metaculus.com/questions/46836 with prediction: 0.35.
-2026-12-27 22:22:30,876 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
-2026-12-27 22:22:40,883 llm_guard INFO Gemma token limiter: 7215 tokens used in last minute, waiting 51s
-2026-12-27 22:23:32,359 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
-2026-12-27 22:23:52,372 llm_guard INFO Gemma token limiter: 7215 tokens used in last minute, waiting 41s
-2026-12-27 22:24:34,002 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 30s
-2026-12-27 22:25:04,032 llm_guard INFO Gemma token limiter: 7215 tokens used in last minute, waiting 31s
-2026-12-27 22:27:58,146 main INFO Reasoning for URL https://www.metaculus.com/questions/46836 (sample 5, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known is 11 days (the regular release is on 11 December 2026).
-
-(b) The status quo outcome is NO, as Statistics Sweden (SCB) states that headline figures have "usually been confirmed" and the mean absolute error of the flash estimate is very low (approximately one hundredth of a percentage point).
-
-(c) A scenario resulting in a NO outcome is one where the preliminary data used for the 4 December flash estimate is sufficiently accurate that the subsequent microdata review does not shift any of the four target figures (CPIF 12m, CPIF 1m, CPIF-XE 12m, CPIF-XE 1m) across a rounding boundary (0.05).
-
-(d) A scenario resulting in a YES outcome is one where at least one of the four figures—most likely one of the monthly changes, which SCB notes are "especially exposed"—is revised by a small amount (e.g., 0.01 percentage points) that happens to push the one-decimal printed figure to a different value (e.g., from 0.14% to 0.16%, changing the printed 0.1% to 0.2%).
-
-Rationale:
-The evidence suggests that SCB's flash estimates are highly reliable, with a mean absolute error of 0.01 percentage points. The prompt explicitly states that headline figures are "usually confirmed," and provides an example from October 2026 where all three annual rates matched. This strongly supports a NO outcome. However, the "YES" condition is broad, covering any of four different figures. The prompt specifically warns that monthly changes are more susceptible to revision and that rounding boundaries are the primary drivers of printed differences. Given that a shift of just 0.01 can trigger a change if the figure is near a boundary, and there are four opportunities for this to happen, there is a meaningful probability of a revision. If we assume a ~10% chance per figure of being close enough to a boundary for a 0.01 error to matter, the probability of at least one change is roughly 34%.
-
-Probability: 35%
-2026-12-27 22:27:58,146 main INFO Forecasted URL https://www.metaculus.com/questions/46836 with prediction: 0.35.
-2026-12-27 22:27:58,148 backtest_raw INFO 46836 y=1 summary=0.550 raw=0.350 same_models=False
-2026-12-27 22:27:59,264 free_research WARNING Wikipedia failed for 'Avengers: Doomsday': Expecting value: line 1 column 1 (char 0)
-2026-12-27 22:28:13,848 main INFO Found Research for URL https://www.metaculus.com/questions/46773:
-Research brief compiled 2026-11-30 (UTC) from Google News, GDELT, Wikipedia, Keenable web search, and resolution-source pages:
-
-As of 2026-11-30, *Avengers: Doomsday* has not yet been released. Its domestic opening is scheduled for December 18, 2026. To resolve as "Yes," the film must earn more than $360,091,572 during its domestic opening weekend.
-
-**Recent Developments and Tracking:**
-*   **2026-11-30 (LRMonline/theoptimist.news):** Media reports indicate box office tracking for a "record-breaking" opening, with some projections mentioning figures reaching $400 million.
-*   **2026-11-27 (Boxoffice Pro):** The outlet reported that *Avengers: Doomsday* is currently "locked in" on the highest all-time domestic debut.
-*   **2026-11-21 (The Nerdy Humourist):** Citing Box Office Theory, tracking estimates for the three-day domestic opening are currently between $375 million and $424 million.
-
-**Context and Comparisons:**
-*   **Current Record:** According to Deadline (2026-09-09), the current record-holder for the biggest opening weekend for a Marvel movie is *Spider-Man: Brand New Day*, which grossed $360 million, surpassing the $357.1 million opening of *Avengers: Endgame*. 
-*   **Pre-sales:** As of 2026-09-09 (Deadline), domestic ticket pre-sales had crossed $50 million with over three months remaining until the release date.
-
-**Status:**
-The film has not yet opened, so there is no official opening weekend gross recorded by Box Office Mojo. While early industry tracking suggests the film could exceed the $360,091,572 threshold, these remain projections rather than actual data. The film is confirmed for a December 18, 2026, domestic theatrical release.
+2026-12-29 01:10:01,321 backtest_raw INFO question set 38, done 36, to do 2, failed-out 0
+2026-12-29 01:10:02,761 free_research WARNING Wikipedia failed for 'List of highest-grossing films': Expecting value: line 1 column 1 (char 0)
+2026-12-29 01:10:12,768 free_research WARNING GDELT failed for 'Avengers Doomsday opening weekend box office': 
+2026-12-29 01:10:25,805 main INFO Found Research for URL https://www.metaculus.com/questions/46720:
+Research brief compiled 2026-11-23 (UTC) from Google News, GDELT, Wikipedia, Keenable web search, and resolution-source pages:
+
+As of 2026-11-23, the current domestic box office opening record is held by *Spider-Man: Brand New Day*, which earned $360 million in its opening weekend (Deadline, 2026-08-03). To resolve as "Yes," *Avengers: Doomsday* must exceed $360,091,572.
+
+Relevant developments include:
+*   **2026-11-21 (The Times of India / The Nerdy Humourist):** Industry tracking forecasts an opening weekend between $375 million and $424 million. 
+*   **2026-11-23 (IGN):** A final trailer for the film was released, and a runtime of approximately 165 minutes has been confirmed (MovieWeb, 2026-11-22).
+*   **2026-09-09 (Deadline):** Advance ticket sales for the film had crossed $50 million with over three months remaining before the release.
+
+The film is scheduled for domestic release on 2026-12-18 (Box Office Mojo, 2026-10-05). While pre-release tracking and early excitement are high, the film has not yet opened; therefore, no actual domestic gross data exists to meet the resolution criteria. All current figures regarding the opening weekend remain projections or tracking estimates.
 
 Prediction markets: not used in backtest.
 
@@ -734,8 +24,9 @@ Earliest Release Date December 18, 2026
 Performance Cast and Crew All-Time Rankings
 Box Office Mojo and IMDb are trademarks or registered trademarks of IMDb.com, Inc. or its affiliates.
 
-Page https://en.wikipedia.org/wiki/Avengers:_Doomsday (archived 2026-11-25):
-\n* [[Robert Downey Jr.]]\n* [[Chris Evans (actor)|Chris Evans]]\n* [[Chris Hemsworth]]\n* [[Pedro Pascal]]\n* [[Paul Rudd]]\n* [[Anthony Mackie]]\n* [[Florence Pugh]]\n* [[Vanessa Kirby]]\n* [[Ebon Moss-Bachrach]]\n* [[Wyatt Russell]]\n* [[Channing Tatum]]\n* [[Simu Liu]]\n* [[Hayley Atwell]]\n* [[Tom Hiddleston]]\n* [[James Marsden]]\n* [[Joseph Quinn]]\n* [[Sebastian Stan]]\n* [[David Harbour]]
+Page https://en.wikipedia.org/wiki/Avengers:_Doomsday (archived 2026-11-13):
+\n* [[Robert Downey Jr.]]\n* [[Chris Evans (actor)|Chris Evans]]\n* [[Chris Hemsworth]]\n* [[Pedro Pascal]]\n* [[Paul Rudd]]\n* [[Anthony Mackie]]\n* [[Florence Pugh]]\n* [[Vanessa Kirby]]\n* [[Ebon Moss-Bachrach]]\n* [[Wyatt Russell]]\n* [[Channing Tatum]]\n* [[Simu Liu]]\n* [[Ian McKellen]]\n* [[Hayley Atwell]]\n* [[Tom Hiddleston]]\n* [[James Marsden]]\n* [[Patrick Stewart]]\n* [[Joseph Quinn]]
+The film generated $16.5   million in advance premium format ticket sales in the first 24 hours of sales in July 2026, more than double the pre-sales Deadpool & Wolverine had. Rubin said this was notable because the sales did not include IMAX. Many of the roughly 1,000 PLF theaters had sold out screenings on December 17 and 18, with theaters looking to add more screenings on Christmas Day and beyo
 
 Page https://deadline.com/2026/09/avengers-doomsday-ticket-pre-sales-50-million-3-months-out-1237072759/ (archived 2026-11-06):
 ‘Avengers: Doomsday’ Ticket Pre-Sales Cross $50M Domestically
@@ -749,322 +40,316 @@ RELATED: ‘Spider-Man: Brand New Day’ Pushes Summer To Record $4.76B; Univers
 'Godzilla Minus Zero' Roars Toward Live-Action Foreign-Language Record $30M-$33M Opening At Domestic Box Office
 'Godzilla Minus Zero' Roars Toward Live-Action Foreign-Language Record $30M-$33M Opening At Domestic Box Office
 'Hunger Games: Sunrise On The Reaping' Getting Hot Wit
-2026-12-27 22:30:22,731 main INFO Reasoning for URL https://www.metaculus.com/questions/46773 (sample 0, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known: Approximately 20 days (the movie opens December 18, 2026, and the opening weekend total will be reported shortly after December 20).
-
-(b) The status quo outcome if nothing changed: Yes.
-
-(c) A brief description of a scenario that results in a No outcome: Industry tracking proves to be overly optimistic, or the simultaneous release of Denis Villeneuve’s third *Dune* film captures a larger-than-expected share of the IMAX and premium large-format screens, suppressing the *Avengers* opening just enough to keep it under the $360,091,572 mark.
-
-(d) A brief description of a scenario that results in a Yes outcome: The film meets or exceeds current industry tracking projections ($375M–$424M), driven by the massive hype surrounding Robert Downey Jr.'s return to the MCU and the general prestige of the *Avengers* brand during the peak holiday movie-going window.
-
-**Rationale:**
-
-To determine the probability, I am weighing the current record against the available tracking data and historical context. 
-
-The current record of $360,091,572 held by *Spider-Man: Brand New Day* is only slightly higher than the opening of *Avengers: Endgame* ($357.1 million). Given that *Avengers: Doomsday* is positioned as a major cinematic event—specifically bolstered by the high-profile return of Robert Downey Jr.—the "hype factor" is significantly higher than for a standard MCU entry.
-
-Current tracking is the most critical piece of evidence. Multiple sources (Boxoffice Pro, Box Office Theory) are projecting an opening between $375 million and $424 million. Even the low end of these projections ($375M) is roughly $15 million above the current record. Furthermore, the pre-sale data ($50 million three months out) indicates an extremely strong baseline of interest.
-
-While the release of *Dune 3* on the same weekend presents some competition for IMAX screens, *Avengers* films typically possess a broader demographic appeal that transcends specific format availability. The December 18 release date also places the film in the prime holiday corridor, which generally supports higher turnout.
-
-In forecasting, we weight the status quo heavily. The current status quo—defined by industry tracking and pre-sale momentum—points strongly toward a record-breaking opening. While box office projections can occasionally be inflated, the gap between the record and the projected floor is sufficient to make a "Yes" outcome highly probable.
-
-Probability: 85%
-2026-12-27 22:30:22,732 main INFO Forecasted URL https://www.metaculus.com/questions/46773 with prediction: 0.85.
-22:30:22 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
-2026-12-27 22:30:24,860 main INFO Reasoning for URL https://www.metaculus.com/questions/46773 (sample 1, model gemini/gemini-3.1-flash-lite): (a) The outcome will be known shortly after the film's release on December 18, 2026, specifically following the conclusion of its opening weekend (likely by December 21–22, 2026). We are approximately 18 days away from the release.
-
-(b) The status quo is that industry tracking and pre-sales data strongly favor *Avengers: Doomsday* breaking the record. Current projections from reputable sources like Box Office Theory and Boxoffice Pro place the opening weekend estimates between $375 million and $424 million, all of which exceed the $360,091,572 record.
-
-(c) A "No" outcome would occur if the film suffers from significant, unforeseen negative factors. This could include a critical reception so poor that it suppresses walk-up business, a major logistical failure (e.g., a widespread theater chain outage or extreme weather events across major North American markets during the opening weekend), or if the current tracking models are fundamentally flawed and overestimating demand.
-
-(d) A "Yes" outcome would occur if the film meets or exceeds the current industry expectations. Given the $50 million in pre-sales three months out—a massive indicator of high demand—and the momentum of the Marvel Cinematic Universe, the film is well-positioned to capitalize on the holiday release window and high audience anticipation, comfortably clearing the $360.1 million bar.
-
-**Rationale:**
-As a forecaster, I must weigh the "wisdom of the crowd" and professional tracking against the inherent volatility of box office performance. The current tracking data is exceptionally bullish, with even the lower end of projections ($375M) surpassing the record. While box office forecasting is never certain, the combination of the *Avengers* brand, the high-profile cast, and the record-breaking pre-sale velocity provides a strong foundation for a record-breaking debut. The primary risk is the "December factor"—while holiday releases can have long legs, they sometimes have slightly softer opening weekends compared to summer blockbusters due to holiday travel; however, the sheer scale of this specific production appears to override those seasonal trends. Given that the current tracking is consistently above the threshold, the probability of a record-breaking opening is high.
-
-Probability: 85%
-2026-12-27 22:30:24,861 main INFO Forecasted URL https://www.metaculus.com/questions/46773 with prediction: 0.85.
-2026-12-27 22:30:25,048 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+2026-12-29 01:10:26,105 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
-2026-12-27 22:31:31,538 main INFO Reasoning for URL https://www.metaculus.com/questions/46773 (sample 2, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known: Approximately 20 days (the movie releases December 18, 2026, and the opening weekend total will be finalized by December 20-21, 2026).
+2026-12-29 01:11:52,460 main INFO Reasoning for URL https://www.metaculus.com/questions/46720 (sample 0, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known: Approximately 27 days (the film releases December 18, 2026, and the opening weekend total will be reported around December 20-21, 2026).
 
-(b) The status quo outcome if nothing changed: Yes. Current industry tracking and projections consistently place the opening weekend gross above the current record of $360,091,572.
+(b) The status quo outcome if nothing changed: Yes. Current industry tracking forecasts an opening weekend between $375 million and $424 million, which is comfortably above the current record of $360,091,572.
 
-(c) A brief description of a scenario that results in a No outcome: A scenario where tracking proves to be significantly over-optimistic, or where external factors—such as severe winter weather across major US cities or a sudden, massive negative PR event—suppress theater attendance during the opening weekend. Additionally, heavy competition from Denis Villeneuve’s third *Dune* film could potentially siphon off a meaningful number of IMAX screens and premium large-format viewers.
+(c) A brief description of a scenario that results in a No outcome: The tracking proves to be overly optimistic, perhaps due to "MCU fatigue" or unexpectedly poor early word-of-mouth. Additionally, strong competition from Denis Villeneuve’s *Dune 3* (releasing the same day) could siphon off a significant portion of the IMAX and premium format audience, keeping the total just under the $360 million mark.
 
-(d) A brief description of a scenario that results in a Yes outcome: The movie opens as projected, leveraging the massive hype surrounding the return of Robert Downey Jr. and the "event" nature of the *Avengers* franchise. With tracking estimates ranging from $375 million to $424 million, the film simply needs to meet the lower end of its current projections to break the record.
-
-**Rationale:**
-As a professional forecaster, I look at the convergence of multiple data points. First, the current record ($360M) was set by *Spider-Man: Brand New Day*, which itself surpassed *Avengers: Endgame* ($357.1M). This establishes that the domestic market is currently capable of supporting openings in this range.
-
-Second, the tracking data is overwhelmingly positive. Multiple sources, including Boxoffice Pro and The Nerdy Humourist, indicate that the film is not just expected to compete, but is "locked in" for the record, with a floor of approximately $375 million. This provides a comfortable buffer of roughly $15 million over the current record.
-
-Third, the "event" status of *Avengers: Doomsday*—specifically the casting of Robert Downey Jr.—creates a level of cultural urgency that typically drives massive opening weekend numbers, as fans rush to avoid spoilers. While the simultaneous release of *Dune 3* is a factor, *Avengers* films typically possess a broader demographic appeal that outweighs the impact of competing blockbusters.
-
-While box office tracking can occasionally be over-hyped, the consistency of the projections and the historical performance of the *Avengers* brand suggest a very high probability of success.
-
-Probability: 85%
-2026-12-27 22:31:31,539 main INFO Forecasted URL https://www.metaculus.com/questions/46773 with prediction: 0.85.
-2026-12-27 22:32:36,133 main INFO Reasoning for URL https://www.metaculus.com/questions/46773 (sample 3, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known is approximately 21 days (the movie releases on December 18, 2026, and opening weekend totals are typically reported by Box Office Mojo by Monday, December 21).
-
-(b) The status quo outcome if nothing changed is **Yes**. Current industry tracking and forecasts consistently place the opening weekend gross above the current record of $360,091,572.
-
-(c) A scenario that results in a **No** outcome would be one where *Avengers: Doomsday* underperforms its tracking, perhaps due to unexpectedly strong competition from *Dune: Part Three* or a sudden decline in audience interest, resulting in a domestic opening of $360,091,572 or less.
-
-(d) A scenario that results in a **Yes** outcome is one where the film meets or exceeds current projections (which range from $375 million to $424 million), driven by the massive hype surrounding Robert Downey Jr.'s return and the general scale of the *Avengers* franchise.
+(d) A brief description of a scenario that results in a Yes outcome: The massive hype surrounding Robert Downey Jr.'s return and the "event" nature of an *Avengers* sequel translates into record-breaking ticket sales. The film meets or exceeds the lower bound of current tracking ($375M), easily surpassing the record set by *Spider-Man: Brand New Day*.
 
 **Rationale:**
-The current record of $360,091,572 held by *Spider-Man: Brand New Day* is high, but *Avengers: Doomsday* is positioned as one of the biggest cinematic events in history. Several key factors support a "Yes" outcome:
-1. **Tracking:** Multiple sources (Box Office Theory, Boxoffice Pro, theoptimist.news) are forecasting a domestic opening between $375 million and $424 million. Even the low end of this range ($375M) comfortably clears the record.
-2. **Hype:** The return of Robert Downey Jr. as Doctor Doom is a significant catalyst for ticket sales.
-3. **Pre-sales:** Early pre-sales were very strong ($50M three months out), and more recent reports suggest sales are mirroring the pace of the record-setting *Spider-Man: Brand New Day*.
-4. **Historical Context:** *Avengers: Endgame* opened at $357.1 million. Given the current market and the specific hype for this installment, surpassing that and the slightly higher *Spider-Man* record is highly probable.
+The current record of $360.1 million is incredibly high, having only recently been surpassed by *Spider-Man: Brand New Day* (which beat *Avengers: Endgame*'s $357.1 million). However, *Avengers: Doomsday* is positioned as the next major cinematic event. 
 
-While *Dune: Part Three* is releasing on the same day, *Avengers* movies typically operate on a scale that dwarfs other simultaneous releases. The buffer between the current record ($360M) and the low-end tracking ($375M) is relatively small (about 4%), but the momentum is strongly in favor of a record-breaking debut.
+The data points are strongly bullish:
+1. **Tracking:** Industry forecasts ($375M–$424M) place the expected result well above the record. Even the most conservative end of the tracking provides a ~$15 million cushion.
+2. **Pre-sales:** $50 million in pre-sales three months out indicates immense early demand.
+3. **Cast/Hype:** The return of Robert Downey Jr. is a unique marketing catalyst that likely expands the audience beyond the core MCU fanbase.
+4. **Timing:** A December 18 release puts the film at the start of the lucrative holiday corridor.
+
+The primary risk is the simultaneous release of *Dune 3*, which could compete for premium screens. However, *Avengers* films typically possess a broader general-audience appeal than the *Dune* franchise. Given that the "status quo" (current tracking) is significantly above the threshold, and the momentum of the MCU's "event" films remains strong, there is a high probability of a record-breaking opening.
+
+Probability: 80%
+2026-12-29 01:11:52,461 main INFO Forecasted URL https://www.metaculus.com/questions/46720 with prediction: 0.8.
+01:11:52 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-29 01:11:54,243 main INFO Reasoning for URL https://www.metaculus.com/questions/46720 (sample 1, model gemini/gemini-3.1-flash-lite): (a) The outcome will be known shortly after the film's release on December 18, 2026, approximately 25 days from now.
+
+(b) The status quo is that *Avengers: Doomsday* is tracking to exceed the current record of $360.1 million, with industry forecasts suggesting an opening between $375 million and $424 million.
+
+(c) A "No" outcome would occur if the film suffers from significant negative word-of-mouth, critical panning, or if the competition from the concurrent release of the third *Dune* film (which holds IMAX exclusivity) cannibalizes enough premium format revenue to keep the opening weekend total below the $360.1 million threshold.
+
+(d) A "Yes" outcome would occur if the massive pre-sales momentum continues, the film receives strong critical acclaim, and the "event" nature of the movie drives high walk-up traffic, allowing it to comfortably surpass the record set by *Spider-Man: Brand New Day*.
+
+**Rationale:**
+As a professional forecaster, I must weigh the current tracking data against the inherent volatility of box office performance. The $50 million in pre-sales three months out is an extraordinary indicator of high demand. Furthermore, the industry consensus (tracking at $375M+) provides a strong baseline. While *Dune* poses a competitive threat for premium screens, the Marvel brand, specifically an *Avengers* title, historically demonstrates a "must-see" urgency that often overrides external competition. 
+
+The primary risk to a "Yes" is the "event fatigue" factor or a potential underperformance in critical reception, which could dampen walk-up sales. However, given the massive social media engagement (275M views on the cast reveal) and the historical precedent of *Avengers* films dominating their opening weekends, the current data points strongly toward a record-breaking performance. The tracking estimates are sufficiently above the $360.1 million mark to provide a buffer against minor fluctuations.
 
 Probability: 85%
-2026-12-27 22:32:36,133 main INFO Forecasted URL https://www.metaculus.com/questions/46773 with prediction: 0.85.
-22:32:36 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
-2026-12-27 22:32:38,148 main INFO Reasoning for URL https://www.metaculus.com/questions/46773 (sample 4, model gemini/gemini-3.1-flash-lite): (a) The outcome will be known shortly after the film's release on December 18, 2026, meaning there are approximately 18 days until the opening weekend data is finalized and reported.
+2026-12-29 01:11:54,244 main INFO Forecasted URL https://www.metaculus.com/questions/46720 with prediction: 0.85.
+2026-12-29 01:13:15,174 main INFO Reasoning for URL https://www.metaculus.com/questions/46720 (sample 2, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known: Approximately 28 days (the film releases December 18, 2026, and opening weekend figures are typically reported by Monday, December 21, 2026).
 
-(b) The status quo is that *Avengers: Doomsday* is tracking to break the all-time domestic opening weekend record of $360.1 million, with industry projections currently ranging between $375 million and $424 million.
+(b) The status quo outcome if nothing changed: Yes. Current industry tracking forecasts an opening weekend between $375 million and $424 million, which exceeds the current record of $360,091,572.
 
-(c) A "No" outcome would occur if the film fails to meet these high expectations due to poor critical reception, a significant audience "superhero fatigue" factor, or if the direct competition from *Dune: Part Three*—which has secured IMAX exclusivity—cannibalizes enough of the premium-format audience to keep the opening weekend gross below the $360.1 million threshold.
+(c) A brief description of a scenario that results in a No outcome: The film underperforms relative to tracking due to unexpected negative word-of-mouth from early screenings, severe weather events affecting theater attendance on the opening weekend, or *Dune 3* capturing a larger-than-expected share of the premium large-format (PLF) and IMAX screens, resulting in a domestic gross below $360.1 million.
 
-(d) A "Yes" outcome would occur if the massive pre-sales ($50 million three months out) and the high level of cultural anticipation translate into a historic turnout, with the film successfully leveraging its ensemble cast and the "event" nature of the release to surpass the record set by *Spider-Man: Brand New Day* earlier this year.
+(d) A brief description of a scenario that results in a Yes outcome: The film meets or exceeds the current industry tracking estimates, driven by the massive hype surrounding the return of Robert Downey Jr. and the "Avengers" brand, leveraging strong pre-sales and holiday weekend attendance to surpass $360.1 million.
 
-Rationale:
-The current box office climate is highly favorable for major franchise tentpoles, as evidenced by *Spider-Man: Brand New Day* setting the current record of $360 million just months ago. *Avengers: Doomsday* is the direct sequel to the highest-grossing franchise in history, and the provided tracking data from reputable sources (Box Office Theory) consistently points to a debut well above the required $360.1 million. While the competition with *Dune: Part Three* is a notable headwind, the sheer scale of the Marvel brand and the early pre-sale momentum suggest that the film is on a trajectory to set a new record. The risk of a "No" outcome is primarily tied to the potential for a massive critical failure or a significant shift in consumer behavior, but given the current data, a record-breaking performance is the most probable outcome.
+**Rationale:**
+The current record of $360,091,572 held by *Spider-Man: Brand New Day* is an incredibly high bar, but *Avengers: Doomsday* is positioned as one of the most significant cinematic events in history. Several key indicators point toward a "Yes" outcome:
+
+1.  **Industry Tracking:** As of November 21, 2026, tracking estimates ($375M–$424M) are comfortably above the record. Even the low end of these projections provides a margin of nearly $15 million.
+2.  **Pre-sales and Demand:** $50 million in pre-sales three months out and reports of sold-out PLF theaters for the opening dates indicate extreme front-loaded demand.
+3.  **Star Power:** The return of Robert Downey Jr. to the MCU is a unique catalyst that likely expands the audience beyond the standard superhero fan base.
+4.  **Historical Precedent:** *Avengers: Endgame* opened at $357.1 million. Given the growth of the market and the specific hype for *Doomsday*, it is logical that this film would aim to surpass that mark and the current record.
+
+The primary risk is the simultaneous release of *Dune 3*, which will compete for IMAX screens. However, the scale of an *Avengers* movie typically dwarfs other concurrent releases in terms of raw domestic volume. While tracking can be optimistic, the convergence of pre-sale data and industry forecasts makes a record-breaking opening the most probable outcome.
 
 Probability: 85%
-2026-12-27 22:32:38,149 main INFO Forecasted URL https://www.metaculus.com/questions/46773 with prediction: 0.85.
-2026-12-27 22:32:38,673 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+2026-12-29 01:13:15,174 main INFO Forecasted URL https://www.metaculus.com/questions/46720 with prediction: 0.85.
+2026-12-29 01:14:17,133 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
-2026-12-27 22:32:49,305 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+2026-12-29 01:15:02,297 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
-2026-12-27 22:33:09,315 llm_guard INFO Gemma token limiter: 13458 tokens used in last minute, waiting 30s
-2026-12-27 22:33:40,208 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+2026-12-29 01:15:40,988 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in d); retry in 30s
-2026-12-27 22:34:35,625 llm_guard WARNING gemini/gemma-4-31b-it attempt 4/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+2026-12-29 01:16:11,405 llm_guard WARNING gemini/gemma-4-31b-it attempt 4/4 failed (litellm.ServiceUnavailableError: GeminiException - {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in d); retry in 40s
-2026-12-27 22:34:35,625 llm_guard WARNING Primary forecaster gemini/gemma-4-31b-it failed, falling back: litellm.ServiceUnavailableError: GeminiException - {
+2026-12-29 01:16:11,406 llm_guard WARNING Primary forecaster gemini/gemma-4-31b-it failed, falling back: litellm.ServiceUnavailableError: GeminiException - {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
-22:34:35 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
-2026-12-27 22:34:37,590 llm_guard INFO Forecast produced by fallback model gemini/gemini-3.1-flash-lite
-2026-12-27 22:34:37,590 main INFO Reasoning for URL https://www.metaculus.com/questions/46773 (sample 5, model gemini/gemma-4-31b-it): (a) The outcome will be known shortly after the film's domestic release on December 18, 2026, specifically following the conclusion of its opening weekend (likely by December 21–22, 2026). This is approximately 18–22 days from today.
+01:16:11 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-29 01:16:13,854 llm_guard INFO Forecast produced by fallback model gemini/gemini-3.1-flash-lite
+2026-12-29 01:16:13,854 main INFO Reasoning for URL https://www.metaculus.com/questions/46720 (sample 3, model gemini/gemma-4-31b-it): (a) The outcome will be known shortly after the film's opening weekend, which begins on December 18, 2026. Given the release date, the final box office figures for the opening frame will likely be available by Monday, December 21, 2026. There is approximately one month remaining.
 
-(b) The current status quo is that *Avengers: Doomsday* is tracking to break the record. Industry analysts and box office tracking services (such as Box Office Theory) are projecting an opening weekend between $375 million and $424 million, which would comfortably surpass the current record of $360,091,572 held by *Spider-Man: Brand New Day*.
+(b) The status quo is that *Avengers: Doomsday* is currently tracking to exceed the record. Industry analysts and tracking firms are projecting an opening weekend between $375 million and $424 million, which would comfortably surpass the $360.1 million record held by *Spider-Man: Brand New Day*.
 
-(c) A "No" outcome would occur if the film fails to meet these high expectations due to factors such as poor critical reception, a significant "fan fatigue" effect, or if the direct competition from *Dune: Part Three* (which has secured IMAX screens) cannibalizes the premium format revenue more severely than anticipated, causing the opening weekend to fall below the $360.1 million threshold.
+(c) A "No" outcome would occur if the film experiences a significant drop in audience interest, negative critical reception immediately following early screenings, or if the competition (such as the third *Dune* film, which reportedly occupies IMAX screens) creates a bottleneck that prevents *Doomsday* from maximizing its domestic footprint. Additionally, if the film's runtime (165 minutes) leads to fewer daily showtimes than anticipated, it could suppress the total gross below the $360.1 million threshold.
 
-(d) A "Yes" outcome would occur if the film meets or exceeds current tracking projections. Given the massive pre-sale momentum ($50 million three months out), the high level of social media engagement, and the "event" nature of the film as a sequel to *Endgame*, it is highly probable that the film will achieve the necessary opening numbers to set the new all-time domestic record.
+(d) A "Yes" outcome would occur if the current momentum—evidenced by the $50 million in pre-sales three months out and the massive social media engagement—translates into high walk-up traffic and strong repeat viewing. If the film performs at the lower end of current projections ($375 million), it will still successfully break the record.
 
-Rationale: The data provided shows that *Avengers: Doomsday* is currently in a "record-breaking" trajectory. While *Dune: Part Three* is a notable competitor, the sheer scale of the Marvel Cinematic Universe's marketing and the historical performance of *Avengers* films suggest that the $360 million barrier is likely to be broken. The current tracking range ($375M–$424M) is entirely above the record-breaking threshold. While forecasting box office is inherently volatile, the combination of strong pre-sales and the "event" status of the film makes a record-breaking performance the most likely outcome.
+**Rationale:**
+As a forecaster, I weigh the current tracking data heavily. The $375M–$424M range provided by industry trackers is significantly higher than the $360.1M record. While box office forecasting is inherently volatile, the "Avengers" brand combined with the high-profile return of Robert Downey Jr. and the Russo brothers creates a "must-see" event status that historically leads to front-loaded, record-breaking openings. The fact that the film has already generated $50 million in pre-sales months in advance suggests a level of demand that makes hitting the $360.1 million mark highly probable. While the competition for IMAX screens is a headwind, the sheer scale of the *Avengers* franchise typically overrides such logistical constraints.
 
 Probability: 85%
-2026-12-27 22:34:37,590 main INFO Forecasted URL https://www.metaculus.com/questions/46773 with prediction: 0.85.
-2026-12-27 22:34:37,592 backtest_raw INFO 46773 y=1 summary=0.600 raw=0.600 same_models=False
-2026-12-27 22:34:38,892 free_research WARNING Wikipedia failed for 'Palisades Nuclear Generating Station': Expecting value: line 1 column 1 (char 0)
-2026-12-27 22:34:53,479 main INFO Found Research for URL https://www.metaculus.com/questions/46753:
-Research brief compiled 2026-11-26 (UTC) from Google News, GDELT, Wikipedia, Keenable web search, and resolution-source pages:
+2026-12-29 01:16:13,854 main INFO Forecasted URL https://www.metaculus.com/questions/46720 with prediction: 0.85.
+01:16:13 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-29 01:16:16,074 main INFO Reasoning for URL https://www.metaculus.com/questions/46720 (sample 4, model gemini/gemini-3.1-flash-lite): (a) The outcome will be known shortly after the film's opening weekend, which begins on December 18, 2026. Given the reporting cycle, the final box office figures for the opening weekend will be available by Monday, December 21, 2026. There are approximately 28 days remaining.
 
-As of 2026-11-26, the status of the fuel loading at the Palisades Nuclear Generating Station is as follows:
+(b) The status quo is that *Avengers: Doomsday* is currently tracking to exceed the record. Industry analysts and tracking firms are projecting an opening weekend between $375 million and $424 million, which would comfortably surpass the current record of $360.1 million held by *Spider-Man: Brand New Day*.
 
-*   **Fuel Loading Progress:** Holtec International announced the commencement of fuel loading into the reactor vessel on 2026-08-31 (Globenewswire). However, the process encountered a setback when a fuel assembly was damaged during loading, requiring a halt to operations (2026-10-22, MLive.com).
-*   **Resolution of Setback:** On 2026-10-21, Holtec successfully removed the damaged assembly from the reactor vessel (2026-10-22, MLive.com). As of 2026-10-26, reports indicated that the plant was "resuming refuelling of the 204-assembly reactor core" (NEI Magazine).
-*   **Current Timeline:** While U.S. Energy Secretary Jennifer Granholm stated in late October 2026 that the plant is expected to restart by the end of 2026 (2026-10-30, WKZO), there has been no public announcement since 2026-10-26 confirming that the full 204-assembly core loading process has reached completion.
-*   **Status Relative to Resolution:** The question resolves as "Yes" if fuel loading is completed before 2026-12-16. While the project is in the final stages of the loading process following the removal of the damaged assembly, available sources do not confirm the milestone has been fully achieved as of 2026-11-26. 
+(c) A "No" outcome would occur if the film suffers from significant negative word-of-mouth, a critical failure, or an unforeseen external event (such as a major winter storm across the U.S. or a technical disruption) that suppresses theater attendance during the critical opening frame, causing it to fall short of the $360.1 million benchmark.
 
-No official confirmation of the *completion* of the fuel loading process has been issued by Holtec or the NRC since the resumption of activities in late October. The project remains targeted for a return to grid service by 2027 (2026-10-26, NEI Magazine).
+(d) A "Yes" outcome would occur if the film meets or exceeds current industry tracking. Given the massive pre-sales ($50 million three months out), the high level of social media engagement, and the historical precedent of *Avengers* films dominating the box office, the momentum strongly favors the film setting a new record.
+
+**Rationale:**
+As a forecaster, I weigh current industry tracking and pre-sales data heavily. The fact that the film is already tracking at a range ($375M–$424M) that sits entirely above the current record ($360.1M) is a strong indicator of success. While "tracking" is not a guarantee, the combination of the *Avengers* brand, the high-profile cast, and the record-breaking pre-sales trajectory suggests that the film is on a path to set the record. The primary risk to this forecast is the "ceiling effect" where high expectations lead to a slight underperformance, or external factors like the competition mentioned in the reports (the third *Dune* film) impacting screen availability. However, the current data suggests the probability of breaking the record is significantly higher than the probability of failing to do so.
+
+Probability: 85%
+2026-12-29 01:16:16,074 main INFO Forecasted URL https://www.metaculus.com/questions/46720 with prediction: 0.85.
+2026-12-29 01:16:16,075 llm_guard INFO Gemma token limiter: 13252 tokens used in last minute, waiting 8s
+2026-12-29 01:17:22,344 main INFO Reasoning for URL https://www.metaculus.com/questions/46720 (sample 5, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known: Approximately 4 weeks (the movie releases December 18, 2026, and opening weekend totals are typically reported by Monday, December 21, 2026).
+
+(b) The status quo outcome if nothing changed: Yes. Current industry tracking puts the opening weekend between $375 million and $424 million, which exceeds the current record of $360,091,572.
+
+(c) A brief description of a scenario that results in a No outcome: A scenario where the film underperforms its tracking due to unexpectedly strong competition from *Dune 3*, a sudden shift in audience sentiment, or a lower-than-expected turnout in premium formats, resulting in a domestic opening of $360 million or less.
+
+(d) A brief description of a scenario that results in a Yes outcome: A scenario where the film meets or exceeds current tracking projections, leveraging the massive hype surrounding the Russo brothers' return and the "Doomsday" event to surpass the $360.1 million mark.
+
+**Rationale:**
+*Avengers: Doomsday* is positioned as one of the most significant cinematic events in the MCU, serving as a spiritual and narrative successor to *Avengers: Endgame*. The current record holder, *Spider-Man: Brand New Day*, opened at $360 million, narrowly beating *Endgame*'s $357.1 million. 
+
+Recent data strongly suggests *Doomsday* will surpass this. As of November 21, 2026, tracking reports from sources like *The Times of India* and *The Nerdy Humourist* (citing Box Office Theory) place the projected domestic opening between $375 million and $424 million. Even the lower bound of this projection ($375M) is comfortably above the record. 
+
+Furthermore, the film's pre-sales were exceptionally strong ($50M three months out), and the final trailer release on November 23 is generating significant buzz. While the simultaneous release of *Dune 3* presents some competition for IMAX and premium screens, the sheer scale of an *Avengers* ensemble film typically outweighs such competition. Given that the current "status quo" (the most recent professional tracking) predicts a record-breaking opening, the probability is very high.
+
+Probability: 85%
+2026-12-29 01:17:22,344 main INFO Forecasted URL https://www.metaculus.com/questions/46720 with prediction: 0.85.
+2026-12-29 01:17:22,346 backtest_raw INFO 46720 y=1 summary=0.600 raw=0.600 same_models=False
+2026-12-29 01:17:24,033 free_research WARNING Wikipedia failed for 'US-Iran relations': Expecting value: line 1 column 1 (char 0)
+2026-12-29 01:17:39,162 free_research WARNING GDELT failed for 'latest US Iran military tensions': 
+2026-12-29 01:17:40,649 main INFO Found Research for URL https://www.metaculus.com/questions/46325:
+Research brief compiled 2026-11-02 (UTC) from Google News, GDELT, Wikipedia, Keenable web search, and resolution-source pages:
+
+As of November 2, 2026, the United States and Iran are engaged in an ongoing conflict designated as the "2026 Iran war." The question asks if the U.S. will carry out a lethal kinetic strike against Iranian mainland territory between November 2 and December 1, 2026.
+
+**Current Status and Recent Developments:**
+*   **2026-11-02 (PBS, France 24, CGTN):** Negotiations between U.S. and Iranian delegations in Qatar concluded over a "tense weekend," with reports of rising military tensions and warnings that a renewed war could be prolonged.
+*   **2026-11-01 (CBS News):** President Donald Trump stated that the situation in Iran will be resolved "one way or the other" very soon.
+*   **2026-11-01 (The Times of India):** Iranian leadership, specifically Mojtaba Khamenei, held meetings with top generals to issue warnings to the U.S. regarding "maximum deterrence."
+*   **2026-10-21 (The New York Times):** U.S. and Israeli officials confirmed that military plans have been developed for renewed strikes against Iran following the U.S. midterm elections.
+*   **Background:** The current conflict involves an established pattern of kinetic operations. U.S. strikes were previously recorded on Iranian territory in September 2026 (targeting IRGC assets in southern Iran), May 2026, and February 2026 ("Operation Epic Fury"). 
+
+The resolution criteria require a lethal kinetic strike against Iranian mainland territory specifically occurring after November 2, 2026, and before December 1, 2026. While the material documents ongoing military preparations and diplomatic tension, there is no report of such a strike having occurred since the current date of November 2, 2026. All cited events remain subject to the ongoing geopolitical volatility described in the provided media reports.
 
 Prediction markets: not used in backtest.
-2026-12-27 22:34:53,685 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+
+=== RESOLUTION SOURCE PAGE EXTRACT (raw text from page(s) named in the resolution criteria; check the date shown; may be outdated or partial) ===
+Page https://en.wikipedia.org/wiki/Kinetic_military_action (archived 2026-10-26):
+Kinetic warfare is a term for military combat or other forms of directly-destructive warfare, to contrast "soft" force such as diplomacy , lawfare , sanctions , cyberwarfare , psychological warfare , information warfare , or other types of warfare . [ 1 ] [ 2 ] The term emerged as military jargon before it became used in wider circles at the turn of the millennium.
+"Kinetic military action" was used by White House aide Ben Rhodes on March 23, 2011 to describe U.S. military action in Libya :
+I think what we are doing is enforcing a resolution that has a very clear set of goals, which is protecting the Libyan people, averting a humanitarian crisis, and setting up a no-fly zone... Obviously that involves kinetic military action, particularly on the front end. [ 3 ]
+On February 11, 2015, President Obama wrote in a letter to Congress that he wanted Congress to "authorize the use of U.S. forces [against ISIL ] in ... [ground] missions to enable kinetic strikes". [ 5 ] The phrase was not used in the draft resolution proposed to Congress. [ 6 ]
+On February 13, 2024, the United States Government Accountability Office issued a report regarding the law of armed conflict in kinetic warfare, stating that "Since 2012, AFRICOM and CENTCOM have conducted thousands of kinetic strikes. Such strikes must comply with the law of war." [ 8 ]
+↑ York, Byron, " White House: Libya Fight is Not War, It's 'Kinetic Military Action' , Fox Nation , March 23, 2011. Retrieved May 11, 2011.
+↑ "DOD Law of War 
+
+Page https://en.wikipedia.org/wiki/2026_Iran_war (archived 2026-11-02):
+"Iran–United States war" redirects here. For the 2025 war, see Twelve-Day War .
+[[2026 drone strikes on Akrotiri and Dhekelia]]\",\n \"marker-symbol\": \"circle-stroked\",\n \"marker-color\": \"f00\",\n \"marker-size\": \"small\"\n },\n \"geometry\": {\n \"type\": \"Point\",\n \"coordinates\": [\n 32.988,\n 34.590\n ]\n }\n},\n\n{\n \"type\": \"Feature\",\n \"properties\": {\n \"name\": \"2 March ISW update\",\n \"description\": \"[[Prince Sultan Air Base|Prince Sultan Airbas
+
+Page https://en.wikipedia.org/wiki/September_2026_United_States_strikes_on_Iran (archived 2026-10-04):
+The September 2026 United States strikes on Iran are a series of airstrikes launched by the United States against Islamic Revolutionary Guard Corps (IRGC) targets in southern Iran beginning 1 September 2026, marking an escalation of the ongoing 2026 Iran war . [ 1 ] The strikes followed a similar exchange days earlier, when the US struck Iranian rocket launchers on Larak Island and Iran retaliated
+By late August 2026, the war between the United States, Israel and Iran had continued for roughly six months, with a 60-day ceasefire window having expired without a lasting resolution. [ 2 ] In response, the Trump administration had shifted its emphasis toward a campaign of expanded secondary sanctions against Iran and its trading partners, announced under the name "Economic D-Day" on 19 August 2
+2026-12-29 01:19:11,173 main INFO Reasoning for URL https://www.metaculus.com/questions/46325 (sample 0, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known: 29 days (from November 2, 2026, to December 1, 2026).
+
+(b) The status quo outcome if nothing changed: No.
+
+(c) A brief description of a scenario that results in a No outcome: Following the midterm elections on November 3, the Trump administration decides to prioritize "Economic D-Day" sanctions over kinetic action, or a diplomatic breakthrough is reached in the wake of the tense Qatar negotiations, leading to a sustained ceasefire.
+
+(d) A brief description of a scenario that results in a Yes outcome: With the political constraint of the midterm elections removed after November 3, the U.S. executes the military plans already developed for renewed strikes against Iran, or the U.S. carries out a lethal retaliatory strike on the Iranian mainland following an Iranian attack on U.S. officials.
+
+**Rationale:**
+
+To forecast this outcome, I must weigh the current "status quo" (a period of no mainland strikes) against the specific catalysts present in the environment. 
+
+First, the "Trump Pause" is the most critical variable. President Trump explicitly linked the cessation of strikes to the November 3 midterm elections. This creates a clear "trigger date." Once the elections conclude tomorrow, the primary political inhibitor for kinetic action is removed.
+
+Second, the evidence of preparation is strong. The *New York Times* reports that military plans for renewed strikes have already been developed for the post-election period. In professional forecasting, the existence of a concrete plan significantly increases the probability of execution compared to a vague possibility.
+
+Third, the rhetoric and intelligence suggest a high-volatility environment. Trump's statement that the situation will be resolved "one way or the other" very soon implies a binary outcome: either a diplomatic surrender/deal or military force. Coupled with U.S. intelligence reports that Iran is planning attacks on U.S. officials, the likelihood of a "provocation-retaliation" cycle is high.
+
+Fourth, there is a clear precedent. The "2026 Iran war" has already seen multiple lethal kinetic strikes on the Iranian mainland (February, May, and September). The threshold for such actions has already been crossed in this conflict, making a return to that behavior more likely than if this were a first-time escalation.
+
+However, I must apply the "status quo" weight. The world often resists sudden shifts, and diplomacy—though currently "tense"—is still occurring. There is a possibility that the U.S. prefers the "Economic D-Day" approach to avoid a full-scale regional war that could destabilize global markets.
+
+Given that the specific barrier (the election) expires tomorrow and the plans are already in place, the probability of a "Yes" outcome is higher than the baseline "No," but not certain.
+
+Probability: 65%
+2026-12-29 01:19:11,174 main INFO Forecasted URL https://www.metaculus.com/questions/46325 with prediction: 0.65.
+01:19:11 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-29 01:19:13,444 main INFO Reasoning for URL https://www.metaculus.com/questions/46325 (sample 1, model gemini/gemini-3.1-flash-lite): (a) The time left until the outcome is known is 28 days (the resolution window closes on December 1, 2026).
+
+(b) The status quo outcome is "No." While tensions are at a boiling point and military plans are reportedly finalized, there has been no kinetic strike on Iranian mainland territory since the October 8th announcement. The current trend is one of posturing and diplomatic maneuvering in the immediate lead-up to the U.S. midterm elections.
+
+(c) A scenario resulting in a "No" outcome: President Trump, prioritizing the optics of the November 3rd midterm elections, decides to maintain the current "pause" in hostilities. Following the elections, the administration opts for continued economic pressure ("Economic D-Day" strategy) or cyber-operations rather than risking a full-scale regional war that could alienate voters or destabilize global markets during the transition period.
+
+(d) A scenario resulting in a "Yes" outcome: Intelligence reports regarding imminent Iranian attacks on U.S. officials prove accurate, or a "false flag" event occurs immediately post-election. President Trump, having signaled that the situation will be resolved "one way or the other," interprets the election results as a mandate for decisive action and authorizes a significant, lethal airstrike against IRGC infrastructure on the Iranian mainland to force a final capitulation.
+
+**Rationale:**
+The situation is highly volatile, but the "status quo bias" is a powerful anchor here. We are currently in a period of strategic pause explicitly linked to the U.S. midterm elections. Historically, administrations are hesitant to initiate major new kinetic escalations in the immediate aftermath of an election unless provoked by a significant "trigger event." While the rhetoric from both sides is aggressive, the lack of a strike in the days leading up to November 2nd suggests that both parties are currently restrained by the electoral calendar. 
+
+However, the probability of a "Yes" is elevated significantly above the baseline because the administration has already signaled that the "pause" is temporary and tied specifically to the midterms. The intelligence reports of planned Iranian attacks on U.S. officials provide a ready-made *casus belli* for the U.S. to resume strikes immediately after the polls close. Given the precedent of strikes in February, May, and September, the U.S. has demonstrated a willingness to use kinetic force. I am assigning a probability slightly below 50% because, while the intent to strike is clear, the political cost of a full-scale war remains a significant deterrent, and the "resolution" Trump promises could theoretically be achieved through non-kinetic means or a temporary stalemate.
+
+Probability: 45%
+2026-12-29 01:19:13,444 main INFO Forecasted URL https://www.metaculus.com/questions/46325 with prediction: 0.45.
+2026-12-29 01:21:42,813 main INFO Reasoning for URL https://www.metaculus.com/questions/46325 (sample 2, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known: 29 days (from November 2, 2026, to December 1, 2026).
+
+(b) The status quo outcome if nothing changed: No.
+
+(c) A brief description of a scenario that results in a No outcome: Following the U.S. midterm elections on November 3, the Trump administration decides to prioritize "Economic D-Day" (secondary sanctions) and diplomatic pressure over kinetic action. Alternatively, the tense negotiations in Qatar result in a fragile but holding ceasefire, or the U.S. determines that the risk of a full-scale regional war outweighs the benefits of renewed strikes during this specific window.
+
+(d) A brief description of a scenario that results in a Yes outcome: With the political constraint of the midterm elections removed after November 3, the U.S. executes the military plans already developed for renewed strikes against Iranian mainland targets. This could be a preemptive strike based on intelligence that Iran is planning attacks on U.S. officials, or a retaliatory strike following an Iranian provocation.
+
+**Rationale:**
+
+The current situation is one of extreme volatility. We are in a state of "intermittent hostilities" within an ongoing war, currently paused by a self-imposed U.S. deadline (the midterm elections). 
+
+Several factors increase the probability of a "Yes" outcome:
+1. **Removal of Constraints:** President Trump explicitly linked the pause in strikes to the November 3 midterms. Once that date passes, the primary political incentive for restraint vanishes.
+2. **Existing Planning:** The research brief confirms that U.S. and Israeli officials have already developed military plans for renewed strikes specifically for the post-election period. This removes the "lead time" usually required for such operations.
+3. **Rhetoric and Intelligence:** Trump's statement that the situation will be resolved "one way or the other" very soon, combined with U.S. intelligence suggesting Iran is planning attacks on U.S. officials, creates a high-pressure environment where a kinetic response is a likely tool for "resolution."
+4. **Historical Pattern:** In 2026, the U.S. has already conducted lethal strikes on the Iranian mainland in February, May, and September. The pattern suggests a preference for periodic kinetic escalation.
+
+However, the "status quo" weight must be considered. The world often persists in its current state. There are ongoing diplomatic efforts in Qatar, and the U.S. has shifted some emphasis toward economic warfare ("Economic D-Day"). A full-scale war is a massive escalation that neither side may truly desire, despite the rhetoric.
+
+The resolution criteria are relatively low: a single lethal kinetic strike on the mainland. This is much easier to achieve than a "full-scale war." Given that plans are already in place and the political window is opening tomorrow, the probability is significantly higher than a baseline month, though not a certainty.
+
+Probability: 40%
+2026-12-29 01:21:42,814 main INFO Forecasted URL https://www.metaculus.com/questions/46325 with prediction: 0.4.
+2026-12-29 01:22:39,587 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
-2026-12-27 22:35:32,919 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+2026-12-29 01:22:49,996 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
-2026-12-27 22:35:53,494 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+2026-12-29 01:23:10,017 llm_guard INFO Gemma token limiter: 7631 tokens used in last minute, waiting 41s
+2026-12-29 01:23:51,527 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in d); retry in 30s
-2026-12-27 22:36:23,922 llm_guard WARNING gemini/gemma-4-31b-it attempt 4/4 failed (litellm.ServiceUnavailableError: GeminiException - {
+2026-12-29 01:24:21,528 llm_guard INFO Gemma token limiter: 7631 tokens used in last minute, waiting 31s
+2026-12-29 01:25:13,601 llm_guard WARNING gemini/gemma-4-31b-it attempt 4/4 failed (litellm.ServiceUnavailableError: GeminiException - {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in d); retry in 40s
-2026-12-27 22:36:23,922 llm_guard WARNING Primary forecaster gemini/gemma-4-31b-it failed, falling back: litellm.ServiceUnavailableError: GeminiException - {
+2026-12-29 01:25:13,601 llm_guard WARNING Primary forecaster gemini/gemma-4-31b-it failed, falling back: litellm.ServiceUnavailableError: GeminiException - {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
-22:36:23 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
-2026-12-27 22:36:25,273 llm_guard INFO Forecast produced by fallback model gemini/gemini-3.1-flash-lite
-2026-12-27 22:36:25,273 main INFO Reasoning for URL https://www.metaculus.com/questions/46753 (sample 0, model gemini/gemma-4-31b-it): (a) There are 20 days remaining until the December 16, 2026, deadline.
+01:25:13 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-29 01:25:15,909 llm_guard INFO Forecast produced by fallback model gemini/gemini-3.1-flash-lite
+2026-12-29 01:25:15,909 main INFO Reasoning for URL https://www.metaculus.com/questions/46325 (sample 3, model gemini/gemma-4-31b-it): (a) The outcome will be known on December 1, 2026. There are 29 days remaining in the observation window.
 
-(b) The status quo is that fuel loading is currently in progress following the resumption of activities in late October. Given that the process began in August and was interrupted by a single damaged assembly, the remaining work is a continuation of an established procedure.
+(b) The status quo is a state of "tense diplomacy" following President Trump’s October 8 announcement that the U.S. would pause strikes until the November 3 midterm elections. As of November 2, no lethal kinetic strikes have occurred since the October announcement, and negotiations are ongoing in Doha.
 
-(c) A "No" outcome would occur if the plant encounters further technical malfunctions, regulatory delays from the NRC regarding the safety of the fuel-loading procedure, or unforeseen logistical bottlenecks that stall the final insertion of the remaining assemblies beyond the 20-day window.
+(c) A "No" outcome occurs if the current diplomatic efforts in Doha result in a sustained, quiet de-escalation, or if the U.S. government decides that the political cost of resuming kinetic strikes after the midterms outweighs the perceived security benefits, leading to a continuation of the current "pause" or a shift toward non-kinetic pressure (sanctions/cyber).
 
-(d) A "Yes" outcome would occur if Holtec International successfully completes the insertion of the remaining fuel assemblies and confirms the core is fully loaded, which is the expected trajectory given the plant's stated goal of restarting operations by the end of 2026.
-
-**Rationale:**
-As of November 26, 2026, the primary hurdle—the damaged fuel assembly—has been cleared, and operations have resumed. Loading a 204-assembly core is a methodical process, and having resumed in late October, the team has had nearly a month to complete the bulk of the work. While there is no official "completion" announcement yet, the timeline provided by Secretary Granholm (restart by end of 2026) strongly implies that the fuel loading must be finalized well before the December 16 deadline to allow for the subsequent testing and startup sequences required for grid synchronization. The probability of completion is high, as the project is in the final stages, and there are no reports of new, systemic issues that would prevent the completion of the loading process within the next three weeks.
-
-Probability: 85%
-2026-12-27 22:36:25,274 main INFO Forecasted URL https://www.metaculus.com/questions/46753 with prediction: 0.85.
-22:36:25 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
-2026-12-27 22:36:27,372 main INFO Reasoning for URL https://www.metaculus.com/questions/46753 (sample 1, model gemini/gemini-3.1-flash-lite): (a) There are 20 days remaining until the December 16, 2026, deadline.
-
-(b) The status quo is that the plant is in the final stages of a 204-assembly loading process, having resumed operations in late October after a minor setback. Given that the process was already underway in August and resumed in late October, the status quo suggests that the loading is likely nearing completion, though it remains unconfirmed.
-
-(c) A "No" outcome would occur if Holtec encounters further technical complications, regulatory inspections, or safety protocols that necessitate a prolonged pause in the loading process, pushing the completion of the 204-assembly core beyond the December 16 deadline.
-
-(d) A "Yes" outcome would occur if the resumption of activities reported in late October proceeded steadily, allowing for the final assemblies to be placed and the core to be fully loaded within the three-week window between the last update and the deadline.
+(d) A "Yes" outcome occurs if the U.S. intelligence reports regarding Iranian "lethal plotting" against Americans materialize into an attack, or if the current negotiations in Doha collapse immediately following the November 3 midterms, prompting the U.S. to resume its "maximum deterrence" strategy with a lethal kinetic strike on Iranian soil.
 
 **Rationale:**
-As a forecaster, I must weigh the momentum of the project against the inherent risks of nuclear operations. The plant had already commenced loading in August, meaning the infrastructure and procedures were largely validated before the October incident. The removal of the damaged assembly was successful, and the resumption of loading was confirmed by late October. 
+The current situation is highly volatile. While President Trump has signaled a pause, the rhetoric from both sides remains aggressive. The U.S. has explicitly stated that Iran is planning attacks against U.S. officials, and the Iranian leadership is warning that a renewed conflict could be protracted. The proximity of the November 3 midterm elections is the primary anchor for the current pause. Historically, administrations often avoid major military escalations immediately preceding elections, but the post-election period is a common window for policy shifts. Given that the U.S. and Israel have reportedly already developed plans for renewed strikes and the diplomatic talks in Qatar are described as "tense," the threshold for a return to kinetic action is low. However, the requirement for a *lethal* strike on *mainland* territory is a high bar; if the U.S. opts for further sanctions or limited strikes on proxies/vessels instead, the condition will not be met. I am weighing the high probability of post-election policy shifts against the possibility that the administration prefers to maintain the current "Economic D-Day" strategy over a full-scale kinetic resumption.
 
-While there is no official "mission accomplished" announcement as of November 26, the loading of 204 assemblies is a process that typically takes several weeks. Given that they resumed in late October, they have had nearly a full month of operational time to complete the remaining assemblies. In complex engineering projects, the "status quo" is that once a recovery plan is implemented after a minor setback, the project proceeds to completion unless a new, significant failure occurs. The target for grid service in 2027 implies that the fuel loading must be completed well in advance to allow for the subsequent cold and hot functional testing required by the NRC. Therefore, it is highly probable that the fuel loading will be finalized within the next 20 days.
+Probability: 45%
+2026-12-29 01:25:15,909 main INFO Forecasted URL https://www.metaculus.com/questions/46325 with prediction: 0.45.
+01:25:15 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
+2026-12-29 01:25:17,918 main INFO Reasoning for URL https://www.metaculus.com/questions/46325 (sample 4, model gemini/gemini-3.1-flash-lite): (a) The outcome will be known on December 1, 2026. There are 29 days remaining in the observation window.
 
-Probability: 85%
-2026-12-27 22:36:27,373 main INFO Forecasted URL https://www.metaculus.com/questions/46753 with prediction: 0.85.
-2026-12-27 22:36:27,606 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
-2026-12-27 22:36:37,930 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
-2026-12-27 22:36:58,431 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 30s
-2026-12-27 22:38:32,773 llm_guard WARNING gemini/gemma-4-31b-it attempt 4/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 40s
-2026-12-27 22:38:32,773 llm_guard WARNING Primary forecaster gemini/gemma-4-31b-it failed, falling back: litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
-22:38:32 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
-2026-12-27 22:38:34,313 llm_guard INFO Forecast produced by fallback model gemini/gemini-3.1-flash-lite
-2026-12-27 22:38:34,313 main INFO Reasoning for URL https://www.metaculus.com/questions/46753 (sample 2, model gemini/gemma-4-31b-it): (a) There are 20 days remaining until the December 16, 2026, deadline.
+(b) The status quo is a state of "tense diplomacy" following President Trump’s October 8 announcement that he would pause strikes until the November 3 midterm elections. While the situation is volatile, the current operational posture is a pause in direct kinetic strikes on the Iranian mainland.
 
-(b) The status quo is that fuel loading is currently in progress following the resumption of activities in late October. Given that the process involves 204 assemblies and was already underway in late August, the majority of the work is likely complete, but the final confirmation is pending.
+(c) A "No" outcome occurs if the U.S. maintains its self-imposed moratorium through the November 3 elections and the remainder of November, either because the elections result in a political shift that favors continued de-escalation, or because the U.S. and Iran reach a functional, albeit fragile, diplomatic breakthrough in Doha that prevents further lethal kinetic engagement on the mainland.
 
-(c) A "No" outcome would occur if Holtec encounters further technical complications, regulatory hold-ups, or safety inspections that pause the loading process again, preventing the final assembly from being seated before the December 16 deadline.
-
-(d) A "Yes" outcome would occur if the remaining fuel assemblies are loaded without further incident, which is the expected operational trajectory given that the damaged assembly was successfully removed and operations resumed over a month ago.
+(d) A "Yes" outcome occurs if, following the November 3 midterm elections, the U.S. determines that Iranian "lethal plotting" against Americans has crossed a red line or if a new provocation occurs, leading the Trump administration to resume its "maximum pressure" campaign with lethal airstrikes on Iranian soil, thereby satisfying the criteria of a lethal kinetic strike on the mainland.
 
 **Rationale:**
-As a forecaster, I must weigh the momentum of the project against the inherent risks of nuclear operations. Holtec resumed loading on October 26. A standard reactor core loading for a plant of this size typically takes several weeks, but not months, once the process is underway. With nearly four weeks having passed since the resumption of loading (as of November 26), the project is in the "final mile." 
+The current environment is highly precarious. We are in the immediate pre-election window (November 2), where the administration has explicitly signaled a pause. The primary driver for a "Yes" outcome is the post-election period. Historically, administrations often feel empowered to take decisive military action immediately following midterm elections, as the domestic political risk is temporarily mitigated. 
 
-While there is no official press release confirming the final assembly is in place, the logistical reality is that the plant is pushing toward a restart. The primary obstacle—the damaged assembly—has been cleared. Unless a new, unforeseen mechanical failure occurs, the remaining assemblies would logically be completed within the 20-day window. The "status quo" here is the steady progression of a complex industrial task that has already overcome its most significant recent hurdle. Therefore, it is highly probable that the milestone will be reached before the cutoff date.
+The intelligence reports regarding "lethal plotting" by Iran against U.S. officials provide a clear *casus belli* that the administration can utilize to justify a return to kinetic action if they choose to do so. Furthermore, the fact that negotiations in Qatar are described as "tense" and that Iran is warning that a renewed war could "outlast the previous conflict" suggests that both sides are preparing for a potential resumption of hostilities rather than a permanent peace. While the status quo is a pause, the underlying structural drivers—Iranian regional activity and U.S. stated policy of deterrence—remain unchanged. Given the high-stakes nature of the rhetoric and the explicit planning for post-election strikes mentioned in reports, the probability of a return to kinetic action is elevated.
 
-Probability: 85%
-2026-12-27 22:38:34,314 main INFO Forecasted URL https://www.metaculus.com/questions/46753 with prediction: 0.85.
-2026-12-27 22:38:34,806 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
-2026-12-27 22:39:24,278 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
-2026-12-27 22:39:44,760 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 30s
-2026-12-27 22:40:15,413 llm_guard WARNING gemini/gemma-4-31b-it attempt 4/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 40s
-2026-12-27 22:40:15,413 llm_guard WARNING Primary forecaster gemini/gemma-4-31b-it failed, falling back: litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try 
-22:40:15 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
-2026-12-27 22:40:17,427 llm_guard INFO Forecast produced by fallback model gemini/gemini-3.1-flash-lite
-2026-12-27 22:40:17,428 main INFO Reasoning for URL https://www.metaculus.com/questions/46753 (sample 3, model gemini/gemma-4-31b-it): (a) The outcome is known by December 16, 2026. As today is November 26, 2026, there are approximately 20 days remaining.
+Probability: 65%
+2026-12-29 01:25:17,919 main INFO Forecasted URL https://www.metaculus.com/questions/46325 with prediction: 0.65.
+2026-12-29 01:25:17,919 llm_guard INFO Gemma token limiter: 7631 tokens used in last minute, waiting 36s
+2026-12-29 01:27:54,409 main INFO Reasoning for URL https://www.metaculus.com/questions/46325 (sample 5, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known: 29 days (from November 3, 2026, to November 30, 2026).
 
-(b) The status quo is that fuel loading began on August 31, 2026, but was interrupted by a damaged fuel assembly incident in October 2026. While the damaged assembly was successfully removed by October 21, 2026, and reports indicate the plant is "resuming refuelling," the process has been slow and technically complex.
+(b) The status quo outcome if nothing changed: No. (Currently, there is a pause in U.S. kinetic strikes on mainland Iran).
 
-(c) A "No" outcome would occur if the resumption of fuel loading encounters further technical complications, regulatory "stop-work" orders, or safety-related delays that prevent the completion of the 204-assembly core load within the remaining three-week window.
+(c) A brief description of a scenario that results in a No outcome: Following the midterm elections on November 3, the U.S. administration decides to maintain the pause on kinetic strikes, opting instead for continued "Economic D-Day" sanctions or successfully reaching a diplomatic agreement in Qatar, despite the current tensions and the departure of the Iranian delegation.
 
-(d) A "Yes" outcome would occur if the technical issues identified in October have been fully remediated and the remaining fuel assemblies are loaded into the reactor vessel according to the current, albeit delayed, schedule before the December 16 deadline.
+(d) A brief description of a scenario that results in a Yes outcome: After the November 3 midterms, the U.S. executes the pre-planned strikes on Iranian energy infrastructure or nuclear facilities mentioned in reports, or responds with a lethal kinetic strike on the mainland following an Iranian attack on U.S. officials (which intelligence suggests is being planned).
 
 **Rationale:**
-The evidence confirms that fuel loading at Palisades is not a hypothetical future event; it is an active, ongoing process that began in August 2026. The primary obstacle—a damaged fuel assembly—was successfully addressed by October 21, 2026. Industry reports from late October indicate that the facility has resumed the refueling of the 204-assembly core. 
 
-While the plant has faced significant hurdles, the U.S. Department of Energy and project stakeholders remain publicly committed to the restart, with recent statements from late October confirming the plant is on track for a year-end restart. Given that the most significant technical setback (the damaged assembly) has been resolved and the plant is already in the active phase of loading, it is highly probable that the core loading will be completed within the next 20 days, barring a catastrophic new failure. The momentum of the project, combined with the successful removal of the obstruction, strongly favors completion before the December 16 deadline.
+The probability of a "Yes" outcome is significantly elevated due to several converging factors. First, the "pause" announced by President Trump was explicitly tied to the midterm elections (November 3), creating a clear expiration date for the current cessation of hostilities. Second, reporting from the New York Times and AP indicates that the U.S. and Israel have already developed specific plans for renewed strikes after the elections, including exercises and coordination between Defense Secretary Hegseth and Prime Minister Netanyahu.
 
-Probability: 85%
-2026-12-27 22:40:17,428 main INFO Forecasted URL https://www.metaculus.com/questions/46753 with prediction: 0.85.
-22:40:17 - LiteLLM:WARNING: vertex_and_google_ai_studio_gemini.py:1104 - DeprecationWarning: `temperature`, `top_p`, and `top_k` continue to function for Gemini 3+ (gemini-3.1-flash-lite) but are planned for removal in a future release. Move sampling guidance into the `system` instructions instead.
-2026-12-27 22:40:19,587 main INFO Reasoning for URL https://www.metaculus.com/questions/46753 (sample 4, model gemini/gemini-3.1-flash-lite): (a) The outcome is known by December 16, 2026. As of today, November 26, 2026, there are 20 days remaining.
+Third, the diplomatic track appears to be failing; the news from November 2 that the Iranian delegation has left negotiations in Qatar suggests that a peaceful resolution is unlikely in the immediate term. Fourth, U.S. intelligence has warned of "lethal plotting" by Iran against Americans abroad, providing a likely catalyst for a "preemptive" or "retaliatory" strike that would satisfy the resolution criteria.
 
-(b) The status quo is that fuel loading, which began on August 31, 2026, was interrupted by a damaged fuel assembly incident in October 2026. While the damaged assembly was successfully removed by October 21, 2026, and refueling was reported as resuming shortly thereafter, the plant is currently in the final stages of this process.
+Finally, President Trump's rhetoric on November 1—stating the war would be put away "one way or the other" very soon—suggests a preference for a decisive conclusion. While the window is narrow (less than a month), the combination of pre-existing military plans, the expiration of a political pause, and the collapse of diplomacy makes a lethal kinetic strike on the Iranian mainland highly probable. The only significant headwinds to a "Yes" outcome are the potential for a last-minute diplomatic breakthrough or a strategic decision to rely solely on sanctions to avoid a broader regional escalation.
 
-(c) A "No" outcome would occur if the resumption of fuel loading encountered further unforeseen technical complications or regulatory "stop-work" orders that prevented the completion of the 204-assembly core loading before the December 16 deadline.
-
-(d) A "Yes" outcome would occur if the remaining fuel assemblies are successfully loaded into the reactor vessel within the next 20 days, as the plant is already in the active phase of refueling and has successfully cleared the primary obstacle (the damaged assembly) that caused the previous delay.
-
-**Rationale:**
-The evidence indicates that the fuel loading process is well underway. Holtec began loading on August 31, 2026. Although a mishap involving a damaged fuel assembly caused a pause in October, the successful removal of that assembly by October 21 and subsequent reports that refueling had resumed suggest that the project is in its final stages. Official statements from the U.S. Energy Secretary in late October 2026 reaffirmed that the plant is on track to restart by the end of 2026. Given that the core consists of 204 assemblies and the process was already significantly advanced prior to the October incident, it is highly probable that the remaining work can be completed within the 20-day window remaining before December 16, 2026, barring a catastrophic new failure. The momentum of the restart project and the strong political backing from the DOE suggest that all parties are prioritizing the completion of this milestone.
-
-Probability: 90%
-2026-12-27 22:40:19,588 main INFO Forecasted URL https://www.metaculus.com/questions/46753 with prediction: 0.9.
-2026-12-27 22:40:20,017 llm_guard WARNING gemini/gemma-4-31b-it attempt 1/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 10s
-2026-12-27 22:40:34,534 llm_guard WARNING gemini/gemma-4-31b-it attempt 2/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 20s
-2026-12-27 22:40:55,256 llm_guard WARNING gemini/gemma-4-31b-it attempt 3/4 failed (litellm.ServiceUnavailableError: GeminiException - {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in d); retry in 30s
-2026-12-27 22:43:13,419 main INFO Reasoning for URL https://www.metaculus.com/questions/46753 (sample 5, model gemini/gemma-4-31b-it): (a) The time left until the outcome to the question is known is 20 days (from November 26, 2026, to December 16, 2026).
-
-(b) The status quo outcome if nothing changed is Yes. The U.S. Energy Secretary has publicly stated that the plant is on track to restart by the end of 2026, and fuel loading is a prerequisite for that restart.
-
-(c) A scenario that results in a No outcome would involve a new technical failure during the resumed fuel loading process, a discovery of further damaged components, or a regulatory hold by the Nuclear Regulatory Commission (NRC) based on the safety concerns mentioned in the November 19 report.
-
-(d) A scenario that results in a Yes outcome is the continued, uninterrupted loading of the remaining fuel assemblies following the resolution of the damaged assembly setback on October 21, 2026, leading to the completion of the core reload before December 16.
-
-Rationale:
-The timeline for the Palisades restart has seen significant volatility, but recent developments are positive. Fuel loading began on August 31, 2026, but was halted for approximately two months due to a damaged fuel assembly. This critical setback was resolved by October 21, and refueling of the 204-assembly core resumed around October 26. 
-
-As of today, November 26, the plant has had one full month of resumed loading. Crucially, on October 29 and 30, the U.S. Energy Secretary stated that the plant is expected to restart by the end of 2026. In the sequence of nuclear plant startup, fuel loading must be completed before the reactor can achieve criticality and eventually connect to the grid. For a restart to occur by December 31, fuel loading would almost certainly need to be completed by mid-December to allow for the necessary subsequent safety tests and startup procedures. While the November 9 report mentions that the exact restart date remains "unclear," this typically refers to the final synchronization with the grid rather than the completion of the fuel loading milestone. Given the high-level government backing and the resolution of the primary technical hurdle in October, it is highly probable that the fuel loading will be finished within the next 20 days.
-
-Probability: 85%
-2026-12-27 22:43:13,420 main INFO Forecasted URL https://www.metaculus.com/questions/46753 with prediction: 0.85.
-2026-12-27 22:43:13,421 backtest_raw INFO 46753 y=1 summary=0.600 raw=0.600 same_models=False
+Probability: 75%
+2026-12-29 01:27:54,410 main INFO Forecasted URL https://www.metaculus.com/questions/46325 with prediction: 0.75.
+2026-12-29 01:27:54,411 backtest_raw INFO 46325 y=0 summary=0.400 raw=0.500 same_models=False
 {
  "set": 38,
- "done_before": 30,
- "done_now": 6,
+ "done_before": 36,
+ "done_now": 2,
  "stopped": null,
  "rate_limit_warnings": 0,
- "done_total": 36,
- "remaining": 2,
- "ts": "2026-12-27T22:43:13.423790+00:00"
+ "done_total": 38,
+ "remaining": 0,
+ "ts": "2026-12-29T01:27:54.413316+00:00"
 }

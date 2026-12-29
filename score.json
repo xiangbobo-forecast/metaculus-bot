@@ -1,29 +1,29 @@
 {
  "all": {
   "label": "all",
-  "n": 36,
-  "yes": 13,
-  "brier_summary": 0.2368,
-  "brier_raw": 0.2296,
-  "log_summary": -0.667,
-  "log_raw": -0.6494,
-  "brier_diff_raw_minus_summary": -0.0073,
+  "n": 38,
+  "yes": 14,
+  "brier_summary": 0.2328,
+  "brier_raw": 0.2283,
+  "log_summary": -0.6588,
+  "log_raw": -0.647,
+  "brier_diff_raw_minus_summary": -0.0045,
   "brier_diff_95": [
-   -0.0376,
-   0.0241
+   -0.0331,
+   0.0256
   ],
-  "log_diff_raw_minus_summary": 0.0176,
+  "log_diff_raw_minus_summary": 0.0119,
   "log_diff_95": [
-   -0.0482,
-   0.0816
+   -0.0512,
+   0.0719
   ],
   "raw_wins_brier": 14,
-  "ties": 10,
-  "brier_unshrunk_summary": 0.2746,
-  "brier_unshrunk_raw": 0.2669,
-  "brier_const35": 0.2308,
-  "mean_p_summary": 0.393,
-  "mean_p_raw": 0.414
+  "ties": 11,
+  "brier_unshrunk_summary": 0.266,
+  "brier_unshrunk_raw": 0.2645,
+  "brier_const35": 0.233,
+  "mean_p_summary": 0.398,
+  "mean_p_raw": 0.421
  },
  "clean": {
   "label": "same actual models in both variants",
@@ -51,9 +51,31 @@
   "mean_p_summary": 0.335,
   "mean_p_raw": 0.362
  },
- "decision": "not yet: 36 questions scored (need ~45+ or the full set)",
- "complete": false,
+ "decision": "KEEP summary: raw not better on both Brier and log (or near-tie)",
+ "complete": true,
  "per_question": [
+  {
+   "post_id": 46325,
+   "y": 0,
+   "summary": 0.4,
+   "raw": 0.5,
+   "same_models": false,
+   "chars": {
+    "summary": 5142,
+    "raw": 22088
+   }
+  },
+  {
+   "post_id": 46720,
+   "y": 1,
+   "summary": 0.6,
+   "raw": 0.6,
+   "same_models": false,
+   "chars": {
+    "summary": 4325,
+    "raw": 19959
+   }
+  },
   {
    "post_id": 46753,
    "y": 1,
