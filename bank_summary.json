@@ -1,0 +1,17 @@
+{
+ "posts_listed": 175,
+ "bank": 148,
+ "by_type": {
+  "binary": 71,
+  "numeric": 42,
+  "discrete": 35
+ },
+ "live_forecasts": 148,
+ "skipped": {
+  "type:multiple_choice": 23,
+  "no_resolution": 1,
+  "type:date": 1,
+  "type:group": 2
+ },
+ "built": "2026-12-30T05:11Z"
+}
