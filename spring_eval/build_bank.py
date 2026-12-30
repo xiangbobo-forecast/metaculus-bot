@@ -49,7 +49,10 @@ def _get(url: str, params: dict | None = None) -> dict:
     for i in range(8):
         r = requests.get(url, params=params, headers=h, timeout=60)
         if r.status_code == 429 or r.status_code >= 500:
-            time.sleep(15 * (i + 1))
+            ra = r.headers.get("Retry-After", "")
+            wait = int(ra) if ra.isdigit() else 20 * (i + 1)
+            print(f"{r.status_code} on {url}, sleep {wait}s", flush=True)
+            time.sleep(min(wait, 300))
             continue
         r.raise_for_status()
         return r.json()
@@ -58,12 +61,21 @@ def _get(url: str, params: dict | None = None) -> dict:
 
 
 def list_resolved_forecast_posts() -> list[dict]:
+    # The API filters forecaster_id AFTER paging and always returns a "next" link, even on empty pages
+    # past the end (12-30: first batch looped for 3h). Stop after 3 empty pages in a row; hard cap.
     out, url, params = [], f"{API}/posts/", {"statuses": "resolved", "forecaster_id": BOT_USER_ID, "limit": 100}
-    while url:
+    empty, pages = 0, 0
+    while url and pages < 300:
         d = _get(url, params)
-        out += d.get("results", [])
+        res = d.get("results", [])
+        out += res
+        pages += 1
+        empty = 0 if res else empty + 1
+        print(f"page {pages}: +{len(res)} (total {len(out)})", flush=True)
+        if empty >= 3:
+            break
         url, params = d.get("next"), None
-        time.sleep(2)
+        time.sleep(3)
     return out
 
 
@@ -119,7 +131,7 @@ def main() -> None:
         else:
             det = _get(f"{API}/posts/{p['id']}/")
             f.write_text(json.dumps(det))
-            time.sleep(1.5)
+            time.sleep(2.5)
         dq = det["question"]
         lab = label(dq)
         if lab is None:
