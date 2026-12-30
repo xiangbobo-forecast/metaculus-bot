@@ -1,0 +1,78 @@
+name: Spring eval batch (offline bank, never posts)
+
+# Lives only on branch spring-eval. Runs when spring_eval/run_request.json is pushed there:
+# (re)build the bank, run one batch of the requested bot in leak-aware mode, score, and push data to
+# branch spring-eval-data. Waits while a live tournament run is active and stops on daily-quota 429s
+# so the live bot keeps the free Gemini quota. Does not touch the live workflows.
+on:
+  push:
+    branches: [spring-eval]
+    paths: [spring_eval/run_request.json]
+  workflow_dispatch:
+
+concurrency:
+  group: spring-eval
+  cancel-in-progress: false
+
+jobs:
+  batch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install uv
+        uses: astral-sh/setup-uv@v10.3.0
+        with:
+          version: "0.13.1"
+      - run: uv sync --locked
+      - name: Load earlier data
+        run: |
+          if git ls-remote --exit-code origin spring-eval-data >/dev/null 2>&1; then
+            git clone -q --depth 1 --branch spring-eval-data "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" spring_eval_data
+          else
+            mkdir spring_eval_data && cd spring_eval_data && git init -q -b spring-eval-data && git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          fi
+      - name: Build bank
+        env:
+          METACULUS_TOKEN: ${{ secrets.METACULUS_TOKEN }}
+        run: |
+          if [ "$(jq -r .rebuild_bank spring_eval/run_request.json)" = "true" ] || [ ! -f spring_eval_data/questions.jsonl ]; then
+            uv run python spring_eval/build_bank.py --out spring_eval_data
+          fi
+      - name: Wait for live run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in $(seq 1 25); do
+            n=$(gh run list -R ${{ github.repository }} -w run_bot_on_tournament.yaml -s in_progress --json databaseId -q 'length' || echo 0)
+            [ "$n" = "0" ] && break; echo "live run active, waiting"; sleep 60
+          done
+      - name: Run batch
+        env:
+          METACULUS_TOKEN: ${{ secrets.METACULUS_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          KEENABLE_API_KEY: ${{ secrets.KEENABLE_API_KEY }}
+          GROQ_API_KEY: disabled-for-backtest
+        run: |
+          R=spring_eval/run_request.json
+          uv run python spring_eval/run_eval.py --bot "$(jq -r .bot $R)" --data spring_eval_data \
+            --out "spring_eval_data/runs/$(jq -r .name $R)" --limit "$(jq -r .limit $R)" --types "$(jq -r .types $R)" \
+            --max-minutes 150 2>&1 | tee spring_eval_data/last_batch.log; exit ${PIPESTATUS[0]}
+      - name: Score and save
+        if: always()
+        run: |
+          P="--pred spring_eval_data/live_current.jsonl"
+          for f in spring_eval_data/runs/*/predictions.jsonl; do [ -f "$f" ] && P="$P --pred $f"; done
+          python3 spring_eval/score.py --data spring_eval_data $P --out spring_eval_data || true
+          [ -f spring_eval_data/score.md ] && cat spring_eval_data/score.md >> $GITHUB_STEP_SUMMARY
+          cd spring_eval_data
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -qm "spring eval batch $(date -u +%Y-%m-%dT%H:%MZ)" || exit 0
+          git push -q origin spring-eval-data

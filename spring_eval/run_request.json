@@ -1,0 +1,1 @@
+{"bot": "spring_eval.adapters.current", "name": "current", "limit": 8, "types": "binary,numeric,discrete", "rebuild_bank": true, "note": "bump this file on branch spring-eval to run one batch"}
