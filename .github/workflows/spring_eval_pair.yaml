@@ -20,10 +20,19 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       bots: ${{ steps.p.outputs.bots }}
+      ids: ${{ steps.p.outputs.ids }}
     steps:
       - uses: actions/checkout@v4
+      - run: git clone -q --depth 1 --branch spring-eval-data "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" spring_eval_data
       - id: p
-        run: echo "bots=$(jq -c .bots bot_v2/eval_request.json)" >> "$GITHUB_OUTPUT"
+        # one shared slice for all bots (each still skips questions it already has cached)
+        run: |
+          R=bot_v2/eval_request.json
+          echo "bots=$(jq -c .bots $R)" >> "$GITHUB_OUTPUT"
+          ids=$(python3 spring_eval/plan_pair.py --data spring_eval_data --runs "$(jq -r '[.bots[].name]|join(",")' $R)" \
+            --limit "$(jq -r .limit $R)" --types "$(jq -r .types $R)")
+          echo "shared slice: $ids"
+          echo "ids=$ids" >> "$GITHUB_OUTPUT"
 
   batch:
     needs: plan
@@ -70,7 +79,7 @@ jobs:
           R=bot_v2/eval_request.json
           uv run python spring_eval/run_eval.py --bot "${{ matrix.bot.bot }}" --data spring_eval_data \
             --out "spring_eval_data/runs/${{ matrix.bot.name }}" --limit "$(jq -r .limit $R)" --types "$(jq -r .types $R)" \
-            --max-minutes "$(jq -r '.max_minutes // 150' $R)" 2>&1 | tee "batch_${{ matrix.bot.name }}.log"; exit ${PIPESTATUS[0]}
+            --ids "${{ needs.plan.outputs.ids }}" --max-minutes "$(jq -r '.max_minutes // 150' $R)" 2>&1 | tee "batch_${{ matrix.bot.name }}.log"; exit ${PIPESTATUS[0]}
       - name: Upload run
         if: always()
         uses: actions/upload-artifact@v4

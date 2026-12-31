@@ -34,7 +34,7 @@ async def amain(ids: list[int]) -> None:
     now = datetime.now(timezone.utc)
     for pid in ids:
         post = fetch_post(pid)
-        out = await forecast(post, now)
+        out = await forecast(post, now, live=True)
         if "cdf" in out:
             out = {"cdf_head": out["cdf"][:3], "cdf_len": len(out["cdf"])}
         print(json.dumps({"post_id": pid, **out}, default=str))

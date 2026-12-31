@@ -41,8 +41,10 @@ No paid model or API.
 ## Files
 - `forecast.py`: `async def forecast(post, as_of) -> {"p"} | {"cdf"}` (evaluator interface).
 - `calibrate.py`: parsing and combining rules.  `asknews_news.py`: optional AskNews search.
-- `run_live.py`: thin live entry (prints only, not wired to any workflow).
+- `run_live.py`: thin live entry (prints only, not wired to any workflow). It is the only caller that
+  passes `live=True`; the evaluator's `forecast(post, as_of)` is always leak-aware.
 - `tests/test_offline.py`: `python -m bot_v2.tests.test_offline` (no network, no keys).
 - `eval_request.json` + `.github/workflows/spring_eval_pair.yaml` (this branch): push a change to the
-  request to run one batch of the current bot and v2 in parallel on the same bank slice; results and
+  request to run one batch of the current bot and v2 in parallel on one shared bank slice
+  (`spring_eval/plan_pair.py` picks it; `run_eval.py --ids`); results and
   `score.md` / `score_pair.md` (v2 vs current, paired) go to branch `spring-eval-data`.

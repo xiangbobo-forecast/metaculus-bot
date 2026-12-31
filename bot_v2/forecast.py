@@ -43,7 +43,6 @@ INSIDE_PLAN = (
     (LITE, "premortem"),
     (GEMMA, "statusquo"),
 )
-LIVE_WINDOW_HOURS = 6  # as_of this close to now = live mode (may use prediction markets etc.)
 
 _BOT = None
 _LLM = None
@@ -88,10 +87,6 @@ def _llm():
 
 async def _ask(model: str, prompt: str) -> str:
     return await _llm().invoke_specific(model, prompt)
-
-
-def _is_live(as_of: datetime) -> bool:
-    return abs((datetime.now(timezone.utc) - as_of).total_seconds()) < LIVE_WINDOW_HOURS * 3600
 
 
 def _parse_time(s) -> datetime | None:
@@ -214,14 +209,16 @@ async def forecast_binary(post: dict, as_of: datetime, research: str) -> dict:
                                              **{k: round(v, 4) for k, v in agg.items() if k != 'p'}}}
 
 
-async def forecast(post: dict, as_of: datetime) -> dict:
+async def forecast(post: dict, as_of: datetime, live: bool = False) -> dict:
+    """The evaluator calls forecast(post, as_of): always leak-aware (research cut at as_of, no prediction
+    markets). Only run_live.py passes live=True explicitly."""
     from forecasting_tools import BinaryQuestion, DiscreteQuestion, NumericQuestion
     t = post["question"]["type"]
     cls = {"binary": BinaryQuestion, "numeric": NumericQuestion, "discrete": DiscreteQuestion}[t]
     q = cls.from_metaculus_api_json(post)
     if as_of.tzinfo is None:
         as_of = as_of.replace(tzinfo=timezone.utc)
-    leak_as_of = None if _is_live(as_of) else as_of
+    leak_as_of = None if live else as_of
     if t == "binary":
         research = await _research(q, post, leak_as_of)
         return await forecast_binary(post, as_of, research)
