@@ -1,16 +1,16 @@
 {
- "limit": 20,
- "types": "binary,numeric,discrete",
- "max_minutes": 150,
- "bots": [
-  {
-   "bot": "spring_eval.adapters.current",
-   "name": "current"
-  },
-  {
-   "bot": "bot_v2.forecast",
-   "name": "v2"
-  }
- ],
- "note": "batch 2 (2026-12-31 12:30 CST): bump to run one paired batch (each bot skips questions already in its cache)"
+  "limit": 20,
+  "types": "binary,numeric,discrete",
+  "max_minutes": 150,
+  "bots": [
+    {
+      "bot": "spring_eval.adapters.current",
+      "name": "current"
+    },
+    {
+      "bot": "bot_v2.forecast",
+      "name": "v2"
+    }
+  ],
+  "note": "batch 3 (2026-12-31 18:35 CST)"
 }
