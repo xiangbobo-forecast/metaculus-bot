@@ -1,9 +1,9 @@
 {
  "bot": "spring_eval.adapters.current",
  "bank": 20,
- "done_now": 10,
+ "done_now": 14,
  "failed": [],
- "stopped": null,
- "done_total": 45,
- "ts": "2026-12-31T11:14:08.035927Z"
+ "stopped": "daily free quota hit",
+ "done_total": 59,
+ "ts": "2026-12-31T14:31:25.752490Z"
 }
