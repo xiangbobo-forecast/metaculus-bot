@@ -1,0 +1,3 @@
+{"limit": 20, "types": "binary,numeric,discrete", "max_minutes": 150,
+ "bots": [{"bot": "spring_eval.adapters.current", "name": "current"}, {"bot": "bot_v2.forecast", "name": "v2"}],
+ "note": "bump to run one paired batch (each bot skips questions already in its cache)"}

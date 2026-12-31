@@ -134,13 +134,16 @@ def main() -> None:
     ap.add_argument("--pred", action="append", default=[], help="prediction JSONL; first one = reference")
     ap.add_argument("--cutoff", default="2025-06-01", help="also report questions opened after this date")
     ap.add_argument("--out", default=None, help="write score.json / score.md here")
+    ap.add_argument("--out-name", default="score", help="file stem for --out (score -> score.json, score.md)")
     args = ap.parse_args()
     data = Path(args.data)
     labels = {r["post_id"]: r for r in load_jsonl(data / "labels.jsonl")}
     live_f = data / "live_current.jsonl"
     live = {r["post_id"]: r for r in load_jsonl(live_f)} if live_f.exists() else {}
     preds = args.pred or ([str(live_f)] if live_f.exists() else [])
-    files = {Path(p).stem: {r["post_id"]: r for r in load_jsonl(p)} for p in preds}
+    # runs/<name>/predictions.jsonl is named <name> (several runs share the stem "predictions")
+    files = {(Path(p).parent.name if Path(p).stem == "predictions" else Path(p).stem): {r["post_id"]: r for r in load_jsonl(p)}
+             for p in preds}
     files["const50/uniform"] = {**builtin(labels, live, "const50"), **builtin(labels, live, "uniform")}
     scored = {k: score_file(v, labels) for k, v in files.items()}
     names = list(scored)
@@ -162,8 +165,8 @@ def main() -> None:
     if args.out:
         o = Path(args.out)
         o.mkdir(parents=True, exist_ok=True)
-        (o / "score.json").write_text(json.dumps(report, indent=1))
-        (o / "score.md").write_text("\n".join(lines) + "\n")
+        (o / f"{args.out_name}.json").write_text(json.dumps(report, indent=1))
+        (o / f"{args.out_name}.md").write_text("\n".join(lines) + "\n")
 
 
 if __name__ == "__main__":
