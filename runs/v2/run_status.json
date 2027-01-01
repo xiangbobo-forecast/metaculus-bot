@@ -1,11 +1,9 @@
 {
  "bot": "bot_v2.forecast",
  "bank": 20,
- "done_now": 13,
- "failed": [
-  46929
- ],
- "stopped": "daily free quota hit",
- "done_total": 58,
- "ts": "2026-12-31T14:34:31.897428Z"
+ "done_now": 20,
+ "failed": [],
+ "stopped": null,
+ "done_total": 78,
+ "ts": "2027-01-01T11:58:49.306008Z"
 }
