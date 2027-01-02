@@ -1,0 +1,126 @@
+name: Spring eval pair (current vs bot_v2, offline bank, never posts)
+
+# Lives on branch bot-v2. Push a change to bot_v2/eval_request.json there to run one batch of EACH bot
+# listed in it, in parallel jobs, on the same newest-first slice of the bank (questions a bot already has
+# in its cache are skipped, so equal limits keep the two bots on the same questions). Results and
+# score.md go to branch spring-eval-data. Waits for an active live tournament run, stops on daily-quota
+# 429s (run_eval) so the live bot keeps the free Gemini quota. Does not touch the live workflows.
+on:
+  push:
+    branches: [bot-v2]
+    paths: [bot_v2/eval_request.json]
+  workflow_dispatch:
+
+concurrency:
+  group: spring-eval
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      bots: ${{ steps.p.outputs.bots }}
+      ids: ${{ steps.p.outputs.ids }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: git clone -q --depth 1 --branch spring-eval-data "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" spring_eval_data
+      - id: p
+        # one shared slice for all bots (each still skips questions it already has cached)
+        run: |
+          R=bot_v2/eval_request.json
+          echo "bots=$(jq -c .bots $R)" >> "$GITHUB_OUTPUT"
+          ids=$(python3 spring_eval/plan_pair.py --data spring_eval_data --runs "$(jq -r '[.bots[].name]|join(",")' $R)" \
+            --limit "$(jq -r .limit $R)" --types "$(jq -r .types $R)")
+          echo "shared slice: $ids"
+          echo "ids=$ids" >> "$GITHUB_OUTPUT"
+
+  batch:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 175
+    permissions:
+      contents: read
+      actions: read
+    strategy:
+      fail-fast: false
+      matrix:
+        bot: ${{ fromJSON(needs.plan.outputs.bots) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install uv
+        uses: astral-sh/setup-uv@v10.3.0
+        with:
+          version: "0.13.1"
+      - run: uv sync --locked
+      - name: Offline tests
+        run: uv run python -m bot_v2.tests.test_offline
+      - name: Load bank and earlier runs
+        run: git clone -q --depth 1 --branch spring-eval-data "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" spring_eval_data
+      - name: Wait for live run
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in $(seq 1 25); do
+            n=$(gh run list -R ${{ github.repository }} -w run_bot_on_tournament.yaml -s in_progress --json databaseId -q 'length' || echo 0)
+            [ "$n" = "0" ] && break; echo "live run active, waiting"; sleep 60
+          done
+      - name: Run batch
+        env:
+          METACULUS_TOKEN: ${{ secrets.METACULUS_TOKEN }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          KEENABLE_API_KEY: ${{ secrets.KEENABLE_API_KEY }}
+          ASKNEWS_CLIENT_ID: ${{ secrets.ASKNEWS_CLIENT_ID }}
+          ASKNEWS_SECRET: ${{ secrets.ASKNEWS_SECRET }}
+          GROQ_API_KEY: disabled-for-backtest
+        run: |
+          R=bot_v2/eval_request.json
+          uv run python spring_eval/run_eval.py --bot "${{ matrix.bot.bot }}" --data spring_eval_data \
+            --out "spring_eval_data/runs/${{ matrix.bot.name }}" --limit "$(jq -r .limit $R)" --types "$(jq -r .types $R)" \
+            --ids "${{ needs.plan.outputs.ids }}" --max-minutes "$(jq -r '.max_minutes // 150' $R)" 2>&1 | tee "batch_${{ matrix.bot.name }}.log"; exit ${PIPESTATUS[0]}
+      - name: Upload run
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: run-${{ matrix.bot.name }}
+          path: |
+            spring_eval_data/runs/${{ matrix.bot.name }}
+            batch_${{ matrix.bot.name }}.log
+
+  score:
+    needs: batch
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - run: git clone -q --depth 1 --branch spring-eval-data "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" spring_eval_data
+      - uses: actions/download-artifact@v4
+        with:
+          path: arts
+      - name: Merge, score, save
+        run: |
+          for d in arts/run-*; do
+            n=${d#arts/run-}
+            if [ -d "$d/spring_eval_data/runs/$n" ]; then
+              mkdir -p spring_eval_data/runs/$n && cp -r "$d/spring_eval_data/runs/$n/." spring_eval_data/runs/$n/
+            fi
+            [ -f "$d/batch_$n.log" ] && cp "$d/batch_$n.log" spring_eval_data/last_batch_$n.log
+          done
+          P="--pred spring_eval_data/live_current.jsonl"
+          for n in current v2; do f=spring_eval_data/runs/$n/predictions.jsonl; [ -f "$f" ] && P="$P --pred $f"; done
+          python3 spring_eval/score.py --data spring_eval_data $P --out spring_eval_data || true
+          # head-to-head: current as the reference, v2 paired against it on common questions
+          if [ -f spring_eval_data/runs/current/predictions.jsonl ] && [ -f spring_eval_data/runs/v2/predictions.jsonl ]; then
+            python3 spring_eval/score.py --data spring_eval_data --pred spring_eval_data/runs/current/predictions.jsonl \
+              --pred spring_eval_data/runs/v2/predictions.jsonl --out spring_eval_data --out-name score_pair || true
+          fi
+          for f in score_pair.md score.md; do [ -f spring_eval_data/$f ] && cat spring_eval_data/$f >> $GITHUB_STEP_SUMMARY; done
+          cd spring_eval_data
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A && git commit -qm "spring eval pair batch $(date -u +%Y-%m-%dT%H:%MZ)" || exit 0
+          git push -q origin spring-eval-data

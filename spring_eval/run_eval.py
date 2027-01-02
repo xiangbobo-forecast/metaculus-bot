@@ -42,6 +42,9 @@ async def amain(a) -> int:
     types = set(a.types.split(","))
     bank = [json.loads(x) for x in open(data / "questions.jsonl") if x.strip()]
     bank = [r for r in bank if r["type"] in types]
+    if a.ids:  # shared selection planned by the caller (paired runs): only these questions
+        keep = {int(x) for x in a.ids.split(",") if x.strip()}
+        bank = [r for r in bank if int(r["post_id"]) in keep]
     bank.sort(key=lambda r: r.get("as_of") or "", reverse=True)  # newest first: least training-data leak
     mod = importlib.import_module(a.bot)
     status = {"bot": a.bot, "bank": len(bank), "done_now": 0, "failed": [], "stopped": None}
@@ -82,6 +85,7 @@ if __name__ == "__main__":
     ap.add_argument("--out", required=True)
     ap.add_argument("--limit", type=int, default=10**6)
     ap.add_argument("--types", default="binary,numeric,discrete")
+    ap.add_argument("--ids", default="", help="comma-separated post ids to restrict the bank to (paired runs)")
     ap.add_argument("--max-minutes", type=float, default=150)
     ap.add_argument("--per-question-minutes", type=float, default=25)
     sys.exit(asyncio.run(amain(ap.parse_args())))
